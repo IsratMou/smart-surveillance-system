@@ -1,0 +1,40 @@
+{
+  "ds_names": [
+    "Celurit",
+    "Golok",
+    "Kapak",
+    "Pedang",
+    "Pisau",
+    "Pistol",
+    "Senapan"
+  ],
+  "our_classes": [
+    "Gun",
+    "Pistol",
+    "Knife",
+    "Sword",
+    "Axe",
+    "Sickle",
+    "Traditional Cleaver"
+  ],
+  "remap_ds_to_ours": {
+    "0": 5,
+    "1": 6,
+    "2": 4,
+    "3": 3,
+    "4": 2,
+    "5": 1,
+    "6": 0
+  },
+  "kept": 35543,
+  "exact_dupes": 12,
+  "boxes_per_class_ours": {
+    "Gun": 6168,
+    "Pistol": 5595,
+    "Knife": 5239,
+    "Sword": 5417,
+    "Axe": 5471,
+    "Sickle": 5554,
+    "Traditional Cleaver": 6053
+  }
+}

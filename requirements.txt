@@ -1,0 +1,10 @@
+# weapon_detection (install in Lab PC venv)
+ultralytics
+roboflow
+ImageHash
+scikit-learn
+opencv-python
+matplotlib
+joblib
+# torch: install the CUDA build matching the Lab GPU - see 00_env_check.ipynb
+# behavior module later: mmaction2, mmcv, mmdet

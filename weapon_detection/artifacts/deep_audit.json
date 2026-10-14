@@ -1,0 +1,423 @@
+{
+  "inventory": {
+    "train": {
+      "n_images": 32820,
+      "missing_label_file": 0,
+      "empty_label": 0,
+      "multi_class_images": 852,
+      "total_boxes": 36519,
+      "boxes_per_image_mean": 1.113,
+      "boxes_per_class": {
+        "Celurit": 5217,
+        "Golok": 5670,
+        "Kapak": 5111,
+        "Pedang": 5102,
+        "Pisau": 4817,
+        "Pistol": 4803,
+        "Senapan": 5799
+      },
+      "common_sizes": {
+        "(150, 150)": 500
+      }
+    },
+    "valid": {
+      "n_images": 1368,
+      "missing_label_file": 0,
+      "empty_label": 0,
+      "multi_class_images": 18,
+      "total_boxes": 1502,
+      "boxes_per_image_mean": 1.098,
+      "boxes_per_class": {
+        "Celurit": 170,
+        "Golok": 180,
+        "Kapak": 159,
+        "Pedang": 154,
+        "Pisau": 229,
+        "Pistol": 440,
+        "Senapan": 170
+      },
+      "common_sizes": {
+        "(150, 150)": 500
+      }
+    },
+    "test": {
+      "n_images": 1367,
+      "missing_label_file": 0,
+      "empty_label": 0,
+      "multi_class_images": 33,
+      "total_boxes": 1488,
+      "boxes_per_image_mean": 1.089,
+      "boxes_per_class": {
+        "Celurit": 168,
+        "Golok": 205,
+        "Kapak": 202,
+        "Pedang": 163,
+        "Pisau": 193,
+        "Pistol": 354,
+        "Senapan": 203
+      },
+      "common_sizes": {
+        "(150, 150)": 500
+      }
+    }
+  },
+  "relationships": {
+    "n_groups": 13240,
+    "groups_across_splits": 141,
+    "exact_dupe_groups": 12,
+    "exact_dupes_across_splits": 0
+  },
+  "geometry": {
+    "Celurit": {
+      "n": 5555,
+      "med_area_pct": 6.587,
+      "small_pct": 4.0,
+      "tiny_pct": 0.0,
+      "med_ar": 1.0
+    },
+    "Golok": {
+      "n": 6055,
+      "med_area_pct": 8.84,
+      "small_pct": 0.5,
+      "tiny_pct": 0.0,
+      "med_ar": 0.96
+    },
+    "Kapak": {
+      "n": 5472,
+      "med_area_pct": 8.404,
+      "small_pct": 0.2,
+      "tiny_pct": 0.0,
+      "med_ar": 0.91
+    },
+    "Pedang": {
+      "n": 5419,
+      "med_area_pct": 12.444,
+      "small_pct": 0.1,
+      "tiny_pct": 0.0,
+      "med_ar": 0.91
+    },
+    "Pisau": {
+      "n": 5239,
+      "med_area_pct": 4.907,
+      "small_pct": 2.1,
+      "tiny_pct": 0.0,
+      "med_ar": 0.93
+    },
+    "Pistol": {
+      "n": 5597,
+      "med_area_pct": 14.133,
+      "small_pct": 9.8,
+      "tiny_pct": 0.9,
+      "med_ar": 1.2
+    },
+    "Senapan": {
+      "n": 6172,
+      "med_area_pct": 15.338,
+      "small_pct": 1.4,
+      "tiny_pct": 0.0,
+      "med_ar": 1.19
+    }
+  },
+  "bbox_sanity": {
+    "per_split": {
+      "train": {
+        "n_boxes": 36519,
+        "issues": {}
+      },
+      "valid": {
+        "n_boxes": 1502,
+        "issues": {}
+      },
+      "test": {
+        "n_boxes": 1488,
+        "issues": {}
+      }
+    },
+    "total_issues": {},
+    "clipped": {
+      "Celurit": 410,
+      "Golok": 622,
+      "Kapak": 967,
+      "Pedang": 694,
+      "Pisau": 677,
+      "Pistol": 787,
+      "Senapan": 1784
+    },
+    "bad_files_sample": []
+  },
+  "cooccurrence": {
+    "matrix": [
+      [
+        5353,
+        469,
+        0,
+        3,
+        4,
+        0,
+        0
+      ],
+      [
+        469,
+        5848,
+        0,
+        9,
+        19,
+        181,
+        184
+      ],
+      [
+        0,
+        0,
+        5285,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        9,
+        0,
+        5235,
+        3,
+        3,
+        0
+      ],
+      [
+        4,
+        19,
+        0,
+        3,
+        4704,
+        10,
+        4
+      ],
+      [
+        0,
+        181,
+        0,
+        3,
+        10,
+        4668,
+        20
+      ],
+      [
+        0,
+        184,
+        0,
+        0,
+        4,
+        20,
+        5368
+      ]
+    ],
+    "n_multi": 903,
+    "n_3plus": 3,
+    "top_pairs": [
+      [
+        "Celurit",
+        "Golok",
+        469
+      ],
+      [
+        "Golok",
+        "Senapan",
+        184
+      ],
+      [
+        "Golok",
+        "Pistol",
+        181
+      ],
+      [
+        "Pistol",
+        "Senapan",
+        20
+      ],
+      [
+        "Golok",
+        "Pisau",
+        19
+      ],
+      [
+        "Pisau",
+        "Pistol",
+        10
+      ],
+      [
+        "Golok",
+        "Pedang",
+        9
+      ],
+      [
+        "Pisau",
+        "Senapan",
+        4
+      ],
+      [
+        "Celurit",
+        "Pisau",
+        4
+      ],
+      [
+        "Pedang",
+        "Pistol",
+        3
+      ]
+    ]
+  },
+  "quality": {
+    "per_split": {
+      "train": {
+        "n": 32820,
+        "mean": 2336.1,
+        "median": 1868.5,
+        "p10": 1246.0,
+        "p5": 930.1,
+        "pct_below_100": 0.2
+      },
+      "valid": {
+        "n": 1368,
+        "mean": 2999.1,
+        "median": 2397.3,
+        "p10": 1343.6,
+        "p5": 939.8,
+        "pct_below_100": 0.0
+      },
+      "test": {
+        "n": 1367,
+        "mean": 3196.7,
+        "median": 2450.4,
+        "p10": 1312.8,
+        "p5": 910.0,
+        "pct_below_100": 0.1
+      }
+    },
+    "blurriest": [
+      [
+        22.3,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_96_jpg.rf.fc9614d82f493ac5057bf0b73ebfc14b.jpg"
+      ],
+      [
+        22.5,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_32_jpg.rf.d6bd21e1f275a56e50f18c1de6b410c8.jpg"
+      ],
+      [
+        23.2,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_18_jpg.rf.6a1e9a9e6113dba622af7155f05cf1ca.jpg"
+      ],
+      [
+        24.8,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\images394_jpg.rf.36dfac15b26ddd63c55322ba8d433c51.jpg"
+      ],
+      [
+        25.0,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_87_jpg.rf.556e50c891b545cf574820163cc68b53.jpg"
+      ],
+      [
+        25.3,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_57_jpg.rf.47c88cba52b760923ea8275fec92c2f4.jpg"
+      ],
+      [
+        25.4,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_20_jpg.rf.e195a9107b69b2d7504f1428a9c67c45.jpg"
+      ],
+      [
+        29.2,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_37_jpg.rf.7304c3ac238105c0c19c1a0b11fc1c70.jpg"
+      ],
+      [
+        30.2,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_39_jpg.rf.a7ad484732bca4ec8834c04dd13dfb3a.jpg"
+      ],
+      [
+        30.3,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_72_jpg.rf.a805c1583288f17abc68eca6c27d5881.jpg"
+      ],
+      [
+        31.1,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_48_jpg.rf.cf7f60a1438e25532a2a63a1efa23529.jpg"
+      ],
+      [
+        31.2,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_30_jpg.rf.48a4e2625ce4945a754c3b4d63d065e4.jpg"
+      ],
+      [
+        32.1,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_39_jpg.rf.9cbc5a994cb8f6c0d65dfe2752d3be49.jpg"
+      ],
+      [
+        34.8,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_28_jpg.rf.3afef2db062a9141e512e516d5273416.jpg"
+      ],
+      [
+        36.9,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_9_jpg.rf.97afc59f5b8e81f8a4a888d601539b9a.jpg"
+      ],
+      [
+        41.3,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_58_jpg.rf.23015f49feec4b1beef3165aa2e1f4a7.jpg"
+      ],
+      [
+        42.2,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\test\\images\\600px-ExD-MP5-7_jpg.rf.f83382f9ca3b2bb34c612ead7b923fe9.jpg"
+      ],
+      [
+        44.5,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_17_jpg.rf.ca6ff07731a4ecaeacec471c75c28bd6.jpg"
+      ],
+      [
+        46.3,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_49_jpg.rf.8c47d062b259f1371f01f3da7f03a0ef.jpg"
+      ],
+      [
+        46.4,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_76_jpg.rf.5d238ae0a3d516de07c3fad50886fa77.jpg"
+      ],
+      [
+        47.0,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\images218_jpg.rf.ac46f02f7784e9bbc13b93464ce1afe5.jpg"
+      ],
+      [
+        48.4,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_60_jpg.rf.b0cc227a92b72a8debcfd6fca0c7d89b.jpg"
+      ],
+      [
+        49.3,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_47_jpg.rf.12b8d14b15785b0e6fcc354bc8994af1.jpg"
+      ],
+      [
+        49.7,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_10_jpg.rf.b118f5dfb2b1ac60e36250b2ed0dcb88.jpg"
+      ],
+      [
+        50.3,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_46_jpg.rf.b553c120c704948beb6dde07002c7617.jpg"
+      ],
+      [
+        52.0,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_6_jpg.rf.3bd8ca4c6825f4bb74c14f541c6572b6.jpg"
+      ],
+      [
+        52.8,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_38_jpg.rf.79a0753e36b837f1f4cf57cac0327c57.jpg"
+      ],
+      [
+        53.6,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_16_jpg.rf.2a46f3e591bf0ea55897dd6845090325.jpg"
+      ],
+      [
+        55.6,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\knife_25_jpg.rf.b6a7ac5858655b05ae57065ba94837c3.jpg"
+      ],
+      [
+        56.2,
+        "D:\\mou-129\\thesis_project\\weapon_detection\\raw\\train\\images\\images394_jpg.rf.97eb90175fadc7be3d636b55747c1662.jpg"
+      ]
+    ]
+  },
+  "exif": {
+    "checked": 35555,
+    "rotated": 0
+  }
+}

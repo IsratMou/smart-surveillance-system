@@ -1,0 +1,17 @@
+{
+  "module": "weapon_detection",
+  "stage": "03_training",
+  "created": "2026-10-10T21:58:26.255552",
+  "model": "yolo11m",
+  "imgsz": 640,
+  "batch": 16,
+  "optimizer": "AdamW lr0=0.001 cos",
+  "seed": 42,
+  "epochs_logged": 66,
+  "best_ep": 51,
+  "stopped_ep": 66,
+  "val_mAP50_csv": 0.9152,
+  "val_mAP50_95_csv": 0.6045,
+  "best_pt_md5": "e8c1459f78b5",
+  "best_pt_KB": 39576
+}

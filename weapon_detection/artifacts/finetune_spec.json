@@ -1,0 +1,10 @@
+{
+  "cctv_val_videos": [
+    "Shooting003_x264",
+    "Shooting043_x264"
+  ],
+  "n_static": 4000,
+  "n_cctv_train": 344,
+  "n_cctv_val": 102,
+  "cctv_repeat": 3
+}

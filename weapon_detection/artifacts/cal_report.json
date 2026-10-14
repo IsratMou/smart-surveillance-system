@@ -1,0 +1,6 @@
+{
+  "ece_before_test": 0.1211,
+  "ece_after_test": 0.019,
+  "n_val": 6530,
+  "n_test": 6550
+}

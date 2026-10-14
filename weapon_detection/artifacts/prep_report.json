@@ -1,0 +1,32 @@
+{
+  "exact_dupes_removed": 12,
+  "split_counts": {
+    "train": {
+      "Gun": 4346,
+      "Pistol": 3919,
+      "Knife": 3716,
+      "Sword": 3804,
+      "Axe": 3850,
+      "Sickle": 3896,
+      "Traditional Cleaver": 4249
+    },
+    "val": {
+      "Gun": 881,
+      "Pistol": 857,
+      "Knife": 786,
+      "Sword": 797,
+      "Axe": 793,
+      "Sickle": 841,
+      "Traditional Cleaver": 876
+    },
+    "test": {
+      "Gun": 941,
+      "Pistol": 819,
+      "Knife": 737,
+      "Sword": 816,
+      "Axe": 828,
+      "Sickle": 817,
+      "Traditional Cleaver": 928
+    }
+  }
+}

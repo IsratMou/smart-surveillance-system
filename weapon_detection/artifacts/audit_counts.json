@@ -1,0 +1,13 @@
+{
+  "n_images": 35555,
+  "boxes_per_class": {
+    "Celurit": 5555,
+    "Golok": 6055,
+    "Kapak": 5472,
+    "Pedang": 5419,
+    "Pisau": 5239,
+    "Pistol": 5597,
+    "Senapan": 6172
+  },
+  "no_label": 0
+}

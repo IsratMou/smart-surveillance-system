@@ -1,0 +1,32 @@
+{
+  "val": {
+    "mAP50": 0.9153,
+    "mAP50_95": 0.6046,
+    "P": 0.915,
+    "R": 0.8533,
+    "ap50_per_class": {
+      "Gun": 0.9058,
+      "Pistol": 0.8301,
+      "Knife": 0.8667,
+      "Sword": 0.9571,
+      "Axe": 0.9669,
+      "Sickle": 0.9149,
+      "Traditional Cleaver": 0.9657
+    }
+  },
+  "test": {
+    "mAP50": 0.9085,
+    "mAP50_95": 0.5955,
+    "P": 0.9123,
+    "R": 0.8562,
+    "ap50_per_class": {
+      "Gun": 0.8923,
+      "Pistol": 0.8378,
+      "Knife": 0.8468,
+      "Sword": 0.9729,
+      "Axe": 0.9539,
+      "Sickle": 0.895,
+      "Traditional Cleaver": 0.9608
+    }
+  }
+}

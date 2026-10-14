@@ -1,0 +1,332 @@
+# ============================================================
+# Smart Surveillance System - Thesis Project
+# Comprehensive .gitignore
+# ============================================================
+# Rule: Exclude large files, model weights, datasets, extracted
+#       video frames, caches, secrets. Keep code, notebooks,
+#       configs, small result JSONs.
+# ============================================================
+
+
+# ============================================================
+# 1. PYTHON
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.conda/
+.conda-env/
+*env/
+*ENV/
+
+
+# ============================================================
+# 2. JUPYTER NOTEBOOKS
+# ============================================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+
+# ============================================================
+# 3. EXTRACTED VIDEO FRAMES (CRITICAL - huge folders)
+# ============================================================
+# Any folder ending with _frames
+*_frames/
+**_frames/
+cctv_train_frames/
+cctv_test_frames/
+video_frames/
+video_test_frames/
+
+# Video test output directories
+video_weapon_test/
+video_eval/
+video_eval_*/
+VIDTEST/
+*VIDTEST*/
+
+# Finetune and synthetic directories
+finetune/
+finetune_cctv/
+finetune_cctv_*/
+finetune_*/
+synthetic/
+synthetic_cctv/
+synthetic_*/
+**/synthetic_*/
+**/finetune_*/
+
+# Any PNG/JPG inside weapon_detection EXCEPT artifacts
+weapon_detection/**/*.png
+weapon_detection/**/*.jpg
+weapon_detection/**/*.jpeg
+weapon_detection/**/*.bmp
+
+# Allow small PNGs only in artifacts (plots/curves)
+!weapon_detection/artifacts/*.png
+
+
+# ============================================================
+# 4. DATASETS (NEVER COMMIT)
+# ============================================================
+# Top-level dataset folders
+data/
+datasets/
+dataset/
+
+# Project-specific dataset folders (per HANDOFF conventions)
+weapon_detection/data/
+weapon_detection/datasets/
+weapon_detection/RAW/
+weapon_detection/DEDUP/
+weapon_detection/SPLITS/
+weapon_detection/FRAMES/
+weapon_detection/splits/
+weapon_detection/raw/
+weapon_detection/dedup/
+weapon_detection/frames/
+
+# Any nested data directories
+**/RAW/
+**/DEDUP/
+**/SPLITS/
+**/FRAMES/
+**/splits/
+**/raw/
+**/dedup/
+**/frames/
+**/images/
+**/labels/
+
+# Roboflow exports
+*.roboflow/
+weapon-detection-*/
+weapon-detection-*/
+
+# Archives - always large
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.bz2
+*.xz
+*.pkl
+*.pickle
+
+
+# ============================================================
+# 5. MODEL WEIGHTS & CHECKPOINTS (NEVER COMMIT)
+# ============================================================
+*.pt
+*.pth
+*.ckpt
+*.weights
+*.caffemodel
+*.engine
+*.torchscript
+*.tflite
+*.pb
+*.h5
+*.hdf5
+*.onnx
+*.mlmodel
+*.safetensors
+*.bin
+*.model
+
+# Model directories
+models/
+**/models/
+weapon_detection/models/
+weights/
+**/weights/
+yolo11s_full/
+yolo11s_resume/
+smoke_test/
+full/
+finetune_cctv/
+
+# YOLO auto-downloaded weights
+yolo*.pt
+yolov*.pt
+
+# Training output directories
+runs/
+**/runs/
+weapon_detection/runs/
+
+
+# ============================================================
+# 6. ARTIFACTS (mixed: keep JSON, drop binary/PNG)
+# ============================================================
+# Drop binary artifacts (regenerable)
+artifacts/*.pkl
+artifacts/*.joblib
+artifacts/*.npy
+artifacts/*.npz
+artifacts/*.pt
+artifacts/*.pth
+
+# Drop large PNG plots (regenerate from notebooks)
+artifacts/*.png
+artifacts/*.jpg
+artifacts/*.pdf
+
+# KEEP these small JSONs/CSVs (thesis evidence):
+#   artifacts/training_record.json
+#   artifacts/eval_metrics.json
+#   artifacts/cal_report.json
+#   artifacts/finetune_spec.json
+#   artifacts/frame_manifest.csv
+#   artifacts/cctv_split.json
+
+
+# ============================================================
+# 7. RESULTS / OUTPUTS
+# ============================================================
+results/
+**/results/
+outputs/
+**/outputs/
+wandb/
+lightning_logs/
+
+# Large CSVs (keep only manually-curated summary)
+*.csv
+!weapon_detection/artifacts/*.csv
+!weapon_detection/artifacts/*.CSV
+
+# Video output
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+
+# ============================================================
+# 8. COLAB SPECIFIC
+# ============================================================
+/content/
+drive/
+sample_data/
+*.colab
+
+
+# ============================================================
+# 9. SECRETS & CREDENTIALS (CRITICAL)
+# ============================================================
+.env
+.env.*
+*.key
+*.pem
+*.crt
+secrets.json
+credentials.json
+configs/secrets.yaml
+configs/secrets.yml
+api_keys.txt
+*_api_key*
+*token*
+*tokens*
+secrets/
+.roboflow/
+.kaggle/
+.huggingface/
+
+
+# ============================================================
+# 10. IDE & EDITOR
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.code-workspace
+.spyderproject
+.spyproject
+.project
+.pydevproject
+
+
+# ============================================================
+# 11. OS GENERATED
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+
+
+# ============================================================
+# 12. LOGS & TEMPORARY
+# ============================================================
+*.log
+logs/
+**/logs/
+*.out
+*.tmp
+*.temp
+tmp/
+temp/
+*.bak
+*.backup
+*.old
+*_backup/
+*_backup_*/
+*_fixed_backup/
+backup*/
+
+
+# ============================================================
+# 13. WINDOWS SPECIFIC
+# ============================================================
+*.lnk
+~$*.docx
+~$*.xlsx
+~$*.pptx
+ehthumbs_vista.db
+
+
+# ============================================================
+# 14. CUDA / GPU CACHE
+# ============================================================
+.cuda_cache/
+*.cubin
+*.fatbin
+
+
+# ============================================================
+# End of .gitignore
+# ============================================================
