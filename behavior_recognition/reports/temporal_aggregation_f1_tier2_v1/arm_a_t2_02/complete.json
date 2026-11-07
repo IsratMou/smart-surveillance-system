@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "files": {
+    "inner_cv.json": {
+      "bytes": 731700,
+      "sha256": "bc30bf369dc008ebfb6d3b593cccce61a33cd63aa5eb4a1a273acf1d7e78760a"
+    },
+    "model.pt": {
+      "bytes": 547059,
+      "sha256": "b78849c4e3feb2854687506e04fbd587797835c30f73705e93a3cc254cdb4c92"
+    },
+    "validation.json": {
+      "bytes": 33029,
+      "sha256": "d8f608525aa138ba62bf726a8becf0478e7405554312a9fd4f5af01afe05a43b"
+    }
+  },
+  "selected_epoch": 3,
+  "temporal": true,
+  "validation_macro_f1": 0.27290764790764793
+}

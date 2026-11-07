@@ -1,0 +1,302 @@
+{
+  "build": "SC5F-47-EXISTING-AUDIT-HEADERS-r1",
+  "candidate_csv_headers": [
+    {
+      "bytes": 552654,
+      "columns": [
+        "absolute_path",
+        "path_relative_to_ucf_root",
+        "split_relative_path",
+        "source_root",
+        "class_dir",
+        "ucf_class_id_1based",
+        "model_index_zero_based",
+        "file_size_bytes",
+        "official_role",
+        "train_folds",
+        "test_folds",
+        "probe_ok",
+        "probe_error",
+        "probe_stderr",
+        "stream_types",
+        "stream_count",
+        "video_codec",
+        "audio_codecs",
+        "audio_streams_json",
+        "pixel_format",
+        "width",
+        "height",
+        "sample_aspect_ratio",
+        "display_aspect_ratio",
+        "r_frame_rate",
+        "avg_frame_rate",
+        "fps_nominal",
+        "fps_avg",
+        "nb_frames",
+        "video_stream_duration_sec",
+        "duration_from_frames_sec",
+        "format_duration_sec",
+        "format_minus_video_sec",
+        "format_name"
+      ],
+      "filename": "ffprobe_metadata_v1.csv",
+      "potential_sha_columns": []
+    },
+    {
+      "bytes": 65515,
+      "columns": [
+        "relative_path",
+        "status",
+        "return_code",
+        "elapsed_seconds",
+        "stderr_tail"
+      ],
+      "filename": "full_decode_audit_video_v1.csv",
+      "potential_sha_columns": []
+    },
+    {
+      "bytes": 12455,
+      "columns": [
+        "path_a",
+        "path_b",
+        "class_a",
+        "class_b",
+        "train_folds_a",
+        "test_folds_a",
+        "train_folds_b",
+        "test_folds_b",
+        "whole_file_sha256_equal",
+        "normalized_position",
+        "frame_index_a",
+        "frame_index_b",
+        "timestamp_a_sec",
+        "timestamp_b_sec",
+        "phash_hamming",
+        "ssim_grayscale",
+        "mae_grayscale",
+        "decoded_gray_frames_exactly_equal"
+      ],
+      "filename": "phash_candidate_validation_assault008_fighting044_v1.csv",
+      "potential_sha_columns": [
+        "whole_file_sha256_equal"
+      ]
+    },
+    {
+      "bytes": 33850,
+      "columns": [
+        "pair_id",
+        "path_a",
+        "path_b",
+        "class_a",
+        "class_b",
+        "role_a",
+        "role_b",
+        "train_folds_a",
+        "test_folds_a",
+        "train_folds_b",
+        "test_folds_b",
+        "potential_overlap_folds_if_grouped",
+        "whole_file_sha256_equal",
+        "normalized_position",
+        "frame_index_a",
+        "frame_index_b",
+        "timestamp_a_sec",
+        "timestamp_b_sec",
+        "phash_hamming",
+        "ssim_grayscale",
+        "mae_grayscale",
+        "decoded_frames_exactly_equal"
+      ],
+      "filename": "phash_candidate_validation_v1.csv",
+      "potential_sha_columns": [
+        "whole_file_sha256_equal"
+      ]
+    },
+    {
+      "bytes": 150,
+      "columns": [
+        "fold",
+        "candidate_pairs",
+        "cross_class_pairs",
+        "same_class_pairs",
+        "targeted_flag_pairs"
+      ],
+      "filename": "phash_fold_overlap_candidate_fold_counts_v1.csv",
+      "potential_sha_columns": []
+    },
+    {
+      "bytes": 69746,
+      "columns": [
+        "video_path",
+        "class_name",
+        "official_role",
+        "train_folds",
+        "test_folds",
+        "candidate_degree"
+      ],
+      "filename": "phash_fold_overlap_candidate_node_degree_v1.csv",
+      "potential_sha_columns": []
+    },
+    {
+      "bytes": 1455018,
+      "columns": [
+        "video_a_path",
+        "video_a_absolute_path",
+        "video_a_class",
+        "video_a_role",
+        "video_a_train_folds",
+        "video_a_test_folds",
+        "video_b_path",
+        "video_b_absolute_path",
+        "video_b_class",
+        "video_b_role",
+        "video_b_train_folds",
+        "video_b_test_folds",
+        "aligned_hamming_by_position",
+        "aligned_min_hamming",
+        "aligned_median_hamming",
+        "aligned_mean_hamming",
+        "cross_time_hamming_sorted",
+        "cross_time_min_hamming",
+        "cross_time_second_min_hamming",
+        "cross_time_best4_mean_hamming",
+        "same_position_top5_for",
+        "cross_time_top5_for",
+        "potential_train_test_overlap_folds",
+        "cross_class_pair",
+        "already_targeted_for_full_sequence_review"
+      ],
+      "filename": "phash_ranked_fold_overlap_v1.csv",
+      "potential_sha_columns": []
+    },
+    {
+      "bytes": 3816610,
+      "columns": [
+        "video_a_path",
+        "video_a_absolute_path",
+        "video_a_class",
+        "video_a_role",
+        "video_a_train_folds",
+        "video_a_test_folds",
+        "video_b_path",
+        "video_b_absolute_path",
+        "video_b_class",
+        "video_b_role",
+        "video_b_train_folds",
+        "video_b_test_folds",
+        "aligned_hamming_by_position",
+        "aligned_min_hamming",
+        "aligned_median_hamming",
+        "aligned_mean_hamming",
+        "cross_time_hamming_sorted",
+        "cross_time_min_hamming",
+        "cross_time_second_min_hamming",
+        "cross_time_best4_mean_hamming",
+        "same_position_top5_for",
+        "cross_time_top5_for"
+      ],
+      "filename": "phash_ranked_pairs_v1.csv",
+      "potential_sha_columns": []
+    },
+    {
+      "bytes": 391885,
+      "columns": [
+        "absolute_path",
+        "path_relative_to_ucf_root",
+        "split_relative_path",
+        "source_root",
+        "class_dir",
+        "official_role",
+        "train_folds",
+        "test_folds",
+        "opencv_frame_count",
+        "frame_count_used",
+        "opencv_fps",
+        "sampling_indices",
+        "frames_decoded",
+        "decode_ok",
+        "decode_error",
+        "phash_10pct",
+        "phash_35pct",
+        "phash_60pct",
+        "phash_85pct"
+      ],
+      "filename": "phash_samples_v1.csv",
+      "potential_sha_columns": []
+    },
+    {
+      "bytes": 785737,
+      "columns": [
+        "scale_a_frames_per_b_frame",
+        "offset_a_frames",
+        "matched_b_frames",
+        "overlap_fraction_of_b",
+        "appearance_phash_median",
+        "appearance_phash_p90",
+        "appearance_phash_mean",
+        "appearance_exact_hash_fraction",
+        "motion_phash_median",
+        "motion_phash_p90"
+      ],
+      "filename": "roadaccidents005_roadaccidents043_affine_phash_scan_v1.csv",
+      "potential_sha_columns": []
+    },
+    {
+      "bytes": 751,
+      "columns": [
+        "sha256",
+        "group_size",
+        "cross_class",
+        "same_fold_train_test_overlap_folds",
+        "classes_in_group",
+        "official_roles_in_group",
+        "path_relative_to_ucf_root",
+        "split_relative_path",
+        "source_root",
+        "class_dir",
+        "official_role",
+        "train_folds",
+        "test_folds",
+        "file_size_bytes"
+      ],
+      "filename": "sha256_exact_duplicate_groups_v1.csv",
+      "potential_sha_columns": [
+        "sha256"
+      ]
+    },
+    {
+      "bytes": 359780,
+      "columns": [
+        "absolute_path",
+        "path_relative_to_ucf_root",
+        "split_relative_path",
+        "source_root",
+        "class_dir",
+        "official_role",
+        "train_folds",
+        "test_folds",
+        "file_size_bytes",
+        "sha256",
+        "sha256_group_size",
+        "exact_duplicate",
+        "bytes_hashed",
+        "sha256_ok",
+        "sha256_error"
+      ],
+      "filename": "sha256_inventory_v1.csv",
+      "potential_sha_columns": [
+        "sha256",
+        "sha256_group_size",
+        "sha256_ok",
+        "sha256_error"
+      ]
+    }
+  ],
+  "data_rows_read": 0,
+  "gpu_used": 0,
+  "limitations": "Discovery of schemas only; no data rows inspected, no proof that stored hashes exist, are complete or trustworthy, and no duplicate comparison. Any subsequent use of stored full-corpus metadata, potentially including hashes of sealed videos, requires explicit scope and must not reveal test membership or inspect/score test video content.",
+  "prior_duplicate_audit_sha256": "cfcea86758e563c18f1cd2c6024a5c21fd5bf218a48f9e7cd3e14b23ab3cbf56",
+  "test_split_opened": 0,
+  "training": 0,
+  "video_files_opened": 0
+}

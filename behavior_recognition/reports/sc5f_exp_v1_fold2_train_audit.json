@@ -1,0 +1,49 @@
+{
+  "build": "SC5F-15-AUDIT-FOLD2",
+  "changed_tensors_vs_initial": {
+    "backbone": 171,
+    "head_a": 2,
+    "head_b": 2
+  },
+  "checkpoint_tensor_count": 187,
+  "complete_json_sha256": "483c440eec3139ca9915198bd3d4420ad10e55a70e24bf90a4a0aba4b2092130",
+  "engine_sha256": "115e34b21053c33fbbed9b3e3fc30fbb8291cb9444532dc7301079594e927ef2",
+  "environment_sha256": "5125b8dd2319ee6875abb8994774180528cedb79d011f3c105954c03e4190299",
+  "epochs": [
+    {
+      "epoch": 1,
+      "order_sha256": "fcc364a014465fc86dd5f1417ed15cca0c6a499e299f158b00a5651bc5881d04",
+      "seconds": 120.97320985794067,
+      "selection_sha256": "4a3d37109b6b7cdd14122412af97d3a076a2624a0e3408a5de2d2773caa187e2",
+      "train_loss": 2.1510484638459544
+    },
+    {
+      "epoch": 2,
+      "order_sha256": "44adfe780434eec47222c18e14d01867d4e0f8874e5350fb1503838b2cd62954",
+      "seconds": 118.40082144737244,
+      "selection_sha256": "d9fc119234a172b7f0d1ea152bec1427aa72f45adc7877e250ab0d6e84aeb6ea",
+      "train_loss": 0.39643685831825304
+    }
+  ],
+  "files": {
+    "epoch2.pt": {
+      "bytes": 126269769,
+      "sha256": "847bb4c1af828f7a3eb23c40baf0605b734a3a1d3b182ffc2ae317bae9c7334f"
+    },
+    "run_config.json": {
+      "bytes": 876,
+      "sha256": "7eca2b4e32ff254000158463d6d2d87314e5ae0e4e97372ae5827ae907de5b7a"
+    },
+    "train_log.json": {
+      "bytes": 651,
+      "sha256": "c2269e99e3b35e3b3337ff556445b5fc25ebfbe9f75bb934a87bbd4079092f29"
+    }
+  },
+  "fold": 2,
+  "gpu_used": 0,
+  "heldout_clip_reads": 0,
+  "limitations": "Artifact audit; no re-training, historical batch replay or held-out performance evaluation.",
+  "protocol_sha256": "c19683abb75c3378b6d42c1502b8a1ec6d0d202f402e6372b1979979e9478311",
+  "test_opened": 0,
+  "verdict": "PASS"
+}

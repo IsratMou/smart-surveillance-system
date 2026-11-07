@@ -1,0 +1,18 @@
+{
+  "all_original_normal_ids_parsed": 50,
+  "build": "SC5F-44-NORMAL-GROUP-EXCLUSION-v1",
+  "candidate_file_count": 800,
+  "candidate_ids_parsed": 800,
+  "candidate_remaining_after_name_id_exclusion": 800,
+  "event_normal_ids_or_filenames_saved": false,
+  "gpu_used": 0,
+  "input_source_id_report_sha256": "d331921aaf79a62ea593871d8c79debfd7a565196b64db3dfab46d952b691887",
+  "limitations": "Metadata-only numeric-name exclusion against ALL 50 original event normal filenames, without identifying or opening test membership or videos. This is conservative and not proof of content identity or source-group disjointness; near-duplicates, reencodings and unlabelled shared scenes or sealed-test content remain unverified. Numeric ID namespaces may not correspond. Third-party source approval and authenticity remain separate. No candidate is automatically approved for training or independent validation.",
+  "matches_with_38_development_normal_ids": 0,
+  "original_normal_directory_file_count": 50,
+  "potential_normal_event_id_matches_exclude_count": 0,
+  "test_membership_inferred": false,
+  "test_split_files_opened": 0,
+  "training": 0,
+  "video_files_opened": 0
+}

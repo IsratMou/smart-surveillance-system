@@ -1,0 +1,22 @@
+{
+  "build": "SC5F-46-EXACT-HASH-RESULT-AUDIT-v1",
+  "candidate_files": 800,
+  "candidate_files_flagged": 27,
+  "dev_exact_match_groups": 5,
+  "dev_matched_non_normal_class_counts": {},
+  "dev_matched_video_class_counts": {
+    "Normal_Videos_event": 5
+  },
+  "gpu_used": 0,
+  "input_sha256": "55e93798be01eddaded9ffb81c0aa9e8566f4fe72a754669b35273d7e0f25df0",
+  "internal_duplicate_groups": 11,
+  "limitations": "Independent grouping and metadata arithmetic on a pinned saved hash report, NOT re-hashing source media; UCF dev overlap hash assertions not independently validated by this audit. Exact SHA only: no content/near-duplicate/group independence check, no sealed-test overlap check. Filtered counts are provisional, not training permission or unseen confirmation.",
+  "remaining_after_conservative_exact_filter": 773,
+  "remaining_is_not_approved": true,
+  "sht_exact_match_groups": 0,
+  "test_opened": 0,
+  "training": 0,
+  "unique_candidate_hashes": 789,
+  "verdict": "PASS",
+  "video_files_opened": 0
+}

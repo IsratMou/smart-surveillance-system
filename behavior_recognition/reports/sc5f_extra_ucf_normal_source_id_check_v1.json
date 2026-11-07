@@ -1,0 +1,26 @@
+{
+  "build": "SC5F-43-NORMAL-SOURCE-ID-CHECK-v1",
+  "data_files_opened": 0,
+  "duplicate_candidate_ids": [],
+  "gpu_used": 0,
+  "limitations": "Numeric IDs inferred from names only; matches are potential source overlaps, not proof of byte or video identity; unmatched names are not proof of disjointness. Encoding, near-duplicates, source groups, third-party provenance and sealed-test overlap are not checked. Neither training nor independent validation is authorized based on this inventory.",
+  "potential_id_matches": [],
+  "source_inventory_sha256": "32379f742b686c1439a821df28c325a47650b399894fe06f6000afe41ba226c3",
+  "stats": {
+    "candidate_files": 800,
+    "candidate_files_in_matched_ids": 0,
+    "development_normal_videos": 38,
+    "development_normal_videos_in_matched_ids": 0,
+    "distinct_candidate_numeric_ids": 800,
+    "duplicate_numeric_candidate_ids": 0,
+    "matched_numeric_ids": 0,
+    "parsed_candidate_files": 800,
+    "parsed_development_normal_videos": 38,
+    "unparsed_candidate_files": 0,
+    "unparsed_development_normal_videos": 0
+  },
+  "test_opened": 0,
+  "training": 0,
+  "unparsed_candidates": [],
+  "unparsed_development_normal": []
+}

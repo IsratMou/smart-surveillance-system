@@ -1,0 +1,1018 @@
+{
+  "abnormal_miss_rate_target": 0.02,
+  "average_precision": 0.990043244034886,
+  "build": "SC5F-34-LOW-MISS-SENSITIVITY-v1",
+  "gpu_used": 0,
+  "limitations": "Threshold grid and 2% target were specified after inspecting these OOF results. Passing a target on these development scores is not evidence of a population guarantee; use independent calibration and confirmation. Do not report any selected threshold as independent validation, test performance, calibrated probability, or causal evidence of ShanghaiTech benefit. Only 38 normal development videos. No model forward, training, clips or test.",
+  "mode": "post-hoc descriptive sensitivity; no chosen operating point",
+  "n_videos": 532,
+  "results": [
+    {
+      "folds": [
+        {
+          "abnormal_miss_count": 0,
+          "abnormal_miss_rate": 0.0,
+          "abnormal_precision": 0.9345794392523364,
+          "abnormal_recall": 1.0,
+          "accuracy": 0.9345794392523364,
+          "balanced_accuracy": 0.5,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              100
+            ]
+          ],
+          "n_abnormal": 100,
+          "n_normal": 7,
+          "normal_precision": 0.0,
+          "normal_recall": 0.0,
+          "threshold": 0.0
+        },
+        {
+          "abnormal_miss_count": 0,
+          "abnormal_miss_rate": 0.0,
+          "abnormal_precision": 0.9252336448598131,
+          "abnormal_recall": 1.0,
+          "accuracy": 0.9252336448598131,
+          "balanced_accuracy": 0.5,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              99
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 8,
+          "normal_precision": 0.0,
+          "normal_recall": 0.0,
+          "threshold": 0.0
+        },
+        {
+          "abnormal_miss_count": 0,
+          "abnormal_miss_rate": 0.0,
+          "abnormal_precision": 0.9245283018867925,
+          "abnormal_recall": 1.0,
+          "accuracy": 0.9245283018867925,
+          "balanced_accuracy": 0.5,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              98
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.0,
+          "normal_recall": 0.0,
+          "threshold": 0.0
+        },
+        {
+          "abnormal_miss_count": 0,
+          "abnormal_miss_rate": 0.0,
+          "abnormal_precision": 0.9245283018867925,
+          "abnormal_recall": 1.0,
+          "accuracy": 0.9245283018867925,
+          "balanced_accuracy": 0.5,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              98
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.0,
+          "normal_recall": 0.0,
+          "threshold": 0.0
+        },
+        {
+          "abnormal_miss_count": 0,
+          "abnormal_miss_rate": 0.0,
+          "abnormal_precision": 0.9339622641509434,
+          "abnormal_recall": 1.0,
+          "accuracy": 0.9339622641509434,
+          "balanced_accuracy": 0.5,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              99
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 7,
+          "normal_precision": 0.0,
+          "normal_recall": 0.0,
+          "threshold": 0.0
+        }
+      ],
+      "pooled": {
+        "abnormal_miss_count": 0,
+        "abnormal_miss_rate": 0.0,
+        "abnormal_precision": 0.9285714285714286,
+        "abnormal_recall": 1.0,
+        "accuracy": 0.9285714285714286,
+        "balanced_accuracy": 0.5,
+        "confusion_true_rows_pred_cols_normal_abnormal": [
+          [
+            0,
+            38
+          ],
+          [
+            0,
+            494
+          ]
+        ],
+        "n_abnormal": 494,
+        "n_normal": 38,
+        "normal_precision": 0.0,
+        "normal_recall": 0.0,
+        "threshold": 0.0
+      }
+    },
+    {
+      "folds": [
+        {
+          "abnormal_miss_count": 0,
+          "abnormal_miss_rate": 0.0,
+          "abnormal_precision": 0.9345794392523364,
+          "abnormal_recall": 1.0,
+          "accuracy": 0.9345794392523364,
+          "balanced_accuracy": 0.5,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              100
+            ]
+          ],
+          "n_abnormal": 100,
+          "n_normal": 7,
+          "normal_precision": 0.0,
+          "normal_recall": 0.0,
+          "threshold": 0.1
+        },
+        {
+          "abnormal_miss_count": 0,
+          "abnormal_miss_rate": 0.0,
+          "abnormal_precision": 0.9252336448598131,
+          "abnormal_recall": 1.0,
+          "accuracy": 0.9252336448598131,
+          "balanced_accuracy": 0.5,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              99
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 8,
+          "normal_precision": 0.0,
+          "normal_recall": 0.0,
+          "threshold": 0.1
+        },
+        {
+          "abnormal_miss_count": 1,
+          "abnormal_miss_rate": 0.010204081632653073,
+          "abnormal_precision": 0.9238095238095239,
+          "abnormal_recall": 0.9897959183673469,
+          "accuracy": 0.9150943396226415,
+          "balanced_accuracy": 0.49489795918367346,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              97
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.0,
+          "normal_recall": 0.0,
+          "threshold": 0.1
+        },
+        {
+          "abnormal_miss_count": 0,
+          "abnormal_miss_rate": 0.0,
+          "abnormal_precision": 0.9245283018867925,
+          "abnormal_recall": 1.0,
+          "accuracy": 0.9245283018867925,
+          "balanced_accuracy": 0.5,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              98
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.0,
+          "normal_recall": 0.0,
+          "threshold": 0.1
+        },
+        {
+          "abnormal_miss_count": 1,
+          "abnormal_miss_rate": 0.010101010101010055,
+          "abnormal_precision": 0.9423076923076923,
+          "abnormal_recall": 0.98989898989899,
+          "accuracy": 0.9339622641509434,
+          "balanced_accuracy": 0.5663780663780664,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              98
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 7,
+          "normal_precision": 0.5,
+          "normal_recall": 0.14285714285714285,
+          "threshold": 0.1
+        }
+      ],
+      "pooled": {
+        "abnormal_miss_count": 2,
+        "abnormal_miss_rate": 0.004048582995951455,
+        "abnormal_precision": 0.9300567107750473,
+        "abnormal_recall": 0.9959514170040485,
+        "accuracy": 0.9266917293233082,
+        "balanced_accuracy": 0.5111336032388664,
+        "confusion_true_rows_pred_cols_normal_abnormal": [
+          [
+            1,
+            37
+          ],
+          [
+            2,
+            492
+          ]
+        ],
+        "n_abnormal": 494,
+        "n_normal": 38,
+        "normal_precision": 0.3333333333333333,
+        "normal_recall": 0.02631578947368421,
+        "threshold": 0.1
+      }
+    },
+    {
+      "folds": [
+        {
+          "abnormal_miss_count": 2,
+          "abnormal_miss_rate": 0.020000000000000018,
+          "abnormal_precision": 0.9333333333333333,
+          "abnormal_recall": 0.98,
+          "accuracy": 0.9158878504672897,
+          "balanced_accuracy": 0.49,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              0,
+              7
+            ],
+            [
+              2,
+              98
+            ]
+          ],
+          "n_abnormal": 100,
+          "n_normal": 7,
+          "normal_precision": 0.0,
+          "normal_recall": 0.0,
+          "threshold": 0.2
+        },
+        {
+          "abnormal_miss_count": 0,
+          "abnormal_miss_rate": 0.0,
+          "abnormal_precision": 0.9339622641509434,
+          "abnormal_recall": 1.0,
+          "accuracy": 0.9345794392523364,
+          "balanced_accuracy": 0.5625,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              1,
+              7
+            ],
+            [
+              0,
+              99
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 8,
+          "normal_precision": 1.0,
+          "normal_recall": 0.125,
+          "threshold": 0.2
+        },
+        {
+          "abnormal_miss_count": 1,
+          "abnormal_miss_rate": 0.010204081632653073,
+          "abnormal_precision": 0.9238095238095239,
+          "abnormal_recall": 0.9897959183673469,
+          "accuracy": 0.9150943396226415,
+          "balanced_accuracy": 0.49489795918367346,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              97
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.0,
+          "normal_recall": 0.0,
+          "threshold": 0.2
+        },
+        {
+          "abnormal_miss_count": 0,
+          "abnormal_miss_rate": 0.0,
+          "abnormal_precision": 0.9333333333333333,
+          "abnormal_recall": 1.0,
+          "accuracy": 0.9339622641509434,
+          "balanced_accuracy": 0.5625,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              1,
+              7
+            ],
+            [
+              0,
+              98
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 1.0,
+          "normal_recall": 0.125,
+          "threshold": 0.2
+        },
+        {
+          "abnormal_miss_count": 1,
+          "abnormal_miss_rate": 0.010101010101010055,
+          "abnormal_precision": 0.9607843137254902,
+          "abnormal_recall": 0.98989898989899,
+          "accuracy": 0.9528301886792453,
+          "balanced_accuracy": 0.7092352092352092,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              98
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 7,
+          "normal_precision": 0.75,
+          "normal_recall": 0.42857142857142855,
+          "threshold": 0.2
+        }
+      ],
+      "pooled": {
+        "abnormal_miss_count": 4,
+        "abnormal_miss_rate": 0.0080971659919028,
+        "abnormal_precision": 0.9369024856596558,
+        "abnormal_recall": 0.9919028340080972,
+        "accuracy": 0.9304511278195489,
+        "balanced_accuracy": 0.5617408906882592,
+        "confusion_true_rows_pred_cols_normal_abnormal": [
+          [
+            5,
+            33
+          ],
+          [
+            4,
+            490
+          ]
+        ],
+        "n_abnormal": 494,
+        "n_normal": 38,
+        "normal_precision": 0.5555555555555556,
+        "normal_recall": 0.13157894736842105,
+        "threshold": 0.2
+      }
+    },
+    {
+      "folds": [
+        {
+          "abnormal_miss_count": 3,
+          "abnormal_miss_rate": 0.030000000000000027,
+          "abnormal_precision": 0.941747572815534,
+          "abnormal_recall": 0.97,
+          "accuracy": 0.9158878504672897,
+          "balanced_accuracy": 0.5564285714285714,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              1,
+              6
+            ],
+            [
+              3,
+              97
+            ]
+          ],
+          "n_abnormal": 100,
+          "n_normal": 7,
+          "normal_precision": 0.25,
+          "normal_recall": 0.14285714285714285,
+          "threshold": 0.3
+        },
+        {
+          "abnormal_miss_count": 2,
+          "abnormal_miss_rate": 0.02020202020202022,
+          "abnormal_precision": 0.9326923076923077,
+          "abnormal_recall": 0.9797979797979798,
+          "accuracy": 0.9158878504672897,
+          "balanced_accuracy": 0.5523989898989898,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              97
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 8,
+          "normal_precision": 0.3333333333333333,
+          "normal_recall": 0.125,
+          "threshold": 0.3
+        },
+        {
+          "abnormal_miss_count": 1,
+          "abnormal_miss_rate": 0.010204081632653073,
+          "abnormal_precision": 0.9238095238095239,
+          "abnormal_recall": 0.9897959183673469,
+          "accuracy": 0.9150943396226415,
+          "balanced_accuracy": 0.49489795918367346,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              97
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.0,
+          "normal_recall": 0.0,
+          "threshold": 0.3
+        },
+        {
+          "abnormal_miss_count": 1,
+          "abnormal_miss_rate": 0.010204081632653073,
+          "abnormal_precision": 0.9603960396039604,
+          "abnormal_recall": 0.9897959183673469,
+          "accuracy": 0.9528301886792453,
+          "balanced_accuracy": 0.7448979591836735,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              4,
+              4
+            ],
+            [
+              1,
+              97
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.8,
+          "normal_recall": 0.5,
+          "threshold": 0.3
+        },
+        {
+          "abnormal_miss_count": 2,
+          "abnormal_miss_rate": 0.02020202020202022,
+          "abnormal_precision": 0.9603960396039604,
+          "abnormal_recall": 0.9797979797979798,
+          "accuracy": 0.9433962264150944,
+          "balanced_accuracy": 0.7041847041847041,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              97
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 7,
+          "normal_precision": 0.6,
+          "normal_recall": 0.42857142857142855,
+          "threshold": 0.3
+        }
+      ],
+      "pooled": {
+        "abnormal_miss_count": 9,
+        "abnormal_miss_rate": 0.018218623481781382,
+        "abnormal_precision": 0.943579766536965,
+        "abnormal_recall": 0.9817813765182186,
+        "accuracy": 0.9285714285714286,
+        "balanced_accuracy": 0.6093117408906883,
+        "confusion_true_rows_pred_cols_normal_abnormal": [
+          [
+            9,
+            29
+          ],
+          [
+            9,
+            485
+          ]
+        ],
+        "n_abnormal": 494,
+        "n_normal": 38,
+        "normal_precision": 0.5,
+        "normal_recall": 0.23684210526315788,
+        "threshold": 0.3
+      }
+    },
+    {
+      "folds": [
+        {
+          "abnormal_miss_count": 4,
+          "abnormal_miss_rate": 0.040000000000000036,
+          "abnormal_precision": 0.9411764705882353,
+          "abnormal_recall": 0.96,
+          "accuracy": 0.9065420560747663,
+          "balanced_accuracy": 0.5514285714285714,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              1,
+              6
+            ],
+            [
+              4,
+              96
+            ]
+          ],
+          "n_abnormal": 100,
+          "n_normal": 7,
+          "normal_precision": 0.2,
+          "normal_recall": 0.14285714285714285,
+          "threshold": 0.4
+        },
+        {
+          "abnormal_miss_count": 2,
+          "abnormal_miss_rate": 0.02020202020202022,
+          "abnormal_precision": 0.941747572815534,
+          "abnormal_recall": 0.9797979797979798,
+          "accuracy": 0.9252336448598131,
+          "balanced_accuracy": 0.6148989898989898,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              97
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 8,
+          "normal_precision": 0.5,
+          "normal_recall": 0.25,
+          "threshold": 0.4
+        },
+        {
+          "abnormal_miss_count": 1,
+          "abnormal_miss_rate": 0.010204081632653073,
+          "abnormal_precision": 0.9326923076923077,
+          "abnormal_recall": 0.9897959183673469,
+          "accuracy": 0.9245283018867925,
+          "balanced_accuracy": 0.5573979591836735,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              97
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.5,
+          "normal_recall": 0.125,
+          "threshold": 0.4
+        },
+        {
+          "abnormal_miss_count": 2,
+          "abnormal_miss_rate": 0.020408163265306145,
+          "abnormal_precision": 0.96,
+          "abnormal_recall": 0.9795918367346939,
+          "accuracy": 0.9433962264150944,
+          "balanced_accuracy": 0.7397959183673469,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              96
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.6666666666666666,
+          "normal_recall": 0.5,
+          "threshold": 0.4
+        },
+        {
+          "abnormal_miss_count": 2,
+          "abnormal_miss_rate": 0.02020202020202022,
+          "abnormal_precision": 0.9603960396039604,
+          "abnormal_recall": 0.9797979797979798,
+          "accuracy": 0.9433962264150944,
+          "balanced_accuracy": 0.7041847041847041,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              97
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 7,
+          "normal_precision": 0.6,
+          "normal_recall": 0.42857142857142855,
+          "threshold": 0.4
+        }
+      ],
+      "pooled": {
+        "abnormal_miss_count": 11,
+        "abnormal_miss_rate": 0.022267206477732837,
+        "abnormal_precision": 0.9470588235294117,
+        "abnormal_recall": 0.9777327935222672,
+        "accuracy": 0.9285714285714286,
+        "balanced_accuracy": 0.6336032388663968,
+        "confusion_true_rows_pred_cols_normal_abnormal": [
+          [
+            11,
+            27
+          ],
+          [
+            11,
+            483
+          ]
+        ],
+        "n_abnormal": 494,
+        "n_normal": 38,
+        "normal_precision": 0.5,
+        "normal_recall": 0.2894736842105263,
+        "threshold": 0.4
+      }
+    },
+    {
+      "folds": [
+        {
+          "abnormal_miss_count": 4,
+          "abnormal_miss_rate": 0.040000000000000036,
+          "abnormal_precision": 0.9411764705882353,
+          "abnormal_recall": 0.96,
+          "accuracy": 0.9065420560747663,
+          "balanced_accuracy": 0.5514285714285714,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              1,
+              6
+            ],
+            [
+              4,
+              96
+            ]
+          ],
+          "n_abnormal": 100,
+          "n_normal": 7,
+          "normal_precision": 0.2,
+          "normal_recall": 0.14285714285714285,
+          "threshold": 0.45
+        },
+        {
+          "abnormal_miss_count": 2,
+          "abnormal_miss_rate": 0.02020202020202022,
+          "abnormal_precision": 0.941747572815534,
+          "abnormal_recall": 0.9797979797979798,
+          "accuracy": 0.9252336448598131,
+          "balanced_accuracy": 0.6148989898989898,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              97
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 8,
+          "normal_precision": 0.5,
+          "normal_recall": 0.25,
+          "threshold": 0.45
+        },
+        {
+          "abnormal_miss_count": 1,
+          "abnormal_miss_rate": 0.010204081632653073,
+          "abnormal_precision": 0.941747572815534,
+          "abnormal_recall": 0.9897959183673469,
+          "accuracy": 0.9339622641509434,
+          "balanced_accuracy": 0.6198979591836735,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              2,
+              6
+            ],
+            [
+              1,
+              97
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.6666666666666666,
+          "normal_recall": 0.25,
+          "threshold": 0.45
+        },
+        {
+          "abnormal_miss_count": 2,
+          "abnormal_miss_rate": 0.020408163265306145,
+          "abnormal_precision": 0.96,
+          "abnormal_recall": 0.9795918367346939,
+          "accuracy": 0.9433962264150944,
+          "balanced_accuracy": 0.7397959183673469,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              96
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.6666666666666666,
+          "normal_recall": 0.5,
+          "threshold": 0.45
+        },
+        {
+          "abnormal_miss_count": 2,
+          "abnormal_miss_rate": 0.02020202020202022,
+          "abnormal_precision": 0.9603960396039604,
+          "abnormal_recall": 0.9797979797979798,
+          "accuracy": 0.9433962264150944,
+          "balanced_accuracy": 0.7041847041847041,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              97
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 7,
+          "normal_precision": 0.6,
+          "normal_recall": 0.42857142857142855,
+          "threshold": 0.45
+        }
+      ],
+      "pooled": {
+        "abnormal_miss_count": 11,
+        "abnormal_miss_rate": 0.022267206477732837,
+        "abnormal_precision": 0.9489194499017681,
+        "abnormal_recall": 0.9777327935222672,
+        "accuracy": 0.9304511278195489,
+        "balanced_accuracy": 0.6467611336032388,
+        "confusion_true_rows_pred_cols_normal_abnormal": [
+          [
+            12,
+            26
+          ],
+          [
+            11,
+            483
+          ]
+        ],
+        "n_abnormal": 494,
+        "n_normal": 38,
+        "normal_precision": 0.5217391304347826,
+        "normal_recall": 0.3157894736842105,
+        "threshold": 0.45
+      }
+    },
+    {
+      "folds": [
+        {
+          "abnormal_miss_count": 4,
+          "abnormal_miss_rate": 0.040000000000000036,
+          "abnormal_precision": 0.9411764705882353,
+          "abnormal_recall": 0.96,
+          "accuracy": 0.9065420560747663,
+          "balanced_accuracy": 0.5514285714285714,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              1,
+              6
+            ],
+            [
+              4,
+              96
+            ]
+          ],
+          "n_abnormal": 100,
+          "n_normal": 7,
+          "normal_precision": 0.2,
+          "normal_recall": 0.14285714285714285,
+          "threshold": 0.5
+        },
+        {
+          "abnormal_miss_count": 2,
+          "abnormal_miss_rate": 0.02020202020202022,
+          "abnormal_precision": 0.941747572815534,
+          "abnormal_recall": 0.9797979797979798,
+          "accuracy": 0.9252336448598131,
+          "balanced_accuracy": 0.6148989898989898,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              97
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 8,
+          "normal_precision": 0.5,
+          "normal_recall": 0.25,
+          "threshold": 0.5
+        },
+        {
+          "abnormal_miss_count": 1,
+          "abnormal_miss_rate": 0.010204081632653073,
+          "abnormal_precision": 0.9509803921568627,
+          "abnormal_recall": 0.9897959183673469,
+          "accuracy": 0.9433962264150944,
+          "balanced_accuracy": 0.6823979591836735,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              3,
+              5
+            ],
+            [
+              1,
+              97
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.75,
+          "normal_recall": 0.375,
+          "threshold": 0.5
+        },
+        {
+          "abnormal_miss_count": 2,
+          "abnormal_miss_rate": 0.020408163265306145,
+          "abnormal_precision": 0.96,
+          "abnormal_recall": 0.9795918367346939,
+          "accuracy": 0.9433962264150944,
+          "balanced_accuracy": 0.7397959183673469,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              96
+            ]
+          ],
+          "n_abnormal": 98,
+          "n_normal": 8,
+          "normal_precision": 0.6666666666666666,
+          "normal_recall": 0.5,
+          "threshold": 0.5
+        },
+        {
+          "abnormal_miss_count": 2,
+          "abnormal_miss_rate": 0.02020202020202022,
+          "abnormal_precision": 0.9603960396039604,
+          "abnormal_recall": 0.9797979797979798,
+          "accuracy": 0.9433962264150944,
+          "balanced_accuracy": 0.7041847041847041,
+          "confusion_true_rows_pred_cols_normal_abnormal": [
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              97
+            ]
+          ],
+          "n_abnormal": 99,
+          "n_normal": 7,
+          "normal_precision": 0.6,
+          "normal_recall": 0.42857142857142855,
+          "threshold": 0.5
+        }
+      ],
+      "pooled": {
+        "abnormal_miss_count": 11,
+        "abnormal_miss_rate": 0.022267206477732837,
+        "abnormal_precision": 0.9507874015748031,
+        "abnormal_recall": 0.9777327935222672,
+        "accuracy": 0.9323308270676691,
+        "balanced_accuracy": 0.659919028340081,
+        "confusion_true_rows_pred_cols_normal_abnormal": [
+          [
+            13,
+            25
+          ],
+          [
+            11,
+            483
+          ]
+        ],
+        "n_abnormal": 494,
+        "n_normal": 38,
+        "normal_precision": 0.5416666666666666,
+        "normal_recall": 0.34210526315789475,
+        "threshold": 0.5
+      }
+    }
+  ],
+  "roc_auc": 0.8963882378009802,
+  "sht_test_opened": 0,
+  "source_audit_sha256": "aea1617dca12e95ce3ceb80a8d47d5beb4be6176ddf50e302939ec03f6cf322e",
+  "test_opened": 0,
+  "thresholds_fixed_before_this_run": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.45,
+    0.5
+  ]
+}

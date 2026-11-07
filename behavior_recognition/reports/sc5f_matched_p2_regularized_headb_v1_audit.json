@@ -1,0 +1,214 @@
+{
+  "artifact_files": {
+    "config.json": {
+      "bytes": 963,
+      "sha256": "f3c8d7b5cf4e3cea490ded00b928c7c82f6d10673ab3676ea6461ecc26fc4031"
+    },
+    "fold1_metrics_and_head.json": {
+      "bytes": 163768,
+      "sha256": "2de8aaf22b22dad47d43731698017ae1fbadc7eded0a7844100e61efaaa87bd6"
+    },
+    "fold1_train_p2_features.npz": {
+      "bytes": 1682468,
+      "sha256": "9e9d099602798ef1b0c834d2a97bc2f7e8385c2620991ec2fa7eb4a22beced85"
+    },
+    "fold2_metrics_and_head.json": {
+      "bytes": 163568,
+      "sha256": "8c7cdf1578053d34f3fddf938b4b188e634cceaaed0b93912dba3fcac0a73822"
+    },
+    "fold2_train_p2_features.npz": {
+      "bytes": 1677379,
+      "sha256": "5aff1700b288fdf32af1dd0fbf2978a2ea4c47b6317e3fe62c3d68e50887ca37"
+    },
+    "fold3_metrics_and_head.json": {
+      "bytes": 164007,
+      "sha256": "ef135e8583ca3eb2eeeda1f65f4ba9a319f19690f3c9c9bc15197cd0c174869c"
+    },
+    "fold3_train_p2_features.npz": {
+      "bytes": 1685132,
+      "sha256": "99fc9a18bd6310226379bcf9a976f9cb3da02d8178cd6f82f11453d2c3596eb6"
+    },
+    "fold4_metrics_and_head.json": {
+      "bytes": 164073,
+      "sha256": "69245afb9d12cb2aa3c753a82440357ca15e2f684b3123f414a09462c1b09f5b"
+    },
+    "fold4_train_p2_features.npz": {
+      "bytes": 1682477,
+      "sha256": "96948ccbcdbb8e6253d1b02ed3882c0d025e4824d59dc7d08aa228adb3d4a1e2"
+    },
+    "fold5_metrics_and_head.json": {
+      "bytes": 163950,
+      "sha256": "cb0cf30b093bf313d82a37f787c4af31ad5a6b1ebc5c810fa2db8f71745ee168"
+    },
+    "fold5_train_p2_features.npz": {
+      "bytes": 1683291,
+      "sha256": "66d4d566055448c886ef22ff74926761bf864e2e206537a8652e974a428addcf"
+    },
+    "summary.json": {
+      "bytes": 61428,
+      "sha256": "ad5d7ea6de411b3a4207629aa199050eb3deac570f2f524c12d27608dc888203"
+    }
+  },
+  "base_to_regularized_prediction_changes": {
+    "0.30": {
+      "abnormal_gained": 3,
+      "abnormal_lost": 0,
+      "normal_gained": 0,
+      "normal_lost": 3,
+      "predictions_changed": 6
+    },
+    "0.50": {
+      "abnormal_gained": 0,
+      "abnormal_lost": 2,
+      "normal_gained": 1,
+      "normal_lost": 1,
+      "predictions_changed": 4
+    }
+  },
+  "build": "SC5F-40-MATCHED-P2-REGULARIZED-AUDIT-v1",
+  "completion_sha256": "9f3eed95aa9b1eb6d3ae777430502c5ae3418f1c430df6905c5ae93c1215b537",
+  "gpu_used": 0,
+  "limitations": "Stored-feature and head refit audit; P2 clip index checked, but no clip pixels or independent Swin re-forward, cannot verify historical inputs. Training videos remain in-sample despite matched P2 policy. Exploratory previously observed development folds, threshold .30 post-hoc, no 2% safety guarantee or 14-class reevaluation.",
+  "max_refit_head_abs_diff": 0.0,
+  "max_score_abs_diff": 0.0,
+  "mean_fold_hard_auc": {
+    "heldout_p2": 0.8961405895691609,
+    "train_grid16": 1.0,
+    "train_p2_matched": 1.0
+  },
+  "n_videos": 532,
+  "pooled_heldout": {
+    "base_c_0.01": {
+      "average_precision": 0.990043244034886,
+      "n_abnormal": 494,
+      "n_normal": 38,
+      "roc_auc": 0.8963882378009802,
+      "thresholds": {
+        "0.30": {
+          "abnormal_miss_count": 9,
+          "abnormal_miss_rate": 0.018218623481781375,
+          "abnormal_recall": 0.9817813765182186,
+          "confusion_true_rows_pred_columns_normal_abnormal": [
+            [
+              9,
+              29
+            ],
+            [
+              9,
+              485
+            ]
+          ],
+          "normal_precision": 0.5,
+          "normal_recall": 0.23684210526315788
+        },
+        "0.50": {
+          "abnormal_miss_count": 11,
+          "abnormal_miss_rate": 0.022267206477732792,
+          "abnormal_recall": 0.9777327935222672,
+          "confusion_true_rows_pred_columns_normal_abnormal": [
+            [
+              13,
+              25
+            ],
+            [
+              11,
+              483
+            ]
+          ],
+          "normal_precision": 0.5416666666666666,
+          "normal_recall": 0.34210526315789475
+        }
+      }
+    },
+    "hard_weighted": {
+      "average_precision": 0.9900074831740985,
+      "n_abnormal": 494,
+      "n_normal": 38,
+      "roc_auc": 0.8961218836565097,
+      "thresholds": {
+        "0.30": {
+          "abnormal_miss_count": 9,
+          "abnormal_miss_rate": 0.018218623481781375,
+          "abnormal_recall": 0.9817813765182186,
+          "confusion_true_rows_pred_columns_normal_abnormal": [
+            [
+              9,
+              29
+            ],
+            [
+              9,
+              485
+            ]
+          ],
+          "normal_precision": 0.5,
+          "normal_recall": 0.23684210526315788
+        },
+        "0.50": {
+          "abnormal_miss_count": 11,
+          "abnormal_miss_rate": 0.022267206477732792,
+          "abnormal_recall": 0.9777327935222672,
+          "confusion_true_rows_pred_columns_normal_abnormal": [
+            [
+              13,
+              25
+            ],
+            [
+              11,
+              483
+            ]
+          ],
+          "normal_precision": 0.5416666666666666,
+          "normal_recall": 0.34210526315789475
+        }
+      }
+    },
+    "regularized_c_0.001": {
+      "average_precision": 0.9895206528027138,
+      "n_abnormal": 494,
+      "n_normal": 38,
+      "roc_auc": 0.8914873215427233,
+      "thresholds": {
+        "0.30": {
+          "abnormal_miss_count": 6,
+          "abnormal_miss_rate": 0.012145748987854251,
+          "abnormal_recall": 0.9878542510121457,
+          "confusion_true_rows_pred_columns_normal_abnormal": [
+            [
+              6,
+              32
+            ],
+            [
+              6,
+              488
+            ]
+          ],
+          "normal_precision": 0.5,
+          "normal_recall": 0.15789473684210525
+        },
+        "0.50": {
+          "abnormal_miss_count": 13,
+          "abnormal_miss_rate": 0.02631578947368421,
+          "abnormal_recall": 0.9736842105263158,
+          "confusion_true_rows_pred_columns_normal_abnormal": [
+            [
+              13,
+              25
+            ],
+            [
+              13,
+              481
+            ]
+          ],
+          "normal_precision": 0.5,
+          "normal_recall": 0.34210526315789475
+        }
+      }
+    }
+  },
+  "protocol_sha256": "902d4eba50e5949a1c27e5dfed592f7864d94ccc3896110a05af486465b0364a",
+  "sht_test_opened": 0,
+  "source_sha256": "553e5613216988ebfe342bc9912fa9d6721583624df33a8b669c056db857e16b",
+  "test_opened": 0,
+  "train_p2_clips": 15580,
+  "verdict": "PASS"
+}

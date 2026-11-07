@@ -1,0 +1,103 @@
+{
+  "aggregate": {
+    "clip_only": {
+      "fold_macro_f1": [
+        0.18754510992883086,
+        0.30600550511264796,
+        0.2801383219616302,
+        0.2115015594255276,
+        0.1565021463130707
+      ],
+      "fold_mean": 0.22833852854834147,
+      "fold_std_population": 0.05625554228849113,
+      "pooled_accuracy": 0.2593984962406015,
+      "pooled_macro_f1": 0.23646001142676898
+    },
+    "fixed_50_50_fusion": {
+      "fold_macro_f1": [
+        0.24158834203591237,
+        0.3009583786894711,
+        0.27866483975506534,
+        0.2680882453991698,
+        0.24792322726191923
+      ],
+      "fold_mean": 0.26744460662830755,
+      "fold_std_population": 0.021443467495217177,
+      "pooled_accuracy": 0.28383458646616544,
+      "pooled_macro_f1": 0.27568090142377977
+    },
+    "swin_logit_mean": {
+      "fold_macro_f1": [
+        0.2330280995970956,
+        0.2762469323393693,
+        0.21578665468417021,
+        0.24695193867020496,
+        0.2360314188371273
+      ],
+      "fold_mean": 0.24160900882559347,
+      "fold_std_population": 0.019999340645845614,
+      "pooled_accuracy": 0.2556390977443609,
+      "pooled_macro_f1": 0.2534777714472808
+    },
+    "swin_uniform": {
+      "fold_macro_f1": [
+        0.2449164618613977,
+        0.25325522553519014,
+        0.22350202153266396,
+        0.2311510728693391,
+        0.23341037041775956
+      ],
+      "fold_mean": 0.23724703044327006,
+      "fold_std_population": 0.010544082864104349,
+      "pooled_accuracy": 0.25375939849624063,
+      "pooled_macro_f1": 0.25025217542916084
+    }
+  },
+  "build": "SC5F-23-OOF-AUDIT",
+  "evaluation_complete_sha256": "b04dcd4850cc6385a7cd758797ccfd60f73885bfcd93234f69ac59f467c27d5f",
+  "evaluation_files": {
+    "config.json": {
+      "bytes": 1380,
+      "sha256": "159feb922bcd72b0d12f9e5213cf98d87030c70b93893027c41249e76a49db74"
+    },
+    "fold1_predictions.json": {
+      "bytes": 850149,
+      "sha256": "738f694af9002fd0322fb3760ec168ea3cffabace827884a8d1b8cded0a7d759"
+    },
+    "fold2_predictions.json": {
+      "bytes": 882723,
+      "sha256": "a05a2d4d597772b8655ecd269b1ce82c8f510459697da4c83e643f01ec62fc12"
+    },
+    "fold3_predictions.json": {
+      "bytes": 841696,
+      "sha256": "fda915c6db101895cc5ad1e3f6edaae1eefc0ab1329c539aca628052126f2914"
+    },
+    "fold4_predictions.json": {
+      "bytes": 847046,
+      "sha256": "aacdacb695384cdc0377a362a6d2109fe54110b584ddb92cdd7f5303f9372041"
+    },
+    "fold5_predictions.json": {
+      "bytes": 860594,
+      "sha256": "70d80d6b81b518de2178be25a1a80487d9f5e8d4a1b6ddac039f74c8f8bebb72"
+    },
+    "summary.json": {
+      "bytes": 17835,
+      "sha256": "21ad638a29da29d938b6a740064048a835eb8aada0387c662eb6988db7019c13"
+    }
+  },
+  "fusion_minus_swin_logit_mean_per_fold": [
+    0.008560242438816756,
+    0.024711446350101807,
+    0.06287818507089513,
+    0.021136306728964854,
+    0.011891808424791928
+  ],
+  "gpu_used": 0,
+  "limitations": "Stored outputs and metadata audited; no model re-forward or proof of historical execution.",
+  "n_clips": 3895,
+  "n_videos": 532,
+  "normalized_source_sha256": "f7355fa55e1130922d594892f1a9957f7da5f118e25c07c53e302ba9c80fc516",
+  "source_sha256": "f7355fa55e1130922d594892f1a9957f7da5f118e25c07c53e302ba9c80fc516",
+  "test_opened": 0,
+  "verdict": "PASS"
+}

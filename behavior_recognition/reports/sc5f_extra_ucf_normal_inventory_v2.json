@@ -1,0 +1,75 @@
+{
+  "build": "SC5F-42-EXTRA-UCF-NORMAL-INVENTORY-v1",
+  "candidate_directory": "D:\\mou-129\\thesis_project\\behavior_recognition\\data\\ucf_crime_training_normals_v1\\videos\\Training_Normal_Videos_Anomaly",
+  "counts": {
+    "candidate_video_files": 800,
+    "dev_filename_matches": 0,
+    "dev_stem_matches": 0,
+    "development_normal_videos": 38,
+    "development_videos": 532,
+    "duplicate_casefold_names": 0,
+    "duplicate_casefold_stems": 0,
+    "staging_exists": true,
+    "symlink_entries_skipped": 0,
+    "video_dir_exists": true,
+    "video_dir_symlink": false,
+    "video_extensions": {
+      ".mp4": 800
+    },
+    "zero_byte_files": 0,
+    "zip_files": 2
+  },
+  "data_files_opened": 0,
+  "filename_match_paths": [],
+  "first_10_candidate_names": [
+    "Normal_Videos001_x264.mp4",
+    "Normal_Videos002_x264.mp4",
+    "Normal_Videos004_x264.mp4",
+    "Normal_Videos005_x264.mp4",
+    "Normal_Videos007_x264.mp4",
+    "Normal_Videos008_x264.mp4",
+    "Normal_Videos009_x264.mp4",
+    "Normal_Videos011_x264.mp4",
+    "Normal_Videos012_x264.mp4",
+    "Normal_Videos013_x264.mp4"
+  ],
+  "first_10_development_normal_names": [
+    "Normal_Videos_317_x264.mp4",
+    "Normal_Videos_345_x264.mp4",
+    "Normal_Videos_352_x264.mp4",
+    "Normal_Videos_360_x264.mp4",
+    "Normal_Videos_365_x264.mp4",
+    "Normal_Videos_401_x264.mp4",
+    "Normal_Videos_417_x264.mp4",
+    "Normal_Videos_439_x264.mp4",
+    "Normal_Videos_452_x264.mp4",
+    "Normal_Videos_453_x264.mp4"
+  ],
+  "gpu_used": 0,
+  "limitations": "Metadata inventory only, not dataset approval or source verification. Candidate name/stem match only against 532 development videos, not byte hashes, near duplicates, source groups, sealed test or all possible overlaps. Third-party mirror/source and permission need verification against supervisor policy. No normal video may be added to training merely because it is counted here; reserve a truly independent calibration/confirmation set before model selection.",
+  "sealed_test_opened": 0,
+  "skipped_symlinks": [],
+  "state_content": {
+    "added_this_run": 800,
+    "already_present_this_run": 0,
+    "build": "UCF-STAGE-NORMAL-v2",
+    "dir": "D:\\mou-129\\thesis_project\\behavior_recognition\\data\\ucf_crime_training_normals_v1\\videos\\Training_Normal_Videos_Anomaly",
+    "expected": 800,
+    "staged": 800
+  },
+  "state_error": null,
+  "state_file_present": true,
+  "state_sha256": "e26ced50294434e88a81aae73ef372f0bb2d99fd0a566cbe21e4d653006b3eb9",
+  "stem_match_paths": [],
+  "training": 0,
+  "zip_metadata": [
+    {
+      "name": "Training-Normal-Videos-Part-1.zip",
+      "size_bytes": 38072348701
+    },
+    {
+      "name": "Training-Normal-Videos-Part-2.zip",
+      "size_bytes": 34019840040
+    }
+  ]
+}

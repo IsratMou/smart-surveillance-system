@@ -1,0 +1,32 @@
+{
+  "build": "TA-F1-06",
+  "claim_limit": "Fold-1 validation screening only",
+  "folds_2_4_opened": 0,
+  "results": [
+    {
+      "candidate": "arm_a_t2_01",
+      "complete_sha256": "e3b1693a0c94a9341a997e3f2098ad02eff1054f7e0e134066eaa90f8f0eb909",
+      "selected_epoch": 2,
+      "validation_macro_f1": 0.20591630591630591
+    },
+    {
+      "candidate": "arm_a_t2_02",
+      "complete_sha256": "a5ef76f3a350e41b1a07cf5bc9107b3ebc6a70861d8b542303536c50c80d2058",
+      "selected_epoch": 3,
+      "validation_macro_f1": 0.27290764790764793
+    },
+    {
+      "candidate": "arm_b_t2_01",
+      "complete_sha256": "9b45a1d82cda996340652ab793da9e303d129ea1d1cf73615f84cc323ecc5c00",
+      "selected_epoch": 2,
+      "validation_macro_f1": 0.20250463821892392
+    },
+    {
+      "candidate": "arm_b_t2_02",
+      "complete_sha256": "23c1d9f9357ba715c8473761e8b17cceea21f5b764b35583c9fc7a959928eefe",
+      "selected_epoch": 3,
+      "validation_macro_f1": 0.2221655328798186
+    }
+  ],
+  "test_opened": 0
+}

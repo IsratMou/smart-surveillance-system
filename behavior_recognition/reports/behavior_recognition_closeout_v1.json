@@ -1,0 +1,90 @@
+{
+  "binary": {
+    "pooled_roc_auc": 0.896388,
+    "reference": "Cell31 same-fold Swin backbone + UCF/SHT train-only normal logistic head; abnormal=1",
+    "threshold_0_30": {
+      "abnormal_missed": 9,
+      "abnormal_total": 494,
+      "normal_correct": 9,
+      "normal_total": 38
+    },
+    "threshold_0_50": {
+      "abnormal_missed": 11,
+      "abnormal_total": 494,
+      "normal_correct": 13,
+      "normal_total": 38
+    },
+    "warning": "0.30 was selected after inspecting development results; thresholds not independently calibrated, no safety guarantee"
+  },
+  "created_utc": "2026-11-06T12:57:23.391671+00:00",
+  "data_safety": "No test, ShanghaiTech test, candidate mirror or all-corpus hash inventory used by this notebook. Candidate normals have unverified source/test separation. Exact hashes do not rule out near-duplicates.",
+  "limitations": "Final full-data refit, 5-model ensemble and raw-video sampler not independently evaluated. No calibrated alert threshold or safety guarantee.",
+  "recognition_14class": {
+    "fold_mean_video_macro_f1": 0.266176,
+    "note": "50-70% target not demonstrated; OOF results are not performance of a five-model ensemble",
+    "pooled_video_macro_f1": 0.282549,
+    "scope": "532 UCF development videos, five out-of-fold predictions, repeatedly inspected; not an independent test",
+    "selected_reference": "same-fold normal-balanced Swin A + frozen CLIP top-quarter fusion"
+  },
+  "source_pins": {
+    "data\\ucf_crime\\manifests\\swin_clip_exploratory_5fold_v1_frozen.json": "c19683abb75c3378b6d42c1502b8a1ec6d0d202f402e6372b1979979e9478311",
+    "models\\clip_openai_vitb32_v1\\ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "models\\clip_openai_vitb32_v1\\setup_record.json": "45029611abe1a05dcff005b9d981ba1248bf5de6e9670627e15977156cfb36c0",
+    "reports\\sc5f_normalbal_binary_sparse_eval_audit.json": "24988672c04cb03fc06295ed1de02699d0a51551221c54bfd9d73ac30551040a",
+    "reports\\sc5f_sht_ucf_frozen_headb_v1_audit.json": "aea1617dca12e95ce3ceb80a8d47d5beb4be6176ddf50e302939ec03f6cf322e",
+    "reports\\sc5f_sparse_bag_multiclass_v1_audit.json": "605a2ae7f0364975011ad7743d32a518d983ab57d449f78a52e9d063f8313c43",
+    "scripts\\sc5f_normalbal_train_engine_v1.py": "e5f2ca9adab400120587683cabae1a1e092e9d21f3c59d83793f6bdaa3fe158f"
+  },
+  "status": "research prototype; exploratory development results; not independently validated for deployment",
+  "temporal_cell54": {
+    "binary_0_30": {
+      "abnormal_miss_count": 45,
+      "abnormal_miss_rate": 0.09109311740890688,
+      "abnormal_recall": 0.9089068825910931,
+      "average_precision": 0.9880713090933642,
+      "confusion_true_rows_normal_abnormal": [
+        [
+          23,
+          15
+        ],
+        [
+          45,
+          449
+        ]
+      ],
+      "n_abnormal": 494,
+      "n_normal": 38,
+      "normal_precision": 0.3382352941176471,
+      "normal_recall": 0.6052631578947368,
+      "roc_auc": 0.881578947368421,
+      "threshold": 0.3
+    },
+    "binary_0_50": {
+      "abnormal_miss_count": 126,
+      "abnormal_miss_rate": 0.2550607287449393,
+      "abnormal_recall": 0.7449392712550608,
+      "average_precision": 0.9880713090933642,
+      "confusion_true_rows_normal_abnormal": [
+        [
+          31,
+          7
+        ],
+        [
+          126,
+          368
+        ]
+      ],
+      "n_abnormal": 494,
+      "n_normal": 38,
+      "normal_precision": 0.19745222929936307,
+      "normal_recall": 0.8157894736842105,
+      "roc_auc": 0.881578947368421,
+      "threshold": 0.5
+    },
+    "fold_mean_fusion_macro_f1": 0.2678923746462964,
+    "heldout_temporal_fold_mean": 0.22565855172353833,
+    "note": "Completion/summary checksum checked, not independently audited. In-sample/heldout gap; clip sampling differs.",
+    "pooled_fusion_macro_f1": 0.2749963360046742,
+    "train_grid_macro_f1": 0.9934658523412224
+  }
+}

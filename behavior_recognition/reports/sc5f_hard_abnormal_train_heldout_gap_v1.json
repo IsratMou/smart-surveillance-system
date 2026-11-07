@@ -1,0 +1,502 @@
+{
+  "build": "SC5F-38-TRAIN-HELDOUT-GAP-v1",
+  "folds": [
+    {
+      "fold": 1,
+      "ucf_heldout": {
+        "average_precision": 0.9920441761978626,
+        "n": 107,
+        "n_abnormal": 100,
+        "n_normal": 7,
+        "roc_auc": 0.8899999999999999,
+        "thresholds": {
+          "0.30": {
+            "abnormal_miss_count": 3,
+            "abnormal_miss_rate": 0.03,
+            "abnormal_recall": 0.97,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                1,
+                6
+              ],
+              [
+                3,
+                97
+              ]
+            ],
+            "normal_precision": 0.25,
+            "normal_recall": 0.14285714285714285
+          },
+          "0.50": {
+            "abnormal_miss_count": 4,
+            "abnormal_miss_rate": 0.04,
+            "abnormal_recall": 0.96,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                1,
+                6
+              ],
+              [
+                4,
+                96
+              ]
+            ],
+            "normal_precision": 0.2,
+            "normal_recall": 0.14285714285714285
+          }
+        }
+      },
+      "ucf_training": {
+        "average_precision": 1.0,
+        "n": 425,
+        "n_abnormal": 394,
+        "n_normal": 31,
+        "roc_auc": 1.0,
+        "thresholds": {
+          "0.30": {
+            "abnormal_miss_count": 0,
+            "abnormal_miss_rate": 0.0,
+            "abnormal_recall": 1.0,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                31,
+                0
+              ],
+              [
+                0,
+                394
+              ]
+            ],
+            "normal_precision": 1.0,
+            "normal_recall": 1.0
+          },
+          "0.50": {
+            "abnormal_miss_count": 0,
+            "abnormal_miss_rate": 0.0,
+            "abnormal_recall": 1.0,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                31,
+                0
+              ],
+              [
+                0,
+                394
+              ]
+            ],
+            "normal_precision": 1.0,
+            "normal_recall": 1.0
+          }
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "ucf_heldout": {
+        "average_precision": 0.9939223960432666,
+        "n": 107,
+        "n_abnormal": 99,
+        "n_normal": 8,
+        "roc_auc": 0.9280303030303031,
+        "thresholds": {
+          "0.30": {
+            "abnormal_miss_count": 2,
+            "abnormal_miss_rate": 0.020202020202020204,
+            "abnormal_recall": 0.9797979797979798,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                97
+              ]
+            ],
+            "normal_precision": 0.3333333333333333,
+            "normal_recall": 0.125
+          },
+          "0.50": {
+            "abnormal_miss_count": 2,
+            "abnormal_miss_rate": 0.020202020202020204,
+            "abnormal_recall": 0.9797979797979798,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                97
+              ]
+            ],
+            "normal_precision": 0.5,
+            "normal_recall": 0.25
+          }
+        }
+      },
+      "ucf_training": {
+        "average_precision": 1.0,
+        "n": 425,
+        "n_abnormal": 395,
+        "n_normal": 30,
+        "roc_auc": 1.0,
+        "thresholds": {
+          "0.30": {
+            "abnormal_miss_count": 0,
+            "abnormal_miss_rate": 0.0,
+            "abnormal_recall": 1.0,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                30,
+                0
+              ],
+              [
+                0,
+                395
+              ]
+            ],
+            "normal_precision": 1.0,
+            "normal_recall": 1.0
+          },
+          "0.50": {
+            "abnormal_miss_count": 0,
+            "abnormal_miss_rate": 0.0,
+            "abnormal_recall": 1.0,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                30,
+                0
+              ],
+              [
+                0,
+                395
+              ]
+            ],
+            "normal_precision": 1.0,
+            "normal_recall": 1.0
+          }
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "ucf_heldout": {
+        "average_precision": 0.998302225871068,
+        "n": 106,
+        "n_abnormal": 98,
+        "n_normal": 8,
+        "roc_auc": 0.9783163265306122,
+        "thresholds": {
+          "0.30": {
+            "abnormal_miss_count": 1,
+            "abnormal_miss_rate": 0.01020408163265306,
+            "abnormal_recall": 0.9897959183673469,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                97
+              ]
+            ],
+            "normal_precision": 0.0,
+            "normal_recall": 0.0
+          },
+          "0.50": {
+            "abnormal_miss_count": 1,
+            "abnormal_miss_rate": 0.01020408163265306,
+            "abnormal_recall": 0.9897959183673469,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                97
+              ]
+            ],
+            "normal_precision": 0.75,
+            "normal_recall": 0.375
+          }
+        }
+      },
+      "ucf_training": {
+        "average_precision": 1.0,
+        "n": 426,
+        "n_abnormal": 396,
+        "n_normal": 30,
+        "roc_auc": 1.0,
+        "thresholds": {
+          "0.30": {
+            "abnormal_miss_count": 0,
+            "abnormal_miss_rate": 0.0,
+            "abnormal_recall": 1.0,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                30,
+                0
+              ],
+              [
+                0,
+                396
+              ]
+            ],
+            "normal_precision": 1.0,
+            "normal_recall": 1.0
+          },
+          "0.50": {
+            "abnormal_miss_count": 0,
+            "abnormal_miss_rate": 0.0,
+            "abnormal_recall": 1.0,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                30,
+                0
+              ],
+              [
+                0,
+                396
+              ]
+            ],
+            "normal_precision": 1.0,
+            "normal_recall": 1.0
+          }
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "ucf_heldout": {
+        "average_precision": 0.9866561146207962,
+        "n": 106,
+        "n_abnormal": 98,
+        "n_normal": 8,
+        "roc_auc": 0.8762755102040816,
+        "thresholds": {
+          "0.30": {
+            "abnormal_miss_count": 1,
+            "abnormal_miss_rate": 0.01020408163265306,
+            "abnormal_recall": 0.9897959183673469,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                4,
+                4
+              ],
+              [
+                1,
+                97
+              ]
+            ],
+            "normal_precision": 0.8,
+            "normal_recall": 0.5
+          },
+          "0.50": {
+            "abnormal_miss_count": 2,
+            "abnormal_miss_rate": 0.02040816326530612,
+            "abnormal_recall": 0.9795918367346939,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                4,
+                4
+              ],
+              [
+                2,
+                96
+              ]
+            ],
+            "normal_precision": 0.6666666666666666,
+            "normal_recall": 0.5
+          }
+        }
+      },
+      "ucf_training": {
+        "average_precision": 1.0,
+        "n": 426,
+        "n_abnormal": 396,
+        "n_normal": 30,
+        "roc_auc": 1.0,
+        "thresholds": {
+          "0.30": {
+            "abnormal_miss_count": 0,
+            "abnormal_miss_rate": 0.0,
+            "abnormal_recall": 1.0,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                30,
+                0
+              ],
+              [
+                0,
+                396
+              ]
+            ],
+            "normal_precision": 1.0,
+            "normal_recall": 1.0
+          },
+          "0.50": {
+            "abnormal_miss_count": 0,
+            "abnormal_miss_rate": 0.0,
+            "abnormal_recall": 1.0,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                30,
+                0
+              ],
+              [
+                0,
+                396
+              ]
+            ],
+            "normal_precision": 1.0,
+            "normal_recall": 1.0
+          }
+        }
+      }
+    },
+    {
+      "fold": 5,
+      "ucf_heldout": {
+        "average_precision": 0.9814014359231529,
+        "n": 106,
+        "n_abnormal": 99,
+        "n_normal": 7,
+        "roc_auc": 0.8080808080808081,
+        "thresholds": {
+          "0.30": {
+            "abnormal_miss_count": 2,
+            "abnormal_miss_rate": 0.020202020202020204,
+            "abnormal_recall": 0.9797979797979798,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                97
+              ]
+            ],
+            "normal_precision": 0.6,
+            "normal_recall": 0.42857142857142855
+          },
+          "0.50": {
+            "abnormal_miss_count": 2,
+            "abnormal_miss_rate": 0.020202020202020204,
+            "abnormal_recall": 0.9797979797979798,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                97
+              ]
+            ],
+            "normal_precision": 0.6,
+            "normal_recall": 0.42857142857142855
+          }
+        }
+      },
+      "ucf_training": {
+        "average_precision": 1.0,
+        "n": 426,
+        "n_abnormal": 395,
+        "n_normal": 31,
+        "roc_auc": 1.0,
+        "thresholds": {
+          "0.30": {
+            "abnormal_miss_count": 0,
+            "abnormal_miss_rate": 0.0,
+            "abnormal_recall": 1.0,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                31,
+                0
+              ],
+              [
+                0,
+                395
+              ]
+            ],
+            "normal_precision": 1.0,
+            "normal_recall": 1.0
+          },
+          "0.50": {
+            "abnormal_miss_count": 0,
+            "abnormal_miss_rate": 0.0,
+            "abnormal_recall": 1.0,
+            "confusion_true_rows_pred_columns_normal_abnormal": [
+              [
+                31,
+                0
+              ],
+              [
+                0,
+                395
+              ]
+            ],
+            "normal_precision": 1.0,
+            "normal_recall": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "gpu_used": 0,
+  "limitations": "In-sample UCF training features are compared with fold-heldout UCF features; ShanghaiTech training samples excluded from train metrics but included in the learned binary head. Train videos recur across folds, not independent. Train uses four grid16 clips/video, heldout uses variable eval-P2 clips; clip sampling and optimization exposure differ, so any gap is an indicator only, not proof or quantified attribution of overfitting. Same development folds repeatedly inspected; threshold .30 post-hoc. No raw clips, model re-forward, sealed test, 14-class assessment or deployment guarantee.",
+  "mean_fold_auc_gap_train_minus_heldout": 0.10385941043083913,
+  "mean_fold_auc_heldout": 0.8961405895691609,
+  "mean_fold_auc_train": 1.0,
+  "pooled_heldout": {
+    "average_precision": 0.9900074831740985,
+    "n": 532,
+    "n_abnormal": 494,
+    "n_normal": 38,
+    "roc_auc": 0.8961218836565097,
+    "thresholds": {
+      "0.30": {
+        "abnormal_miss_count": 9,
+        "abnormal_miss_rate": 0.018218623481781375,
+        "abnormal_recall": 0.9817813765182186,
+        "confusion_true_rows_pred_columns_normal_abnormal": [
+          [
+            9,
+            29
+          ],
+          [
+            9,
+            485
+          ]
+        ],
+        "normal_precision": 0.5,
+        "normal_recall": 0.23684210526315788
+      },
+      "0.50": {
+        "abnormal_miss_count": 11,
+        "abnormal_miss_rate": 0.022267206477732792,
+        "abnormal_recall": 0.9777327935222672,
+        "confusion_true_rows_pred_columns_normal_abnormal": [
+          [
+            13,
+            25
+          ],
+          [
+            11,
+            483
+          ]
+        ],
+        "normal_precision": 0.5416666666666666,
+        "normal_recall": 0.34210526315789475
+      }
+    }
+  },
+  "prior_audit_sha256": "3de2d65d86f3aedf87f13ed9be6e0141753aa2afa44f728d6a7a130223279cb0",
+  "prior_feature_audit_sha256": "aea1617dca12e95ce3ceb80a8d47d5beb4be6176ddf50e302939ec03f6cf322e",
+  "sht_test_opened": 0,
+  "test_opened": 0
+}

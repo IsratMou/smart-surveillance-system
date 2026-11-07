@@ -1,0 +1,155 @@
+{
+  "build": "SC5F-35-ABNORMAL-CLASS-MISSES-v1",
+  "gpu_used": 0,
+  "limitations": "Post-hoc exploration on previously inspected UCF development OOF predictions; each abnormal class has only 38 videos. Binary abnormal-vs-normal mistakes, NOT 14-way class confusion, temporal localization, test results, calibrated thresholds or deployment safety guarantees. No GPU re-forward or source-video verification.",
+  "n_videos": 532,
+  "results": {
+    "0.30": {
+      "abnormal_misses_total": 9,
+      "per_class": {
+        "Abuse": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "Arrest": {
+          "abnormal_miss_rate": 0.07894736842105263,
+          "missed_as_normal": 3,
+          "n": 38
+        },
+        "Arson": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "Assault": {
+          "abnormal_miss_rate": 0.05263157894736842,
+          "missed_as_normal": 2,
+          "n": 38
+        },
+        "Burglary": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "Explosion": {
+          "abnormal_miss_rate": 0.02631578947368421,
+          "missed_as_normal": 1,
+          "n": 38
+        },
+        "Fighting": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "RoadAccidents": {
+          "abnormal_miss_rate": 0.02631578947368421,
+          "missed_as_normal": 1,
+          "n": 38
+        },
+        "Robbery": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "Shooting": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "Shoplifting": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "Stealing": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "Vandalism": {
+          "abnormal_miss_rate": 0.05263157894736842,
+          "missed_as_normal": 2,
+          "n": 38
+        }
+      }
+    },
+    "0.50": {
+      "abnormal_misses_total": 11,
+      "per_class": {
+        "Abuse": {
+          "abnormal_miss_rate": 0.02631578947368421,
+          "missed_as_normal": 1,
+          "n": 38
+        },
+        "Arrest": {
+          "abnormal_miss_rate": 0.07894736842105263,
+          "missed_as_normal": 3,
+          "n": 38
+        },
+        "Arson": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "Assault": {
+          "abnormal_miss_rate": 0.05263157894736842,
+          "missed_as_normal": 2,
+          "n": 38
+        },
+        "Burglary": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "Explosion": {
+          "abnormal_miss_rate": 0.02631578947368421,
+          "missed_as_normal": 1,
+          "n": 38
+        },
+        "Fighting": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "RoadAccidents": {
+          "abnormal_miss_rate": 0.02631578947368421,
+          "missed_as_normal": 1,
+          "n": 38
+        },
+        "Robbery": {
+          "abnormal_miss_rate": 0.02631578947368421,
+          "missed_as_normal": 1,
+          "n": 38
+        },
+        "Shooting": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "Shoplifting": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "Stealing": {
+          "abnormal_miss_rate": 0.0,
+          "missed_as_normal": 0,
+          "n": 38
+        },
+        "Vandalism": {
+          "abnormal_miss_rate": 0.05263157894736842,
+          "missed_as_normal": 2,
+          "n": 38
+        }
+      }
+    }
+  },
+  "source_audit_sha256": "aea1617dca12e95ce3ceb80a8d47d5beb4be6176ddf50e302939ec03f6cf322e",
+  "source_sensitivity_sha256": "a7d969eb6ba2fbcb78270f81b9ba86ccd2770b8b36cba313187d9e4b4977c5e6",
+  "test_opened": 0,
+  "thresholds": [
+    0.3,
+    0.5
+  ]
+}

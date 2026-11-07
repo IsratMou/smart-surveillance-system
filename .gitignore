@@ -138,6 +138,13 @@ weapon-detection-*/
 *.pkl
 *.pickle
 
+# YOLO cache files
+*.cache
+labels.cache
+
+# Synthetic data dirs
+cctv_synth/
+cctv_synth_*/
 
 # ============================================================
 # 5. MODEL WEIGHTS & CHECKPOINTS (NEVER COMMIT)
@@ -326,7 +333,14 @@ ehthumbs_vista.db
 *.cubin
 *.fatbin
 
+# Backups
+*.bak_*
+
+# Sealed test data (CRITICAL - never upload)
+*test_001*
+*official_test*
 
 # ============================================================
 # End of .gitignore
 # ============================================================
+

@@ -1,0 +1,578 @@
+{
+  "artifact_set": "MOD2-CLOSE-v2",
+  "created_local_date": "2026-11-06",
+  "timezone": "Asia/Dhaka",
+  "module": "Module 2 - Video Swin behaviour recognition",
+  "status": "CLOSED - exploratory research baseline, frozen for this thesis version",
+  "decision": "No further Module 2 experimentation. Artifacts preserved and hashed. Proceed to Module 3 with the exported prediction table. Any future improvement must be a new version with downstream retraining.",
+  "scope": {
+    "development_videos": 532,
+    "videos_per_class": 38,
+    "folds": 5,
+    "fold_sizes": [
+      107,
+      107,
+      106,
+      106,
+      106
+    ],
+    "normal_videos": 38,
+    "abnormal_videos": 494,
+    "class_order": [
+      "Abuse",
+      "Arrest",
+      "Arson",
+      "Assault",
+      "Burglary",
+      "Explosion",
+      "Fighting",
+      "Normal_Videos_event",
+      "RoadAccidents",
+      "Robbery",
+      "Shooting",
+      "Shoplifting",
+      "Stealing",
+      "Vandalism"
+    ],
+    "not_a_test_set": true,
+    "folds_repeatedly_inspected": true,
+    "source_disjointness_established": false
+  },
+  "primary_metric": {
+    "name": "pooled video-level 14-class macro-F1 (OOF)",
+    "reference_variant": "nb5ep/fusion_top_quarter",
+    "value": 0.2825486291485196,
+    "fold_mean": 0.2661755357411269,
+    "fold_sd": 0.02880704402488832,
+    "accuracy": 0.2951127819548872,
+    "bootstrap95_ci": [
+      0.24425884024806688,
+      0.31679217675255966
+    ],
+    "target_range": [
+      0.5,
+      0.7
+    ],
+    "target_met": false
+  },
+  "ladder": {
+    "nb5ep/fusion_top_quarter": {
+      "pooled": 0.2825486291485196,
+      "foldmean": 0.2661755357411269,
+      "foldsd": 0.02880704402488832,
+      "acc": 0.2951127819548872,
+      "desc": "A  Swin(NB,5ep) top-quarter + CLIP 50/50"
+    },
+    "nb5ep/fusion_50_50": {
+      "pooled": 0.26071600624300356,
+      "foldmean": 0.250011332812598,
+      "foldsd": 0.02109428094377265,
+      "acc": 0.2725563909774436,
+      "desc": "B  Swin(NB,5ep) mean-prob   + CLIP 50/50"
+    },
+    "nb5ep/swin_top_quarter": {
+      "pooled": 0.2530766569610846,
+      "foldmean": 0.2424855873543294,
+      "foldsd": 0.02416000542819033,
+      "acc": 0.2650375939849624,
+      "desc": "C  Swin(NB,5ep) top-quarter (no CLIP)"
+    },
+    "nb5ep/swin_logit_mean": {
+      "pooled": 0.24263778287669077,
+      "foldmean": 0.22919629985672701,
+      "foldsd": 0.008098741177175248,
+      "acc": 0.2518796992481203,
+      "desc": "D  Swin(NB,5ep) logit-mean  (no CLIP)"
+    },
+    "nb5ep/swin_uniform": {
+      "pooled": 0.24364214940558052,
+      "foldmean": 0.22979759091765128,
+      "foldsd": 0.01527869022317718,
+      "acc": 0.25375939849624063,
+      "desc": "E  Swin(NB,5ep) mean-prob   (no CLIP)"
+    },
+    "nb5ep/clip_only": {
+      "pooled": 0.23646001142676898,
+      "foldmean": 0.22833852854834147,
+      "foldsd": 0.06289560833409014,
+      "acc": 0.2593984962406015,
+      "desc": "F  CLIP zero-shot only"
+    },
+    "unw5ep/fusion_top_quarter": {
+      "pooled": 0.279215071341846,
+      "foldmean": 0.2704892208332875,
+      "foldsd": 0.02101336166980627,
+      "acc": 0.2894736842105263,
+      "desc": "G  Swin(unw,5ep) top-quarter + CLIP 50/50"
+    },
+    "unw5ep/fusion_50_50": {
+      "pooled": 0.26439742789741805,
+      "foldmean": 0.25465630607109946,
+      "foldsd": 0.018749671320587323,
+      "acc": 0.2706766917293233,
+      "desc": "H  Swin(unw,5ep) mean-prob   + CLIP 50/50"
+    },
+    "unw5ep/swin_logit_mean": {
+      "pooled": 0.2554592568456114,
+      "foldmean": 0.2403733339610597,
+      "foldsd": 0.024202918303719807,
+      "acc": 0.2575187969924812,
+      "desc": "I  Swin(unw,5ep) logit-mean  (no CLIP)"
+    },
+    "exp2ep/fixed_50_50_fusion": {
+      "pooled": 0.27568090142377977,
+      "foldmean": 0.26744460662830755,
+      "foldsd": 0.023974525496306378,
+      "acc": 0.28383458646616544,
+      "desc": "J  Swin(2ep) mean-prob      + CLIP 50/50"
+    },
+    "exp2ep/swin_logit_mean": {
+      "pooled": 0.2534777714472808,
+      "foldmean": 0.24160900882559347,
+      "foldsd": 0.02235994259464267,
+      "acc": 0.2556390977443609,
+      "desc": "K  Swin(2ep) logit-mean     (no CLIP)"
+    }
+  },
+  "statistical_separability": [
+    {
+      "comparison": "+CLIP  vs  no CLIP",
+      "delta": 0.02947197218743497,
+      "ci95": [
+        0.00547107756008214,
+        0.05484435509126989
+      ],
+      "p_two_sided_raw": 0.016999999999999904,
+      "p_holm": 0.10199999999999942,
+      "ci_excludes_zero": true,
+      "survives_holm_and_ci": false
+    },
+    {
+      "comparison": "top-quarter  vs  logit-mean",
+      "delta": 0.01043887408439384,
+      "ci95": [
+        0.0011157855866100227,
+        0.02046083802776772
+      ],
+      "p_two_sided_raw": 0.02200000000000002,
+      "p_holm": 0.1100000000000001,
+      "ci_excludes_zero": true,
+      "survives_holm_and_ci": false
+    },
+    {
+      "comparison": "top-quarter  vs  mean-prob aggregation",
+      "delta": 0.02183262290551602,
+      "ci95": [
+        0.0014859694323689943,
+        0.04317840962240036
+      ],
+      "p_two_sided_raw": 0.028000000000000025,
+      "p_holm": 0.1120000000000001,
+      "ci_excludes_zero": true,
+      "survives_holm_and_ci": false
+    },
+    {
+      "comparison": "Swin+CLIP  vs  CLIP alone",
+      "delta": 0.0460886177217506,
+      "ci95": [
+        0.004250161960128982,
+        0.08872457304358022
+      ],
+      "p_two_sided_raw": 0.03400000000000003,
+      "p_holm": 0.1120000000000001,
+      "ci_excludes_zero": true,
+      "survives_holm_and_ci": false
+    },
+    {
+      "comparison": "5-epoch  vs  2-epoch",
+      "delta": -0.014964895180776205,
+      "ci95": [
+        -0.05136771087884965,
+        0.02104887151532614
+      ],
+      "p_two_sided_raw": 0.418,
+      "p_holm": 0.836,
+      "ci_excludes_zero": false,
+      "survives_holm_and_ci": false
+    },
+    {
+      "comparison": "normal-balanced  vs  unweighted",
+      "delta": 0.003333557806673604,
+      "ci95": [
+        -0.031274636372813386,
+        0.03617381060054614
+      ],
+      "p_two_sided_raw": 0.8049999999999999,
+      "p_holm": 0.836,
+      "ci_excludes_zero": false,
+      "survives_holm_and_ci": false
+    }
+  ],
+  "baselines": {
+    "all_normal_macro_f1": 0.009524,
+    "prior_argmax_macro_f1": 0.009524,
+    "chance_accuracy_14_balanced": 0.07142857142857142,
+    "note_chance": "1/14 = 0.071429 is chance ACCURACY, not chance macro-F1. The observed random-prediction null mean macro-F1 was 0.071057, which is numerically similar but a different quantity. Do not conflate the two in the thesis.",
+    "all_abnormal_binary_accuracy": 0.9285714285714286,
+    "headb_gate_plus_13way_argmax_macro_f1": 0.253104
+  },
+  "binary_head_cell31": {
+    "source_run": "runs/sc5f_sht_ucf_frozen_headb_v1",
+    "pooled_roc_auc": 0.8963882378009802,
+    "average_precision": 0.990043244034886,
+    "threshold_sweep": [
+      {
+        "threshold": 0.0,
+        "normal_correct": 0,
+        "n_normal": 38,
+        "normal_recall": 0.0,
+        "abnormal_miss": 0,
+        "n_abnormal": 494,
+        "abnormal_miss_rate": 0.0,
+        "confusion_true_rows_normal_pred_norm_abn": [
+          [
+            0,
+            38
+          ],
+          [
+            0,
+            494
+          ]
+        ]
+      },
+      {
+        "threshold": 0.1,
+        "normal_correct": 1,
+        "n_normal": 38,
+        "normal_recall": 0.02631578947368421,
+        "abnormal_miss": 2,
+        "n_abnormal": 494,
+        "abnormal_miss_rate": 0.004048582995951417,
+        "confusion_true_rows_normal_pred_norm_abn": [
+          [
+            1,
+            37
+          ],
+          [
+            2,
+            492
+          ]
+        ]
+      },
+      {
+        "threshold": 0.2,
+        "normal_correct": 5,
+        "n_normal": 38,
+        "normal_recall": 0.13157894736842105,
+        "abnormal_miss": 4,
+        "n_abnormal": 494,
+        "abnormal_miss_rate": 0.008097165991902834,
+        "confusion_true_rows_normal_pred_norm_abn": [
+          [
+            5,
+            33
+          ],
+          [
+            4,
+            490
+          ]
+        ]
+      },
+      {
+        "threshold": 0.3,
+        "normal_correct": 9,
+        "n_normal": 38,
+        "normal_recall": 0.23684210526315788,
+        "abnormal_miss": 9,
+        "n_abnormal": 494,
+        "abnormal_miss_rate": 0.018218623481781375,
+        "confusion_true_rows_normal_pred_norm_abn": [
+          [
+            9,
+            29
+          ],
+          [
+            9,
+            485
+          ]
+        ]
+      },
+      {
+        "threshold": 0.4,
+        "normal_correct": 11,
+        "n_normal": 38,
+        "normal_recall": 0.2894736842105263,
+        "abnormal_miss": 11,
+        "n_abnormal": 494,
+        "abnormal_miss_rate": 0.022267206477732792,
+        "confusion_true_rows_normal_pred_norm_abn": [
+          [
+            11,
+            27
+          ],
+          [
+            11,
+            483
+          ]
+        ]
+      },
+      {
+        "threshold": 0.5,
+        "normal_correct": 13,
+        "n_normal": 38,
+        "normal_recall": 0.34210526315789475,
+        "abnormal_miss": 11,
+        "n_abnormal": 494,
+        "abnormal_miss_rate": 0.022267206477732792,
+        "confusion_true_rows_normal_pred_norm_abn": [
+          [
+            13,
+            25
+          ],
+          [
+            11,
+            483
+          ]
+        ]
+      },
+      {
+        "threshold": 0.6,
+        "normal_correct": 14,
+        "n_normal": 38,
+        "normal_recall": 0.3684210526315789,
+        "abnormal_miss": 16,
+        "n_abnormal": 494,
+        "abnormal_miss_rate": 0.032388663967611336,
+        "confusion_true_rows_normal_pred_norm_abn": [
+          [
+            14,
+            24
+          ],
+          [
+            16,
+            478
+          ]
+        ]
+      },
+      {
+        "threshold": 0.7,
+        "normal_correct": 20,
+        "n_normal": 38,
+        "normal_recall": 0.5263157894736842,
+        "abnormal_miss": 22,
+        "n_abnormal": 494,
+        "abnormal_miss_rate": 0.044534412955465584,
+        "confusion_true_rows_normal_pred_norm_abn": [
+          [
+            20,
+            18
+          ],
+          [
+            22,
+            472
+          ]
+        ]
+      },
+      {
+        "threshold": 0.8,
+        "normal_correct": 23,
+        "n_normal": 38,
+        "normal_recall": 0.6052631578947368,
+        "abnormal_miss": 29,
+        "n_abnormal": 494,
+        "abnormal_miss_rate": 0.058704453441295545,
+        "confusion_true_rows_normal_pred_norm_abn": [
+          [
+            23,
+            15
+          ],
+          [
+            29,
+            465
+          ]
+        ]
+      },
+      {
+        "threshold": 0.9,
+        "normal_correct": 27,
+        "n_normal": 38,
+        "normal_recall": 0.7105263157894737,
+        "abnormal_miss": 46,
+        "n_abnormal": 494,
+        "abnormal_miss_rate": 0.0931174089068826,
+        "confusion_true_rows_normal_pred_norm_abn": [
+          [
+            27,
+            11
+          ],
+          [
+            46,
+            448
+          ]
+        ]
+      }
+    ],
+    "n_note": "38 normal vs 494 abnormal. Reporting accuracy alone is misleading."
+  },
+  "per_class_reference": [
+    {
+      "class": "Abuse",
+      "n": 38,
+      "f1": 0.4788732394366197
+    },
+    {
+      "class": "Arrest",
+      "n": 38,
+      "f1": 0.25287356321839083
+    },
+    {
+      "class": "Arson",
+      "n": 38,
+      "f1": 0.2682926829268293
+    },
+    {
+      "class": "Assault",
+      "n": 38,
+      "f1": 0.08
+    },
+    {
+      "class": "Burglary",
+      "n": 38,
+      "f1": 0.22580645161290322
+    },
+    {
+      "class": "Explosion",
+      "n": 38,
+      "f1": 0.32786885245901637
+    },
+    {
+      "class": "Fighting",
+      "n": 38,
+      "f1": 0.2608695652173913
+    },
+    {
+      "class": "Normal_Videos_event",
+      "n": 38,
+      "f1": 0.3870967741935484
+    },
+    {
+      "class": "RoadAccidents",
+      "n": 38,
+      "f1": 0.32727272727272727
+    },
+    {
+      "class": "Robbery",
+      "n": 38,
+      "f1": 0.36363636363636365
+    },
+    {
+      "class": "Shooting",
+      "n": 38,
+      "f1": 0.11320754716981132
+    },
+    {
+      "class": "Shoplifting",
+      "n": 38,
+      "f1": 0.34210526315789475
+    },
+    {
+      "class": "Stealing",
+      "n": 38,
+      "f1": 0.3055555555555556
+    },
+    {
+      "class": "Vandalism",
+      "n": 38,
+      "f1": 0.2222222222222222
+    }
+  ],
+  "sealed_test_statement": {
+    "split": "metadata/Action_Regnition_splits/test_001.txt",
+    "status": "sealed after one authorised scoring + independent audit",
+    "historical_result_only_for_pinned_A2_checkpoint": {
+      "accuracy": 0.202381,
+      "macro_f1": 0.193714,
+      "macro_precision": 0.228119,
+      "macro_recall": 0.202381,
+      "videos": 168,
+      "clips": 1251
+    },
+    "permitted_claim": "A2 met the pre-declared CONF-F234-v1 rule on validation.",
+    "forbidden": [
+      "re-scoring test_001",
+      "comparing any other checkpoint on test_001",
+      "tuning on test_001 results",
+      "describing the A2 test figure as performance of the Swin+CLIP or Module 3 system",
+      "substituting Anomaly_Test.txt or Testing_Normal_Videos.zip for this split"
+    ],
+    "opened_by_this_closeout": false
+  },
+  "claims_ledger": {
+    "supported_by_this_evidence": [
+      "Reference configuration: Swin(normal-balanced, 5-epoch) top-quarter clip-probability pooling fused 50/50 with frozen CLIP, pooled OOF video macro-F1 = 0.282549 (95% CI 0.244259-0.316792), fold mean 0.266176.",
+      "Adding frozen CLIP to Swin changes pooled macro-F1 by +0.0295 (95% CI +0.0055 to +0.0548) - NOMINAL only; it does not survive Holm correction.",
+      "Classwise top-quarter pooling differs from plain mean-probability pooling by +0.0218 (95% CI +0.0015 to +0.0432) - NOMINAL only.",
+      "Swin+CLIP differs from CLIP alone by +0.0461 (95% CI +0.0043 to +0.0887): the uncorrected CI excludes zero, but the Holm-adjusted p does not clear 0.05, so this is suggestive exploratory evidence, not a confirmed gain.",
+      "The system performs far above chance (label-permutation null 95th percentile 0.0854 vs observed 0.2825).",
+      "Head A adds information beyond a binary abnormal gate (binary gate + 13-way argmax reaches 0.253104 vs 0.282549 for full Head A)."
+    ],
+    "NOT_supported": [
+      "That the 0.50-0.70 macro-F1 target was met (it was not).",
+      "That normal-balanced class weighting helps: delta +0.0033, 95% CI -0.0313 to +0.0362 includes zero.",
+      "That more epochs help: 5-epoch minus 2-epoch = -0.0150, CI -0.0514 to +0.0210, includes zero.",
+      "That any variant is a confirmed improvement: 0 of 6 deltas survive Holm correction across all six comparisons, so every delta is nominal / suggestive exploratory evidence only.",
+      "That any variant is a confirmed improvement rather than an exploratory observation on repeatedly-inspected development folds.",
+      "That the model generalises: no independent source-disjoint held-out set exists.",
+      "That a specific binary threshold guarantees <=2%% abnormal miss rate.",
+      "That ROC-AUC ~0.90 equals 90%% accuracy or 90%% normal recall.",
+      "That the five-fold models form a validated ensemble or a full-data refit.",
+      "Any performance number for a hypothetical Module 3 fusion system."
+    ]
+  },
+  "multiple_comparison_summary": {
+    "n_comparisons": 6,
+    "n_raw_ci_excludes_zero": 4,
+    "n_survives_holm_and_ci": 0,
+    "conclusion": "No comparison survives Holm correction across the six deltas. Deltas whose uncorrected CI excludes zero must be reported as NOMINAL / SUGGESTIVE exploratory evidence, not as confirmed improvements. With 532 videos and six correlated comparisons this is the expected outcome and is stated as a limitation."
+  },
+  "multiple_comparison_note": "Six paired deltas were evaluated on the same 532 videos. Per-comparison 95% CIs are reported, plus Holm-adjusted p-values. Only comparisons marked survives_holm_and_ci=True should be described as supported.",
+  "limitations": [
+    "All five folds had already been inspected during exploratory work; these are development figures, not an untouched test estimate.",
+    "Fold membership is video-ID disjoint only. Source/camera/near-duplicate separation is NOT established.",
+    "38 normal videos versus 494 abnormal videos; binary normal recall is estimated from very few positive (normal) examples.",
+    "A consistently large train-to-heldout gap was observed across experiments. The cause is not uniquely identified (backbone, head, sampling, weak labels, small n).",
+    "Top-quarter pooling is a heuristic, not temporal localisation.",
+    "The CLIP branch is frozen zero-shot with one fixed prompt per class; prompts were not tuned.",
+    "SHT original-training normals were permitted for Head B only; the SHT cross-domain arm (Arm C) was NOT promoted (below its pre-declared gate).",
+    "The 773 provisional UCF normal candidates were never used for training; source/test separation is unresolved."
+  ],
+  "module3_handoff": {
+    "frozen_inputs": {
+      "npz": "runs/mod2_closeout_v1/mod2_oof_predictions_v1.npz",
+      "csv": "runs/mod2_closeout_v1/mod2_oof_predictions_v1.csv",
+      "manifest": "runs/mod2_closeout_v1/mod2_predictions_manifest_v1.json"
+    },
+    "join_key": "video (relative path) / video_id - NOT the class folder",
+    "probability_blocks": {
+      "p_*": "fused reference",
+      "sw_*": "Swin top-quarter",
+      "cl_*": "CLIP zero-shot"
+    },
+    "binary_heads": [
+      "abn_prob_headb (Cell 31)",
+      "abn_prob_joint"
+    ],
+    "requirements_on_module1_side": [
+      "One row per the SAME underlying UCF video; class-folder matching is not a join.",
+      "Detector output must be out-of-fold with respect to the same 5 folds, or the fusion MLP will train on a detector that already saw the video.",
+      "Risk labels do not exist. Any rule-derived risk target must be named a rule-based label and must not be reported against human ground truth.",
+      "Module 1 was never run on UCF-Crime videos; that pairing is NOT produced by Module 2 and must not be assumed."
+    ],
+    "versioning": "If the Swin weights, aggregation or CLIP checkpoint change, the probability distributions change even though the shape is unchanged; the downstream MLP must be retrained and re-evaluated. Keep this artifact set for rollback."
+  },
+  "artifacts_sha256": {
+    "mod2_oof_predictions_v1.csv": "c334060a5683ba92931ea1a0d29ba1d881edce79654a807ac8aef8b7be6eb2da",
+    "mod2_oof_predictions_v1.npz": "b636141bdd368f8f8c0ad77c5ec1b6794377ea0488852e401a2f09047242093a",
+    "mod2_predictions_manifest_v1.json": "294c2a00e267fc042b6806cd670e37b5bdd2f0f6ab32a35f9b5b47004cc8506a"
+  }
+}

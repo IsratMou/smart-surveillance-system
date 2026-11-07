@@ -1,0 +1,23 @@
+{
+  "build": "SC5F-11-ENGINE-DRYRUN",
+  "cudnn_version": 91002,
+  "engine_sha256": "115e34b21053c33fbbed9b3e3fc30fbb8291cb9444532dc7301079594e927ef2",
+  "fold": 1,
+  "fold_heldout_videos": 107,
+  "fold_train_videos": 425,
+  "gpu_nvidia_smi": "NVIDIA GeForce RTX 4080, 610.88, 16376 MiB",
+  "heldout_clip_reads": 0,
+  "model_forward": 0,
+  "numpy": "2.5.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "protocol_sha256": "c19683abb75c3378b6d42c1502b8a1ec6d0d202f402e6372b1979979e9478311",
+  "purpose": "environment snapshot before exploratory fold-1 training",
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "python_executable": "D:\\mou-129\\thesis_project\\.venv\\Scripts\\python.exe",
+  "scikit_learn": "1.9.1",
+  "test_clip_reads": 0,
+  "torch": "2.14.1+cu126",
+  "torch_cuda": "12.6",
+  "torchvision": "0.29.1+cu126",
+  "verified_training_clips": 14
+}

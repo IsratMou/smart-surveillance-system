@@ -1,0 +1,165 @@
+{
+  "baseline_pooled": {
+    "0.30": {
+      "abnormal_count": 494,
+      "abnormal_miss_count": 9,
+      "abnormal_miss_rate": 0.018218623481781375,
+      "abnormal_precision": 0.943579766536965,
+      "abnormal_recall": 0.9817813765182186,
+      "accuracy": 0.9285714285714286,
+      "average_precision": 0.990043244034886,
+      "balanced_accuracy": 0.6093117408906883,
+      "confusion_true_rows_normal_abnormal": [
+        [
+          9,
+          29
+        ],
+        [
+          9,
+          485
+        ]
+      ],
+      "normal_count": 38,
+      "normal_precision": 0.5,
+      "normal_recall": 0.23684210526315788,
+      "roc_auc": 0.8963882378009802,
+      "threshold": 0.3
+    },
+    "0.50": {
+      "abnormal_count": 494,
+      "abnormal_miss_count": 11,
+      "abnormal_miss_rate": 0.022267206477732792,
+      "abnormal_precision": 0.9507874015748031,
+      "abnormal_recall": 0.9777327935222672,
+      "accuracy": 0.9323308270676691,
+      "average_precision": 0.990043244034886,
+      "balanced_accuracy": 0.659919028340081,
+      "confusion_true_rows_normal_abnormal": [
+        [
+          13,
+          25
+        ],
+        [
+          11,
+          483
+        ]
+      ],
+      "normal_count": 38,
+      "normal_precision": 0.5416666666666666,
+      "normal_recall": 0.34210526315789475,
+      "roc_auc": 0.8963882378009802,
+      "threshold": 0.5
+    }
+  },
+  "build": "SC5F-37-HARD-ABNORMAL-HEADB-AUDIT-v1",
+  "gpu_used": 0,
+  "limitations": "Saved-feature/weight/head refit audit only; no video decoding, model re-forward, historical input proof or 14-class rescore. OOF previously inspected; 0.30 post-hoc; not confirmation or guarantee.",
+  "max_refit_head_abs_diff": 0.0,
+  "max_saved_score_abs_diff": 4.440892098500626e-16,
+  "max_train_weight_abs_diff": 0.0,
+  "n_videos": 532,
+  "new_pooled": {
+    "0.30": {
+      "abnormal_count": 494,
+      "abnormal_miss_count": 9,
+      "abnormal_miss_rate": 0.018218623481781375,
+      "abnormal_precision": 0.943579766536965,
+      "abnormal_recall": 0.9817813765182186,
+      "accuracy": 0.9285714285714286,
+      "average_precision": 0.9900074831740985,
+      "balanced_accuracy": 0.6093117408906883,
+      "confusion_true_rows_normal_abnormal": [
+        [
+          9,
+          29
+        ],
+        [
+          9,
+          485
+        ]
+      ],
+      "normal_count": 38,
+      "normal_precision": 0.5,
+      "normal_recall": 0.23684210526315788,
+      "roc_auc": 0.8961218836565097,
+      "threshold": 0.3
+    },
+    "0.50": {
+      "abnormal_count": 494,
+      "abnormal_miss_count": 11,
+      "abnormal_miss_rate": 0.022267206477732792,
+      "abnormal_precision": 0.9507874015748031,
+      "abnormal_recall": 0.9777327935222672,
+      "accuracy": 0.9323308270676691,
+      "average_precision": 0.9900074831740985,
+      "balanced_accuracy": 0.659919028340081,
+      "confusion_true_rows_normal_abnormal": [
+        [
+          13,
+          25
+        ],
+        [
+          11,
+          483
+        ]
+      ],
+      "normal_count": 38,
+      "normal_precision": 0.5416666666666666,
+      "normal_recall": 0.34210526315789475,
+      "roc_auc": 0.8961218836565097,
+      "threshold": 0.5
+    }
+  },
+  "prediction_changes": {
+    "0.30": {
+      "abnormal_gained": 0,
+      "abnormal_lost": 0,
+      "normal_gained": 0,
+      "normal_lost": 0,
+      "prediction_changed": 0
+    },
+    "0.50": {
+      "abnormal_gained": 0,
+      "abnormal_lost": 0,
+      "normal_gained": 0,
+      "normal_lost": 0,
+      "prediction_changed": 0
+    }
+  },
+  "protocol_sha256": "f83df9a3585366369307ed6f4c17dcc942a0f2f99d683c7d28abbb529c5ba436",
+  "sht_test_opened": 0,
+  "source_sha256": "8a4d39a52472aa83919aae95dd2afc3b01a211a85223cde8f73f1a95da95da6c",
+  "test_opened": 0,
+  "training_completion_sha256": "42756378d78000cce585470c26b882895ad48fd80e105d8837e73595b7241545",
+  "training_files": {
+    "config.json": {
+      "bytes": 522,
+      "sha256": "0e7cf15c67e672876323c8ed43941711658de57674e25bf7efcde7096869877b"
+    },
+    "fold1_head_and_predictions.json": {
+      "bytes": 60765,
+      "sha256": "7ed0312414f23e3cb5a8abd9262ef6d5ee1d0cd8117afdac062dfa9c9a45f942"
+    },
+    "fold2_head_and_predictions.json": {
+      "bytes": 60912,
+      "sha256": "85637a4a85c42f6e52a5d2721f7ec77d55feab476ef027dce952e5b42470c343"
+    },
+    "fold3_head_and_predictions.json": {
+      "bytes": 60625,
+      "sha256": "8e1d99fa33ad00e5075c94c6ccf6c15be64875fb9bac7b1f5e6cefd73e8e7762"
+    },
+    "fold4_head_and_predictions.json": {
+      "bytes": 60640,
+      "sha256": "68f3849820f6115f0092e109a827db2808da325b1f93c87b1a7218f6c3d71ea4"
+    },
+    "fold5_head_and_predictions.json": {
+      "bytes": 60721,
+      "sha256": "609da772874edb3185ba5fbc6f028297edbe7590f9bb851865c1cc672ae30031"
+    },
+    "summary.json": {
+      "bytes": 22887,
+      "sha256": "c4a0750124942b58d60fc494b7e14682b2b94f1de6945d741bf8a285cae37d40"
+    }
+  },
+  "verdict": "PASS"
+}

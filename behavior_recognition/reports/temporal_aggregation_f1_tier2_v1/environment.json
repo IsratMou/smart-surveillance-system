@@ -1,0 +1,13 @@
+{
+  "build": "TA-F1-06",
+  "cublas_workspace_config": ":4096:8",
+  "cuda": "12.6",
+  "deterministic_algorithms": true,
+  "device": "NVIDIA GeForce RTX 4080",
+  "numpy": "2.5.2",
+  "python": "3.12.0",
+  "record_sha256": "e60eb9beb05b45e82d9a18df1760dee40ae25fa88f13d35ce734d99c518ffbf6",
+  "sklearn": "1.9.1",
+  "source_sha256": "1b6deebcdd420a6c6b6cfad351f56555c79ab98fb030fe940b2de56bd6a6d69d",
+  "torch": "2.14.1+cu126"
+}

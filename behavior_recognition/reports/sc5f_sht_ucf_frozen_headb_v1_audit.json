@@ -1,0 +1,276 @@
+{
+  "artifact_files": {
+    "config.json": {
+      "bytes": 823,
+      "sha256": "02844a84afaf14dea6b4d31178c102088f87b7f01f0c3afd87316618e28277d6"
+    },
+    "fold1_head_and_predictions.json": {
+      "bytes": 53323,
+      "sha256": "3741a53569d75b2821327464166522ac9361bc15c3da3489072f90583bab1f86"
+    },
+    "fold1_video_features.npz": {
+      "bytes": 3125898,
+      "sha256": "a67076ec67adfdfcad80cc943569914c8637986706597a1b210c4c33779ca811"
+    },
+    "fold2_head_and_predictions.json": {
+      "bytes": 53858,
+      "sha256": "901c02387528fb84003ce0721dc5c920fd43ee81befaea709832a86bf35bc271"
+    },
+    "fold2_video_features.npz": {
+      "bytes": 3125374,
+      "sha256": "aa54849ffd826bb12752f63f8dda66f49091c69c7bd9ee5c76a58408a8bcff66"
+    },
+    "fold3_head_and_predictions.json": {
+      "bytes": 53017,
+      "sha256": "8210441504398fc71ebbdb74d63b31a4adbc3755d7e15d3570b2d02e4a8f9fd8"
+    },
+    "fold3_video_features.npz": {
+      "bytes": 3126988,
+      "sha256": "cc3eddc98ceb8fd4ddab26536a8e006056ebe83dde481fbbccb262ec8b201b7b"
+    },
+    "fold4_head_and_predictions.json": {
+      "bytes": 53174,
+      "sha256": "4cecd45d8a937e2e28ff77f698499d5188680109409d2867b14090adaad3132d"
+    },
+    "fold4_video_features.npz": {
+      "bytes": 3124681,
+      "sha256": "b4f6790302f15f34a5bd5c40aece5048e9f0965f85a55d2fbd19876429fbc6b7"
+    },
+    "fold5_head_and_predictions.json": {
+      "bytes": 53347,
+      "sha256": "82288961d4d412310b91192a64f4a5c4ed5cdc2286ae91c6805e9ee57b652892"
+    },
+    "fold5_video_features.npz": {
+      "bytes": 3126604,
+      "sha256": "77a98c66ef7da673d56c09cc9287cf8bde48407a8c4bf17b688fa39fa4ed2871"
+    },
+    "summary.json": {
+      "bytes": 5192,
+      "sha256": "be97d21d1bcc0eae1739dd5827bee1b56629e21168504f666441440454238d80"
+    }
+  },
+  "build": "SC5F-32-SHT-UCF-HEADB-AUDIT-v1",
+  "cell31_source_sha256": "d2752fe90ea62aef5c41a4e5cbb0caec11d513bf30775dbf53aba66134f99359",
+  "completion_sha256": "6fe4e99b833f50411b2d23d0b45c3f8ddaa046523f1798dc71366cd70bfb681b",
+  "fold_binary": [
+    {
+      "abnormal_precision_recall_f1": [
+        0.9411764705882353,
+        0.96,
+        0.9504950495049505
+      ],
+      "accuracy": 0.9065420560747663,
+      "all_abnormal_accuracy_baseline": 0.9345794392523364,
+      "average_precision": 0.992160422696462,
+      "balanced_accuracy": 0.5514285714285714,
+      "confusion_true_rows_normal_abnormal": [
+        [
+          1,
+          6
+        ],
+        [
+          4,
+          96
+        ]
+      ],
+      "n_abnormal": 100,
+      "n_normal": 7,
+      "normal_precision_recall_f1": [
+        0.2,
+        0.14285714285714285,
+        0.16666666666666666
+      ],
+      "roc_auc": 0.8914285714285715,
+      "threshold": 0.5
+    },
+    {
+      "abnormal_precision_recall_f1": [
+        0.941747572815534,
+        0.9797979797979798,
+        0.9603960396039604
+      ],
+      "accuracy": 0.9252336448598131,
+      "all_abnormal_accuracy_baseline": 0.9252336448598131,
+      "average_precision": 0.9939223960432666,
+      "balanced_accuracy": 0.6148989898989898,
+      "confusion_true_rows_normal_abnormal": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          97
+        ]
+      ],
+      "n_abnormal": 99,
+      "n_normal": 8,
+      "normal_precision_recall_f1": [
+        0.5,
+        0.25,
+        0.3333333333333333
+      ],
+      "roc_auc": 0.9280303030303031,
+      "threshold": 0.5
+    },
+    {
+      "abnormal_precision_recall_f1": [
+        0.9509803921568627,
+        0.9897959183673469,
+        0.97
+      ],
+      "accuracy": 0.9433962264150944,
+      "all_abnormal_accuracy_baseline": 0.9245283018867925,
+      "average_precision": 0.998302225871068,
+      "balanced_accuracy": 0.6823979591836735,
+      "confusion_true_rows_normal_abnormal": [
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          97
+        ]
+      ],
+      "n_abnormal": 98,
+      "n_normal": 8,
+      "normal_precision_recall_f1": [
+        0.75,
+        0.375,
+        0.5
+      ],
+      "roc_auc": 0.9783163265306122,
+      "threshold": 0.5
+    },
+    {
+      "abnormal_precision_recall_f1": [
+        0.96,
+        0.9795918367346939,
+        0.9696969696969697
+      ],
+      "accuracy": 0.9433962264150944,
+      "all_abnormal_accuracy_baseline": 0.9245283018867925,
+      "average_precision": 0.9866561146207962,
+      "balanced_accuracy": 0.7397959183673469,
+      "confusion_true_rows_normal_abnormal": [
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          96
+        ]
+      ],
+      "n_abnormal": 98,
+      "n_normal": 8,
+      "normal_precision_recall_f1": [
+        0.6666666666666666,
+        0.5,
+        0.5714285714285714
+      ],
+      "roc_auc": 0.8762755102040816,
+      "threshold": 0.5
+    },
+    {
+      "abnormal_precision_recall_f1": [
+        0.9603960396039604,
+        0.9797979797979798,
+        0.97
+      ],
+      "accuracy": 0.9433962264150944,
+      "all_abnormal_accuracy_baseline": 0.9339622641509434,
+      "average_precision": 0.9814014359231529,
+      "balanced_accuracy": 0.7041847041847041,
+      "confusion_true_rows_normal_abnormal": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          97
+        ]
+      ],
+      "n_abnormal": 99,
+      "n_normal": 7,
+      "normal_precision_recall_f1": [
+        0.6,
+        0.42857142857142855,
+        0.5
+      ],
+      "roc_auc": 0.8080808080808081,
+      "threshold": 0.5
+    }
+  ],
+  "gpu_used": 0,
+  "limitations": "Audits saved features, split and sampling metadata, deterministic head refit and saved metrics. No independent video decode, clip checksums, backbone re-forward, historical input verification or 14-class re-evaluation. Exploratory development folds already observed.",
+  "max_refit_head_absolute_difference": 0.0,
+  "max_saved_score_absolute_difference": 5.551115123125783e-16,
+  "n_videos": 532,
+  "pooled_binary": {
+    "abnormal_precision_recall_f1": [
+      0.9507874015748031,
+      0.9777327935222672,
+      0.9640718562874252
+    ],
+    "accuracy": 0.9323308270676691,
+    "all_abnormal_accuracy_baseline": 0.9285714285714286,
+    "average_precision": 0.990043244034886,
+    "balanced_accuracy": 0.659919028340081,
+    "confusion_true_rows_normal_abnormal": [
+      [
+        13,
+        25
+      ],
+      [
+        11,
+        483
+      ]
+    ],
+    "n_abnormal": 494,
+    "n_normal": 38,
+    "normal_precision_recall_f1": [
+      0.5416666666666666,
+      0.34210526315789475,
+      0.41935483870967744
+    ],
+    "roc_auc": 0.8963882378009802,
+    "threshold": 0.5
+  },
+  "prior_normalbalanced_binary": {
+    "abnormal_precision_recall_f1": [
+      0.9537223340040242,
+      0.9595141700404858,
+      0.9566094853683148
+    ],
+    "accuracy": 0.9191729323308271,
+    "all_abnormal_accuracy_baseline": 0.9285714285714286,
+    "average_precision_pr_auc": 0.9882439307038982,
+    "balanced_accuracy": 0.6771255060728745,
+    "confusion_matrix_true_rows_0normal_1abnormal": [
+      [
+        15,
+        23
+      ],
+      [
+        20,
+        474
+      ]
+    ],
+    "n_abnormal": 494,
+    "n_normal": 38,
+    "normal_precision_recall_f1": [
+      0.42857142857142855,
+      0.39473684210526316,
+      0.410958904109589
+    ],
+    "roc_auc": 0.8747070104410823,
+    "threshold": 0.5
+  },
+  "protocol_sha256": "867ac1e3ae1c39588efb301365a81906ea6bdd830bac58633e5d1d52405d5ac0",
+  "sht_test_opened": 0,
+  "test_opened": 0,
+  "verdict": "PASS"
+}
