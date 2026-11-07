@@ -1,0 +1,66 @@
+{
+  "cell_build": "M3-VIZ-01b-v1",
+  "created_utc": "2026-11-07T08:12:58+00:00",
+  "root": "D:\\mou-129\\thesis_project",
+  "read_only": true,
+  "sealed_test_opened": false,
+  "values_plotted": {
+    "m2_accuracy": {
+      "value": 0.2951127819548872,
+      "source": "m2_closeout/mod2_predictions_manifest_v1.json :: reference_variant.pooled_accuracy"
+    },
+    "m2_fold_mean": {
+      "value": 0.2661755357411269,
+      "source": "m2_closeout/mod2_predictions_manifest_v1.json :: reference_variant.fold_mean_macro_f1"
+    },
+    "m2_macro_f1": {
+      "value": 0.2825486291485196,
+      "source": "m2_closeout/mod2_predictions_manifest_v1.json :: reference_variant.pooled_macro_f1"
+    }
+  },
+  "not_found": [
+    "b0_mean",
+    "w1_mean",
+    "delta_mean",
+    "delta_sd",
+    "best_trained",
+    "rule1_f1",
+    "rule2_f1",
+    "perm_delta",
+    "rand_delta",
+    "m1_any_flag_n",
+    "m1_auc"
+  ],
+  "per_seed_source": null,
+  "per_seed_values": null,
+  "per_class_f1_source": null,
+  "tier_source": null,
+  "panels": [
+    "scoreboard"
+  ],
+  "input_dirs": {
+    "m2_closeout": "D:\\mou-129\\thesis_project\\behavior_recognition\\runs\\mod2_closeout_v1"
+  },
+  "outputs": {
+    "overall_results.png": {
+      "bytes": 77852,
+      "sha256": "df9415be1bbac09956b7a1f29e7e1cea7538c2a8af524c00d695aa94d3113e77"
+    },
+    "panel_scoreboard.png": {
+      "bytes": 47609,
+      "sha256": "23d5e05fe473423435577f78ca113ec0a907014f74f68d8aeb1fe5a68dbccf34"
+    },
+    "overall_results.pdf": {
+      "bytes": 32176,
+      "sha256": "8c3148f31425fcfc31f3f994afd3fd7e20a1fb82aca03fdc0565650df65fdbd1"
+    }
+  },
+  "cautions": [
+    "Tier scores are rule-based labels, not ground-truth risk.",
+    "Tier scores must never be compared with the 14-class macro-F1.",
+    "RULE 2 was declared SECONDARY; promoting it now is post-hoc selection.",
+    "Real weapon features beat both noise controls: 'zero information' is not permitted.",
+    "The seed-42 weapon gain did not replicate across seeds.",
+    "No safety, deployability or guaranteed-accuracy claim is made."
+  ]
+}

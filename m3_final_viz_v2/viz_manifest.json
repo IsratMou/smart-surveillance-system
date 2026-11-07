@@ -1,0 +1,122 @@
+{
+  "cell_build": "M3-VIZ-02-v1",
+  "created_utc": "2026-11-07T08:51:31+00:00",
+  "read_only": true,
+  "sealed_test_opened": false,
+  "input_dirs": {
+    "m1_export": "D:\\mou-129\\thesis_project\\weapon_detection\\runs\\wexp_ucf532_applied_v1",
+    "m2_closeout": "D:\\mou-129\\thesis_project\\behavior_recognition\\runs\\mod2_closeout_v1",
+    "m3_paired": "D:\\mou-129\\thesis_project\\risk_assessment\\runs\\m3_paired_features_v1",
+    "m3_prereg": "D:\\mou-129\\thesis_project\\risk_assessment\\runs\\m3_prereg_v1",
+    "m3_plan": "D:\\mou-129\\thesis_project\\risk_assessment\\runs\\m3_plan_v1",
+    "m3_fit": "D:\\mou-129\\thesis_project\\risk_assessment\\runs\\m3_fit_prereg_v1",
+    "m3_audit": "D:\\mou-129\\thesis_project\\risk_assessment\\runs\\m3_fit_audit_v1",
+    "m3_closeout": "D:\\mou-129\\thesis_project\\risk_assessment\\runs\\m3_closeout_v1",
+    "m3_seedrep": "D:\\mou-129\\thesis_project\\risk_assessment\\runs\\m3_seedrep_v1",
+    "m3_tan": "D:\\mou-129\\thesis_project\\risk_assessment\\runs\\m3_tan_diag_v1"
+  },
+  "values": {
+    "b0_mean": {
+      "value": 0.48858483851612383,
+      "source": "m3_seedrep/M3_SEEDREP_RESULTS_v1.json :: aggregate.per_arm_mean_pooled_oof_macro_f1.B0_behaviour_fused"
+    },
+    "b0_seed42": {
+      "value": 0.482321490189304,
+      "source": "m3_fit/M3_FIT_RESULTS_v1.json :: arms.B0_behaviour_fused.pooled_oof_macro_f1"
+    },
+    "delta_mean": {
+      "value": -0.002019028543513224,
+      "source": "m3_seedrep/M3_SEEDREP_RESULTS_v1.json :: aggregate.mean_delta_across_seeds"
+    },
+    "m2_accuracy": {
+      "value": 0.2951127819548872,
+      "source": "m2_closeout/mod2_predictions_manifest_v1.json :: reference_variant.pooled_accuracy"
+    },
+    "m2_fold_mean": {
+      "value": 0.2661755357411269,
+      "source": "m2_closeout/mod2_predictions_manifest_v1.json :: reference_variant.fold_mean_macro_f1"
+    },
+    "m2_macro_f1": {
+      "value": 0.2825486291485196,
+      "source": "m2_closeout/mod2_predictions_manifest_v1.json :: reference_variant.pooled_macro_f1"
+    },
+    "perm_delta": {
+      "value": -0.01901936675180471,
+      "source": "m3_audit/M3_NEGATIVE_CONTROLS_v1.json :: controls.W1perm_weapon_rows_permuted.delta_vs_b0"
+    },
+    "rand_delta": {
+      "value": -0.04565369687401638,
+      "source": "m3_audit/M3_NEGATIVE_CONTROLS_v1.json :: controls.W1rand_gaussian_noise_7d.delta_vs_b0"
+    },
+    "rule1_f1": {
+      "value": 0.4956367020286618,
+      "source": "m3_tan/M3_ANALYTIC_BASELINE_v1.json :: results.rule1_marginalisation.pooled_oof_macro_f1"
+    },
+    "rule2_f1": {
+      "value": 0.5075252072384012,
+      "source": "m3_tan/M3_ANALYTIC_BASELINE_v1.json :: results.rule2_argmax_class_tier.pooled_oof_macro_f1"
+    },
+    "w1_mean": {
+      "value": 0.4865658099726106,
+      "source": "m3_seedrep/M3_SEEDREP_RESULTS_v1.json :: aggregate.per_arm_mean_pooled_oof_macro_f1.W1_behaviour_fused_plus_weapon_conf"
+    },
+    "w1_seed42": {
+      "value": 0.5002891393312027,
+      "source": "m3_fit/M3_FIT_RESULTS_v1.json :: arms.W1_behaviour_fused_plus_weapon_conf.pooled_oof_macro_f1"
+    }
+  },
+  "not_found": [
+    "delta_sd",
+    "ci_lo",
+    "ci_hi",
+    "best_trained",
+    "m1_auc"
+  ],
+  "m2_integrity_recheck": null,
+  "per_seed": {
+    "source": null,
+    "values": null
+  },
+  "per_class_f1_source": null,
+  "class_map_source": "m3_paired/m3_paired_features_v1.csv",
+  "tier_source": null,
+  "m1_source": "m1_export/weapon_ucf532_applied_v1.csv",
+  "outputs": {
+    "p1_m2_target.png": {
+      "bytes": 48052,
+      "sha256": "33e48e5e9ff5eef39634827cec485083a6e6c18bd717195020bd36cc4c7f1091"
+    },
+    "p3_rules_vs_trained.png": {
+      "bytes": 65311,
+      "sha256": "298f11c1bc052a606328534ce18e8dd7bc28ce0529d9a008cbc1fe2d23f8acc0"
+    },
+    "p5_controls.png": {
+      "bytes": 48137,
+      "sha256": "bb4859961d0f865134f9d9ef3fe03ca326d174af6e1e52a55a1a70750f3bd15d"
+    },
+    "p7_m1_flags.png": {
+      "bytes": 55625,
+      "sha256": "a243ff5472df51f462ab0b627ffa06d365d2d133adf0f584f31b15f64b9fcfb8"
+    },
+    "p8_summary.png": {
+      "bytes": 117618,
+      "sha256": "b844b6942e2c03fd73612a05e5dd23d11a61cf347bf331c0cfc68d079918dad6"
+    },
+    "overall_results.png": {
+      "bytes": 557903,
+      "sha256": "07afee99a57311847ac84035df52b53205f2a298a7e53353ccc815d1b06216e9"
+    },
+    "overall_results.pdf": {
+      "bytes": 551487,
+      "sha256": "77ba062726a37f1021f2146f75ea6fe7b164953561cd9475479cefb099896832"
+    }
+  },
+  "cautions": [
+    "Tier scores are rule-based labels, not ground-truth risk.",
+    "Never compare tier scores with the 14-class macro-F1.",
+    "RULE 2 was declared SECONDARY; promoting it now is post-hoc selection.",
+    "Real weapon beat both noise controls: 'zero information' is not permitted.",
+    "The seed-42 weapon gain did not replicate.",
+    "No safety, deployability or guaranteed-accuracy claim."
+  ]
+}
