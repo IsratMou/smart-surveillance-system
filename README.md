@@ -1,6 +1,6 @@
 # Risk Analysis in Smart Surveillance for Enhancing Public Security
 
-<<<<<<< HEAD
+
 Thesis project — a three-module pipeline that combines weapon detection (YOLO11m) with
 behaviour recognition (Video Swin Transformer + CLIP) and evaluates whether fusing them
 into a Low / Medium / High risk tier works better than a simple rule.
@@ -23,13 +23,13 @@ which are kept rather than removed.
 **Team:** Ibrahim Hasan (22201142), Faizun Nesa (22201139), Israt Jahan Mou (22201129)
 
 ## Overview
->>>>>>> c0f4d014a11e01cb84f7301e12a916fb6b9d8b59
+
 
 This repository contains the complete, reproducible codebase and experimental pipeline for a three-module multimodal surveillance video analysis thesis. The system is designed to evaluate whether weapon detection and behavior recognition can be reliably fused to estimate real-world risk tiers (LOW / MEDIUM / HIGH) on the UCF-Crime dataset.
 
 ## System Architecture
 
-<<<<<<< HEAD
+
 ```
                         CCTV clip (UCF-Crime, 320x240)
                                     |
@@ -91,7 +91,7 @@ The pipeline is divided into three distinct modules:
    A pre-registered fusion ablation evaluating the addition of weapon features to behavior features, alongside a 0-parameter analytic baseline.
 
 ## Key Findings
->>>>>>> c0f4d014a11e01cb84f7301e12a916fb6b9d8b59
+
 
 * **M1 (Weapon Domain Shift):** While achieving an mAP50 of 0.915 on static product photos, the detector flags 100% of CCTV videos (including 38 normal videos) and exhibits near-chance semantic alignment (AUC 0.56).
 * **M2 (Behaviour Ceiling):** 14-class pooled OOF Macro-F1 reached **0.2825** (target 0.50–0.70 not met). This is consistent with published transformer baselines on UCF-Crime (10–25%).
@@ -100,7 +100,7 @@ The pipeline is divided into three distinct modules:
 
 ## Repository Structure
 
-<<<<<<< HEAD
+
 ```
 thesis_project/
 ├── README.md                  # ← this file
@@ -161,11 +161,11 @@ notebook cells as plain `.py` files so they can be read and diffed on GitHub.
 * `behavior_recognition/thesis_context/` — Full thesis context, handoff documents, and detailed audit chains.
 
 ## Data & Model Weights
->>>>>>> c0f4d014a11e01cb84f7301e12a916fb6b9d8b59
+
 
 Due to GitHub file size limits and dataset licensing, raw videos, heavy model weights (`.pt`), and large clip caches are **not** included in this repository.
 
-<<<<<<< HEAD
+
 ## 3. Module 1 — Weapon Detection ✅ frozen
 =======
 * **Model Checkpoints & Artifacts:** Available on [Hugging Face Models](https://huggingface.co/MOUcat/weapon-detection-thesis-model).
@@ -178,7 +178,7 @@ Due to GitHub file size limits and dataset licensing, raw videos, heavy model we
 * The methodology was pre-registered before fitting. All outputs are hash-pinned (SHA-256) and can be verified against the manifest logs.
 * Rule-derived targets (LOW/MEDIUM/HIGH) are documented as a deterministic coarsening of the 14 behavior classes, **not** ground-truth risk labels.
 
-<<<<<<< HEAD
+
 `weapon-detection-smvsm` v7 (Roboflow, CC BY 4.0): 35,555 images / 39,509 boxes / 13,240
 image groups (~3× `.rf` augments, 150×150 px).
 
@@ -195,11 +195,11 @@ Preprocessing rulings: no offline resize/CLAHE/offline-augmentation; lighting ha
 HSV augmentation.
 =======
 ## Environment Setup
->>>>>>> c0f4d014a11e01cb84f7301e12a916fb6b9d8b59
+
 
 The pipeline was developed and executed on a Windows lab machine using Python 3.12 and PyTorch 2.14.1+cu126 with an NVIDIA RTX 4080 (16 GB).
 
-<<<<<<< HEAD
+
 Smoke (3 ep): mAP50 .184 → .503 → .718 (small classes Pistol/Knife lag — audit-predicted).
 
 Full run: 100 ep max / patience 15 → stopped ep 66, best ep 51 (trainer log = fitness
