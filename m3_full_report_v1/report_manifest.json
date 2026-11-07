@@ -1,0 +1,287 @@
+{
+  "cell_build": "M3-FULL-REPORT-01-v1",
+  "created_utc": "2026-11-07T15:04:12+00:00",
+  "read_only": true,
+  "sealed_test_opened": false,
+  "n_json": 22,
+  "n_csv": 9,
+  "n_tables": 48,
+  "n_figures": 5,
+  "tables": {
+    "A_inventory": [
+      10,
+      5
+    ],
+    "B_M1_weapon_weapon_ucf532_applied_v1_manifest_json": [
+      49,
+      3
+    ],
+    "B_M2_behav_mod2_predictions_manifest_v1_json": [
+      34,
+      3
+    ],
+    "B_M3_paired_m3_contract_addendum_v1_json": [
+      31,
+      3
+    ],
+    "B_M3_paired_m3_feature_contract_v1_json": [
+      52,
+      3
+    ],
+    "B_M3_paired_m3_pairing_audit_v1_json": [
+      10,
+      3
+    ],
+    "B_M3_plan_M3_PREREGISTRATION_DRAFT_v1_json": [
+      35,
+      3
+    ],
+    "B_M3_plan_M3_READINESS_AUDIT_v1_json": [
+      25,
+      3
+    ],
+    "B_M3_prereg_M3_PREREG_AUDIT_v1_json": [
+      30,
+      3
+    ],
+    "B_M3_prereg_M3_PREREGISTRATION_v1_json": [
+      96,
+      3
+    ],
+    "B_M3_prereg_M3_SUPERVISOR_DELEGATION_v1_json": [
+      11,
+      3
+    ],
+    "B_M3_fit_M3_FIT_MANIFEST_v1_json": [
+      79,
+      3
+    ],
+    "B_M3_fit_M3_FIT_RESULTS_v1_json": [
+      66,
+      3
+    ],
+    "B_M3_audit_M3_NEGATIVE_CONTROLS_v1_json": [
+      49,
+      3
+    ],
+    "B_M3_audit_M3_RESULT_UNCERTAINTY_v1_json": [
+      46,
+      3
+    ],
+    "B_M3_seedrep_M3_SEEDREP_INPUT_MANIFEST_v1_json": [
+      24,
+      3
+    ],
+    "B_M3_seedrep_M3_SEEDREP_MANIFEST_v1_json": [
+      23,
+      3
+    ],
+    "B_M3_seedrep_M3_SEEDREP_PREREGISTRATION_v1_json": [
+      69,
+      3
+    ],
+    "B_M3_seedrep_M3_SEEDREP_RESULTS_v1_json": [
+      216,
+      3
+    ],
+    "B_M3_tan_M3_ANALYTIC_BASELINE_MANIFEST_v1_json": [
+      17,
+      3
+    ],
+    "B_M3_tan_M3_ANALYTIC_BASELINE_v1_json": [
+      86,
+      3
+    ],
+    "B_M3_close_M3_CLOSEOUT_MANIFEST_v1_json": [
+      23,
+      3
+    ],
+    "B_M3_close_M3_CLOSEOUT_SUMMARY_v1_json": [
+      48,
+      3
+    ],
+    "B_ALL_JSON_KEYS": [
+      1119,
+      3
+    ],
+    "B_ALL_NUMERIC": [
+      557,
+      3
+    ],
+    "C_M1_weapon_weapon_ucf532_applied_v1_csv_cols": [
+      27,
+      5
+    ],
+    "C_M1_weapon_weapon_ucf532_applied_v1_csv_stats": [
+      23,
+      9
+    ],
+    "C_M2_behav_mod2_oof_predictions_v1_csv_cols": [
+      53,
+      5
+    ],
+    "C_M2_behav_mod2_oof_predictions_v1_csv_stats": [
+      50,
+      9
+    ],
+    "C_M3_paired_m3_paired_features_v1_csv_cols": [
+      66,
+      5
+    ],
+    "C_M3_paired_m3_paired_features_v1_csv_stats": [
+      64,
+      9
+    ],
+    "C_M3_prereg_m3_rule_based_labels_v1_csv_cols": [
+      5,
+      5
+    ],
+    "C_M3_prereg_m3_rule_based_labels_v1_csv_stats": [
+      2,
+      9
+    ],
+    "C_M3_fit_m3_oof_predictions_prereg_v1_csv_cols": [
+      12,
+      5
+    ],
+    "C_M3_fit_m3_oof_predictions_prereg_v1_csv_stats": [
+      7,
+      9
+    ],
+    "C_M3_audit_m3_negative_control_oof_v1_csv_cols": [
+      8,
+      5
+    ],
+    "C_M3_audit_m3_negative_control_oof_v1_csv_stats": [
+      1,
+      9
+    ],
+    "C_M3_seedrep_m3_seedrep_oof_v1_csv_cols": [
+      10,
+      5
+    ],
+    "C_M3_seedrep_m3_seedrep_oof_v1_csv_stats": [
+      5,
+      9
+    ],
+    "C_M3_seedrep_m3_seedrep_per_fold_v1_csv_cols": [
+      7,
+      5
+    ],
+    "C_M3_seedrep_m3_seedrep_per_fold_v1_csv_stats": [
+      6,
+      9
+    ],
+    "C_M3_tan_m3_analytic_baseline_predictions_v1_csv_cols": [
+      11,
+      5
+    ],
+    "C_M3_tan_m3_analytic_baseline_predictions_v1_csv_stats": [
+      4,
+      9
+    ],
+    "D1_m2_per_class": [
+      14,
+      4
+    ],
+    "D1_m2_check": [
+      5,
+      2
+    ],
+    "D2_m1_flags": [
+      7,
+      6
+    ],
+    "D2_m1_any": [
+      3,
+      2
+    ],
+    "D5_headline": [
+      11,
+      4
+    ]
+  },
+  "figures": [
+    "E1_m2_per_class.png",
+    "E2_target.png",
+    "E4_rules.png",
+    "E5_controls.png",
+    "E7_m1.png"
+  ],
+  "headline": [
+    {
+      "metric": "M2 pooled macro-F1",
+      "value": 0.282549,
+      "source_file": "M2_behav/mod2_predictions_manifest_v1.json",
+      "source_key": "reference_variant.pooled_macro_f1"
+    },
+    {
+      "metric": "M2 accuracy",
+      "value": 0.295113,
+      "source_file": "M2_behav/mod2_predictions_manifest_v1.json",
+      "source_key": "reference_variant.pooled_accuracy"
+    },
+    {
+      "metric": "M2 fold-mean macro-F1",
+      "value": 0.266176,
+      "source_file": "M2_behav/mod2_predictions_manifest_v1.json",
+      "source_key": "reference_variant.fold_mean_macro_f1"
+    },
+    {
+      "metric": "B0 mean (5 seeds)",
+      "value": 0.488585,
+      "source_file": "M3_seedrep/M3_SEEDREP_RESULTS_v1.json",
+      "source_key": "aggregate.per_arm_mean_pooled_oof_macro_f1.B0_behaviour_fused"
+    },
+    {
+      "metric": "W1 mean (5 seeds)",
+      "value": 0.486566,
+      "source_file": "M3_seedrep/M3_SEEDREP_RESULTS_v1.json",
+      "source_key": "aggregate.per_arm_mean_pooled_oof_macro_f1.W1_behaviour_fused_plus_weapon_conf"
+    },
+    {
+      "metric": "delta mean",
+      "value": -0.002019,
+      "source_file": "M3_seedrep/M3_SEEDREP_RESULTS_v1.json",
+      "source_key": "aggregate.mean_delta_across_seeds"
+    },
+    {
+      "metric": "delta SD",
+      "value": 0.015042,
+      "source_file": "M3_seedrep/M3_SEEDREP_RESULTS_v1.json",
+      "source_key": "aggregate.std_delta_across_seeds_ddof1"
+    },
+    {
+      "metric": "RULE 1 macro-F1",
+      "value": 0.495637,
+      "source_file": "M3_tan/M3_ANALYTIC_BASELINE_v1.json",
+      "source_key": "results.rule1_marginalisation.pooled_oof_macro_f1"
+    },
+    {
+      "metric": "RULE 2 macro-F1",
+      "value": 0.507525,
+      "source_file": "M3_tan/M3_ANALYTIC_BASELINE_v1.json",
+      "source_key": "results.rule2_argmax_class_tier.pooled_oof_macro_f1"
+    },
+    {
+      "metric": "best trained run",
+      "value": "NOT FOUND",
+      "source_file": "",
+      "source_key": ""
+    },
+    {
+      "metric": "M1 MAX-conf AUC",
+      "value": 0.5622,
+      "source_file": "M3_paired/m3_feature_contract_v1.json",
+      "source_key": "weapon_channel_quality.max_weapon_conf_auc_vs_y_binary"
+    }
+  ],
+  "cautions": [
+    "Tier scores are rule-based labels, not ground-truth risk.",
+    "Never compare tier scores with the 14-class macro-F1.",
+    "RULE 2 was declared SECONDARY; promoting it now is post-hoc selection.",
+    "Real weapon beat both noise controls: 'zero information' is not permitted.",
+    "The seed-42 weapon gain did not replicate.",
+    "No safety, deployability or guaranteed-accuracy claim."
+  ]
+}
