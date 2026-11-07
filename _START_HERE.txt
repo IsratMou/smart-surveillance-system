@@ -1,0 +1,88 @@
+========================================================================
+  THESIS REPO UPDATE — 2026-11-07
+  Extract this ZIP into your repository root, then read PUSH_GUIDE.md
+========================================================================
+
+WHERE TO EXTRACT
+----------------
+Put the ZIP in the folder that contains your README.md, i.e. the repo root:
+
+    smart-surveillance-system\   <-- extract HERE
+        README.md
+        weapon_detection\
+        behavior_recognition\
+        risk_assessment\
+        assets\
+
+Right-click the ZIP > "Extract All..." > choose that folder.
+Or in PowerShell, from the repo root:
+
+    Expand-Archive -Path .\thesis_repo_update_2026-11-07.zip -DestinationPath . -Force
+
+The ZIP has NO top-level wrapper folder, so everything lands directly in
+the right place. You do not need to move anything afterwards.
+
+
+WHAT GETS ADDED (new — safe, nothing of yours is touched)
+---------------------------------------------------------
+    figures\        6 figures, SVG + PNG, plus mermaid\
+    docs\           6 current reports + internal\ + archive\
+    src\            notebook cells exported as .py, by module
+    analysis\       UCA feasibility study + figure generators
+    tests\          5 synthetic harnesses (no real data)
+    REPRODUCE.md
+    PUSH_GUIDE.md
+    LICENSE_NOTE.md
+    MANIFEST.json
+    .gitignore
+
+
+WHAT GETS REPLACED (only one file)
+-----------------------------------
+    README.md       <-- your current README is overwritten
+
+Your old README is NOT lost. A verbatim copy is saved at:
+
+    docs\archive\README_previous_2026-10-14.md
+
+If you had local edits in README.md that you want to keep, copy it aside
+before extracting:
+
+    copy README.md README_before_update.md
+
+
+WHAT IS NEVER TOUCHED
+----------------------
+    weapon_detection\        your Module 1 folder — untouched
+    behavior_recognition\    your Module 2 folder — untouched
+    risk_assessment\         your Module 3 folder — untouched
+    assets\                  your screenshots — untouched
+    requirements.txt         untouched
+    revised_methodology.md   untouched
+
+The ZIP contains none of these, so extracting cannot overwrite them.
+
+
+TWO THINGS TO DO AFTER EXTRACTING
+----------------------------------
+1) Fix two image paths in README.md. Search for REPLACE_WITH and put in
+   the real filenames from your assets\ folder. To find the originals:
+
+       git show HEAD:README.md | findstr assets
+
+2) Check that every image the README asks for actually exists.
+   In Git Bash, from the repo root:
+
+       grep -oE '\]\((figures|assets)/[^)]+\.(png|svg)\)' README.md \
+         | sed 's/](//;s/)$//' | sort -u \
+         | while read f; do [ -f "$f" ] && echo "OK   $f" || echo "MISSING  $f"; done
+
+   Every line must say OK before you push.
+
+
+THEN
+-----
+Open PUSH_GUIDE.md and follow Steps 2-4 (safety check, commit, tag).
+Read LICENSE_NOTE.md before ever making the repository public.
+
+No video data, no model weights, and no sealed split list is in this ZIP.

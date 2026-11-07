@@ -1,0 +1,83 @@
+==============================================================================
+BUILD = UCA-NOISE-FEASIBILITY-01-v1
+UCA label-noise feasibility. NO TRAINING. NO PERFORMANCE METRIC.
+==============================================================================
+
+source file : UCFCrime_Train.json  (TRAIN split only; Test file never downloaded)
+videos      : 1165
+key format  : bare basename, no .mp4 suffix (False have suffix)
+intervals   : 15677 total, mean 13.5/video, median 6, max 1179
+interval len: mean 16.92s, median 10.90s
+non-positive length intervals: 0
+
+abnormal 576   normal 589
+
+------------------------------------------------------------------------------
+ROUTE A — label every clip inside ANY UCA interval as the crime
+------------------------------------------------------------------------------
+  mean timeline still labelled crime : 77.2%
+  (current weak label = 100%, so noise removed = 22.8%)
+  videos with overlapping intervals  : 316/576
+  mean overlap factor                : 1.21x
+  VERDICT: UCA is dense captioning, not anomaly localisation. It annotates
+           nearly the whole video, so this route removes very little noise.
+
+------------------------------------------------------------------------------
+ROUTE C — keep only intervals whose sentence names the labelled crime
+------------------------------------------------------------------------------
+  class              n  has match  match %  matched timeline
+  Abuse             36         19      53%             15.8%
+  Arrest            42         40      95%             58.4%
+  Arson             18         18     100%             34.8%
+  Assault           25         19      76%             37.2%
+  Burglary          64         35      55%             20.8%
+  Explosion          7          2      29%             14.9%
+  Fighting          37         22      59%             13.8%
+  RoadAccidents    106         47      44%             39.4%
+  Robbery           84         69      82%             38.4%
+  Shooting          31         13      42%             25.8%
+  Shoplifting       30         17      57%             28.5%
+  Stealing          66          3       5%              7.1%
+  Vandalism         30          9      30%             10.9%
+
+  videos with >=1 match : 313/576 (54.3%)
+  videos with NO match  : 263/576 (45.7%)
+  mean matched timeline on matched videos: 33.5%
+  VERDICT: real noise reduction where it works, but coverage is poor and
+           intent-defined classes fail. The mapper itself adds new noise.
+
+------------------------------------------------------------------------------
+ROUTE B — mark only clearly innocuous segments as NOT-crime
+------------------------------------------------------------------------------
+  clearly innocuous background :   8.1%
+  contains a crime-ish word    :  30.8%
+  ambiguous / unlabelled       :  62.0%
+  VERDICT: safest route semantically, but removes only a small fraction.
+           Ambiguous segments must be IGNORED in the loss, never called normal.
+
+------------------------------------------------------------------------------
+SIDE FINDING — do UCF video-level labels agree with the human captions?
+------------------------------------------------------------------------------
+  Shooting videos                       : 31
+  no match, narrow list                 : 18/31
+  no match, BROAD list (includes 'gun') : 8/31
+  -> use the BROAD number. The narrow list overstated the disagreement.
+  examples: ['Shooting002_x264', 'Shooting003_x264', 'Shooting007_x264', 'Shooting009_x264', 'Shooting014_x264']
+  These captions describe walking, talking or fighting, with no weapon mentioned.
+  This is independent evidence that some UCF-Crime video-level labels are noisy.
+
+==============================================================================
+SUMMARY — measured on the real UCA TRAIN file
+==============================================================================
+  noise removed, Route A (naive)          : 22.8%
+  noise removed, Route B (safe background): 8.1%
+  Route C, ON THE 54% OF VIDEOS THAT MATCH: timeline kept 33.5% (down from 100%)
+  Route C, averaged over ALL abnormal videos, scoring no-match as zero:
+           18.2%  <- NOT a noise-reduction figure;
+           the 263 unmatched videos would receive NO positive label at all
+           and would have to be dropped or handled by a separate rule.
+
+  All keyword lists are crude. A semantic sentence-to-class mapper could do
+  better, but it is unvalidated here and its errors become NEW label noise.
+  No route was trained or evaluated. These are feasibility numbers only.
+==============================================================================

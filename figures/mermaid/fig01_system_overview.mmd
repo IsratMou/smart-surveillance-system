@@ -1,0 +1,73 @@
+%% ===========================================================================
+%% Figure 1 — System overview (Mermaid)  ·  THESIS-MMD-01-v1  ·  2026-11-07
+%% Corrected version. Validated with mermaid.parse() and mermaid.render().
+%%
+%% Fixes vs the first draft:
+%%   1. weapon_conf[7] now flows from the detector stage, NOT from the finding box
+%%   2. behaviour_fused[14] now flows from the fusion stage, NOT from the F1 result box
+%%   3. BOTH modalities pass through 'paired' (the draft bypassed it for weapons)
+%%   4. the rule-based target now DEFINES the models' target (was drawn as their output)
+%%   5. added the head-to-head result, which is the decisive finding
+%%   6. finding boxes attached with dotted 'measured' links, not solid data flow
+%%   7. removed `direction` overrides: Mermaid ignores them when an inner node has
+%%      an edge crossing the subgraph boundary, which made M1 and M2 inconsistent
+%%
+%% Paste into https://mermaid.live or a GitHub/Notion markdown block to render.
+%% ===========================================================================
+flowchart TD
+    dev_set["<b>UCF-Crime development videos</b><br/>532 videos = 38 per class x 14 classes<br/>494 abnormal + 38 normal<br/>5 frozen folds (107/107/106/106/106)"]
+    sealed_test[/"<b>Sealed test — test_001</b><br/>168 videos - 12 per class<br/>NEVER opened, scored,<br/>inspected or tuned on"/]
+
+    dev_set -- "video frames" --> yolo
+    dev_set -- "video clips" --> swin
+    dev_set -- "video clips" --> clip
+
+    subgraph M1 ["MODULE 1 — WEAPON DETECTION (frozen)"]
+        yolo["<b>YOLO11m detector</b><br/>7 weapon classes<br/>val mAP50 0.9152<br/>trained on weapon photographs"]
+        cctv["<b>Applied to CCTV frames</b><br/>64 frames / video - batch 16<br/>isotonic calibration<br/>ECE 0.1211 -> 0.019<br/>per-class max, AGG_THRESH 0.10"]
+        yolo --> cctv
+    end
+    m1_outcome["<b>FINDING — domain-transfer failure</b><br/>any-weapon flag on 532/532 videos, incl. all 38 normals<br/>near-chance alignment (max AUC 0.5622)"]
+
+    subgraph M2 ["MODULE 2 — BEHAVIOUR RECOGNITION (frozen, closed)"]
+        swin["<b>Video Swin (swin3d_t)</b><br/>768-D clip features<br/>Head A: 14-class<br/>classwise top-quarter pooling"]
+        clip["<b>Frozen zero-shot CLIP</b><br/>14-class text prompts<br/>no fine-tuning"]
+        fusion["<b>Fixed 50 / 50 probability fusion</b><br/>14 fused class probabilities"]
+        swin --> fusion
+        clip --> fusion
+    end
+    m2_outcome["<b>FINDING — target not met</b><br/>pooled OOF 14-class macro-F1 = 0.282549<br/>accuracy 0.295113 - target 0.50-0.70"]
+
+    subgraph M3 ["MODULE 3 — RISK-TIER FUSION (evaluation study)"]
+        paired["<b>Paired feature table — 532 rows x 66 columns</b><br/>one-to-one join on video_id bare basename<br/>versioned contract, hash-verified"]
+        m3_target["<b>Target fixed a priori — rule-based, NOT ground truth</b><br/>LOW / MEDIUM / HIGH = deterministic coarsening of the 14 classes<br/>tier sizes 76 / 190 / 266"]
+        trained["<b>Trained arms</b><br/>B0: behaviour_fused[14] - 1,059 params<br/>W1: + weapon_conf[7] - 1,283 params<br/>MLP 32->16, ReLU, dropout 0.2 -> 3 tiers"]
+        baseline["<b>Parameter-free baseline</b><br/>0 learned parameters - 0 training runs<br/>RULE 1 (primary): sum within tier<br/>RULE 2 (secondary): tier of argmax"]
+        paired --> trained
+        paired --> baseline
+        m3_target -. "defines the target" .-> trained
+        m3_target -. "defines the target" .-> baseline
+    end
+    m3_result["<b>RESULT — the fusion head was never the bottleneck</b><br/>RULE 1 = 0.495637 - RULE 2 = 0.507525<br/>best trained run = 0.500289 - RULE 2 beats all ten<br/>weapon gain +0.017968 at seed 42 -> 5-seed mean -0.002019"]
+
+    cctv -- "weapon_conf[7]" --> paired
+    fusion -- "behaviour_fused[14]" --> paired
+    trained --> m3_result
+    baseline --> m3_result
+    cctv -. "measured" .-> m1_outcome
+    fusion -. "measured" .-> m2_outcome
+
+    style dev_set fill:#f1f5f9,stroke:#475569
+    style sealed_test fill:#fee2e2,stroke:#b91c1c,stroke-dasharray: 5 5
+    style yolo fill:#fef3c7,stroke:#b45309
+    style cctv fill:#fef3c7,stroke:#b45309
+    style m1_outcome fill:#fee2e2,stroke:#b91c1c
+    style swin fill:#dbeafe,stroke:#1d4ed8
+    style clip fill:#dbeafe,stroke:#1d4ed8
+    style fusion fill:#dbeafe,stroke:#1d4ed8
+    style m2_outcome fill:#fee2e2,stroke:#b91c1c
+    style paired fill:#dcfce7,stroke:#15803d
+    style trained fill:#dcfce7,stroke:#15803d
+    style baseline fill:#dcfce7,stroke:#15803d
+    style m3_target fill:#fee2e2,stroke:#b91c1c
+    style m3_result fill:#f1f5f9,stroke:#475569
