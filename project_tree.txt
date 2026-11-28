@@ -1,0 +1,137 @@
+D:\mou-129\thesis_project
+|-- LICENSE_NOTE.md
+|-- PUSH_GUIDE.md
+|-- README.md
+|-- REPRODUCE.md
+|-- analysis
+|   |-- UCA_noise_feasibility.py
+|   `-- figures
+|       |-- make_fig04b.py
+|       `-- make_figures.py
+|-- behavior_recognition
+|   |-- 00_env_check.ipynb
+|   |-- 01_dataset_audit.ipynb
+|   |-- 02_preprocessing_spec.ipynb
+|   |-- 03_train_fold1.ipynb
+|   |-- 04_shanghaitech_eligibility.ipynb
+|   |-- 05_multitask_spec.ipynb
+|   |-- 06_multitask_train.ipynb
+|   |-- 07_temporal_aggregation.ipynb
+|   |-- 08_swin_clip_five_fold.ipynb
+|   |-- 09_behavior_recognition_closeout.ipynb
+|   |-- 10_module2_closeout.ipynb
+|   |-- CONF_F1_TEST_runbook.ipynb
+|   |-- README.md
+|   |-- assemble_external_parts.py
+|   |-- common.py
+|   |-- download_ucf_training_normals.py
+|   |-- inspect_external_zip.py
+|   |-- reports
+|   |   |-- A2_recipe_lock_CONF-F234-v1.md
+|   |   |-- CONF-F1-TEST-v1_protocol.md
+|   |   |-- batch_probe_v1_record.md
+|   |   |-- behavior_recognition_closeout_v1.md
+|   |   |-- behavior_recognition_closeout_v2.md
+|   |   |-- behavior_recognition_closeout_v2_full.md
+|   |   |-- clip_index_v1_record.md
+|   |   |-- conf_driver
+|   |   |-- decoder_check_v1_record.md
+|   |   |-- grid16_cache_v1_record.md
+|   |   |-- leakage_audit_report_draft_v1.md
+|   |   |-- leakage_audit_report_draft_v2.md
+|   |   |-- leakage_audit_report_draft_v3.md
+|   |   |-- leakage_audit_report_draft_v4.md
+|   |   |-- leakage_audit_report_draft_v5.md
+|   |   |-- multitask_protocol_v1_freeze_record.md
+|   |   |-- official_test_a2_fold1_v1
+|   |   |   `-- confusion_matrix.csv
+|   |   |-- p0_smoke_v1_record.md
+|   |   |-- p2_cache_v1_record.md
+|   |   |-- preprocessing_spec_freeze_record_v1.md
+|   |   |-- sc5f_exp_v1_final_summary.md
+|   |   |-- sensitivity_design_draft_v1.md
+|   |   |-- sensitivity_design_draft_v2.md
+|   |   |-- sensitivity_design_draft_v3.md
+|   |   |-- shanghaitech_grid16_v1_build_record.md
+|   |   |-- split_freeze_record_v1.md
+|   |   |-- split_freeze_record_v2.md
+|   |   |-- swin_clip_exploratory_5fold_v1_freeze_record.md
+|   |   |-- temporal_aggregation_f1_tier2_v1
+|   |   |   |-- arm_a_t2_01
+|   |   |   |-- arm_a_t2_02
+|   |   |   |-- arm_b_t2_01
+|   |   |   |-- arm_b_t2_02
+|   |   |   |-- executed_cell.py
+|   |   |   `-- implementation_record.md
+|   |   `-- temporal_aggregation_protocol_v1_freeze_record.md
+|   |-- scripts
+|   |   |-- sc5f_5epoch_binary_sparse_eval_v1.py
+|   |   |-- sc5f_5epoch_train_engine_v1.py
+|   |   |-- sc5f_eval_all_folds_v1.py
+|   |   |-- sc5f_fold_train_engine_v1.py
+|   |   |-- sc5f_fresh_weak_mil_earlystop_v1.py
+|   |   |-- sc5f_fresh_weak_mil_fold1_v1.py
+|   |   |-- sc5f_hard_abnormal_headb_v1.py
+|   |   |-- sc5f_kinetics_frozen_dualhead_v1.py
+|   |   |-- sc5f_matched_p2_regularized_headb_v1.py
+|   |   |-- sc5f_multiclass_regularized_head_v1.py
+|   |   |-- sc5f_normalbal_binary_sparse_eval_v1.py
+|   |   |-- sc5f_normalbal_train_engine_v1.py
+|   |   |-- sc5f_sht_ucf_frozen_headb_v1.py
+|   |   |-- sc5f_sparse_bag_multiclass_v1.py
+|   |   |-- sc5f_temporal_mil_dualhead_v1.py
+|   |   `-- sc5f_tuned_swin_temporal_mil_v1.py
+|   |-- stage_ucf_training_normals.py
+|   `-- thesis_context
+|       `-- train_cell39_conf_trainer.py
+|-- docs
+|   |-- 01_SUPERVISOR_STATUS_REPORT_v3.md
+|   |-- 02_THESIS_RESULTS_AND_CLAIMS_v2.md
+|   |-- 03_M3_SEED_REPLICATION_FINDINGS.md
+|   |-- 04_M3_ANALYTIC_BASELINE_FINDINGS.md
+|   |-- 05_UCA_TEMPORAL_FEASIBILITY_FINDINGS.md
+|   `-- 06_ASSESSMENT_NEW_METHODS.md
+|-- figures
+|   |-- README_FIGURES.md
+|   |-- fig01_system_overview.png
+|   |-- fig01_system_overview.svg
+|   |-- fig02_module1_weapon.png
+|   |-- fig02_module1_weapon.svg
+|   |-- fig03_module2_behaviour.png
+|   |-- fig03_module2_behaviour.svg
+|   |-- fig04_module3_fusion.png
+|   |-- fig04_module3_fusion.svg
+|   |-- fig04b_module3_styled.png
+|   |-- fig04b_module3_styled.svg
+|   |-- fig05_evaluation_protocol.png
+|   |-- fig05_evaluation_protocol.svg
+|   `-- mermaid
+|       `-- REVIEW_AND_FIXES.md
+|-- make_tree.py
+|-- pc_p2_m1_03.ipynb
+|-- risk_assessment
+|   |-- 00_m3_paired_features.ipynb
+|   |-- README.md
+|   `-- reports
+|       `-- M3_SUPERVISOR_BRIEFING_v1.md
+|-- tests
+|   |-- _test_m3_mock.py
+|   |-- _test_seedrep_e2e.py
+|   |-- _test_seedrep_mock.py
+|   |-- _test_tan_diag.py
+|   `-- _test_uca_feas.py
+|-- thesis-datasets.ipynb
+`-- weapon_detection
+    |-- 00_env_check.ipynb
+    |-- 01_dataset_audit.ipynb
+    |-- 02_preprocessing.ipynb
+    |-- 03_training.ipynb
+    |-- 04_evaluation.ipynb
+    |-- 05_calibration.ipynb
+    |-- 06_video_test.ipynb
+    |-- 07_fusion_export.ipynb
+    |-- 08_ucf_weapon_export.ipynb
+    |-- README.md
+    |-- common.py
+    `-- dedup
+        `-- labels
