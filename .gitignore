@@ -1,25 +1,43 @@
 # ============================================================
-# Smart Surveillance System - Thesis Project
-# Comprehensive .gitignore
+# Smart Surveillance System - root .gitignore
+# Conservative defaults for code, notebooks and reviewed reports
 # ============================================================
-# Rule: Exclude large files, model weights, datasets, extracted
-#       video frames, caches, secrets. Keep code, notebooks,
-#       configs, small result JSONs.
-# ============================================================
+# IMPORTANT:
+# - Git applies these rules to matching UNTRACKED files only.
+# - Already tracked/staged files and existing commits are NOT removed.
+# - A nested .gitignore, force-add, or GitHub browser upload can
+#   change or bypass the effect of these rules.
+# - This is not a content scanner. Review notebook outputs, JSON,
+#   documents and every file before adding or sharing them.
+# - Patterns below can also ignore some legitimate files. Review
+#   a specific intended exception rather than force-adding blindly.
+#
+# This file belongs at the root of the Git working tree and should
+# be named exactly .gitignore (not .gitignore.txt).
 
-
 # ============================================================
-# 1. PYTHON
+# 1. Python environments, caches and builds
 # ============================================================
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
+.venv/
+venv/
+VENV/
+env/
+ENV/
+*env/
+*ENV/
+.conda/
+.conda-env/
+conda-env/
+.python-version.local
 build/
-develop-eggs/
 dist/
 downloads/
+develop-eggs/
 eggs/
 .eggs/
 lib/
@@ -31,260 +49,298 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+*.whl
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.cache/
+.coverage
+coverage/
+htmlcov/
+node_modules/
+.npm/
 
-# Virtual environments
-.venv/
-venv/
-ENV/
-env/
-.conda/
-.conda-env/
-*env/
-*ENV/
-
-
-# ============================================================
-# 2. JUPYTER NOTEBOOKS
-# ============================================================
+# Jupyter scratch files. The actual .ipynb files are not blanket ignored.
 .ipynb_checkpoints/
 *.ipynb_checkpoints
 
-
 # ============================================================
-# 3. EXTRACTED VIDEO FRAMES (CRITICAL - huge folders)
+# 2. Dataset, media, annotation and split directories
+# Directory-name patterns match at any depth in the repository.
 # ============================================================
-# Any folder ending with _frames
-*_frames/
-**_frames/
-cctv_train_frames/
-cctv_test_frames/
-video_frames/
-video_test_frames/
-
-# Video test output directories
-video_weapon_test/
-video_eval/
-video_eval_*/
-VIDTEST/
-*VIDTEST*/
-
-# Finetune and synthetic directories
-finetune/
-finetune_cctv/
-finetune_cctv_*/
-finetune_*/
-synthetic/
-synthetic_cctv/
-synthetic_*/
-**/synthetic_*/
-**/finetune_*/
-
-# Any PNG/JPG inside weapon_detection EXCEPT artifacts
-weapon_detection/**/*.png
-weapon_detection/**/*.jpg
-weapon_detection/**/*.jpeg
-weapon_detection/**/*.bmp
-
-# Allow small PNGs only in artifacts (plots/curves)
-!weapon_detection/artifacts/*.png
-
-
-# ============================================================
-# 4. DATASETS (NEVER COMMIT)
-# ============================================================
-# Top-level dataset folders
 data/
-datasets/
+Data/
+DATA/
 dataset/
+Dataset/
+DATASET/
+datasets/
+Datasets/
+DATASETS/
+raw/
+Raw/
+RAW/
+raw_data/
+RAW_DATA/
+dedup/
+DEDUP/
+frames/
+FRAMES/
+*_frames/
+*_FRAMES/
+frames_*/
+FRAMES_*/
+images/
+IMAGES/
+labels/
+LABELS/
+annotations/
+ANNOTATIONS/
+manifests/
+MANIFESTS/
+split/
+splits/
+split_*/
+splits_*/
+SPLIT/
+SPLITS/
+SPLIT_*/
+SPLITS_*/
+Split/
+Splits/
+Split_*/
+Splits_*/
 
-# Project-specific dataset folders (per HANDOFF conventions)
-weapon_detection/data/
-weapon_detection/datasets/
-weapon_detection/RAW/
-weapon_detection/DEDUP/
-weapon_detection/SPLITS/
-weapon_detection/FRAMES/
-weapon_detection/splits/
-weapon_detection/raw/
-weapon_detection/dedup/
-weapon_detection/frames/
-
-# Any nested data directories
-**/RAW/
-**/DEDUP/
-**/SPLITS/
-**/FRAMES/
-**/splits/
-**/raw/
-**/dedup/
-**/frames/
-**/images/
-**/labels/
-
-# Roboflow exports
+# Project-specific data, extracted frames and generated examples.
+ucf_crime/
+UCF-Crime/
+Anomaly_Detection_Local/
+uca_source/
 *.roboflow/
 weapon-detection-*/
-weapon-detection-*/
-
-# Archives - always large
-*.zip
-*.tar
-*.tar.gz
-*.tgz
-*.rar
-*.7z
-*.bz2
-*.xz
-*.pkl
-*.pickle
-
-# YOLO cache files
-*.cache
-labels.cache
-
-# Synthetic data dirs
+video_weapon_test/
+video_eval*/
+VIDTEST/
+*VIDTEST*/
+finetune/
+finetune_*/
+synthetic/
+synthetic_*/
 cctv_synth/
 cctv_synth_*/
 
 # ============================================================
-# 5. MODEL WEIGHTS & CHECKPOINTS (NEVER COMMIT)
+# 3. Sealed-test and third-party annotation protections
+# Do not reopen the sealed test or download test annotations.
+# The patterns also block training-annotation files from upload by
+# default. Names alone do NOT detect embedded identifiers.
 # ============================================================
-*.pt
-*.pth
-*.ckpt
-*.weights
-*.caffemodel
-*.engine
-*.torchscript
-*.tflite
-*.pb
-*.h5
-*.hdf5
-*.onnx
-*.mlmodel
-*.safetensors
-*.bin
-*.model
+*[Tt][Ee][Ss][Tt]_001*
+*[Oo][Ff][Ff][Ii][Cc][Ii][Aa][Ll]_[Tt][Ee][Ss][Tt]*
+*[Ss][Ee][Aa][Ll][Ee][Dd]*
+[Aa][Nn][Oo][Mm][Aa][Ll][Yy]_[Tt][Ee][Ss][Tt].*
+[Aa][Nn][Oo][Mm][Aa][Ll][Yy]_[Tt][Rr][Aa][Ii][Nn].*
+[Uu][Cc][Ff][Cc][Rr][Ii][Mm][Ee]_*.[Jj][Ss][Oo][Nn]
 
-# Model directories
+# Common standalone dataset-membership lists, including outside
+# known split folders. Test code such as tests/test_module.py remains
+# eligible unless another rule matches it.
+[Tt][Rr][Aa][Ii][Nn].[Tt][Xx][Tt]
+[Vv][Aa][Ll].[Tt][Xx][Tt]
+[Vv][Aa][Ll][Ii][Dd].[Tt][Xx][Tt]
+[Vv][Aa][Ll][Ii][Dd][Aa][Tt][Ii][Oo][Nn].[Tt][Xx][Tt]
+[Tt][Ee][Ss][Tt].[Tt][Xx][Tt]
+
+# Manifests and split files may contain individual data identifiers.
+# Other JSON/config files are eligible only after content review.
+*[Mm][Aa][Nn][Ii][Ff][Ee][Ss][Tt]*.[Jj][Ss][Oo][Nn]
+*[Mm][Aa][Nn][Ii][Ff][Ee][Ss][Tt]*.[Tt][Xx][Tt]
+*[Mm][Aa][Nn][Ii][Ff][Ee][Ss][Tt]*.[Yy][Aa][Mm][Ll]
+*[Mm][Aa][Nn][Ii][Ff][Ee][Ss][Tt]*.[Yy][Mm][Ll]
+*[Ss][Pp][Ll][Ii][Tt]*.[Jj][Ss][Oo][Nn]
+*[Ss][Pp][Ll][Ii][Tt]*.[Tt][Xx][Tt]
+*[Ss][Pp][Ll][Ii][Tt]*.[Yy][Aa][Mm][Ll]
+*[Ss][Pp][Ll][Ii][Tt]*.[Yy][Mm][Ll]
+
+# ============================================================
+# 4. Tabular data, serialized objects, features and databases
+# No blanket exception for artifacts CSVs: review first.
+# ============================================================
+*.[Cc][Ss][Vv]
+*.[Tt][Ss][Vv]
+*.[Jj][Ss][Oo][Nn][Ll]
+*.[Nn][Dd][Jj][Ss][Oo][Nn]
+*.[Pp][Aa][Rr][Qq][Uu][Ee][Tt]
+*.[Aa][Rr][Rr][Oo][Ww]
+*.[Ff][Ee][Aa][Tt][Hh][Ee][Rr]
+*.[Oo][Rr][Cc]
+*.[Nn][Pp][Yy]
+*.[Nn][Pp][Zz]
+*.[Pp][Kk][Ll]
+*.[Pp][Ii][Cc][Kk][Ll][Ee]
+*.[Jj][Oo][Bb][Ll][Ii][Bb]
+*.[Mm][Aa][Tt]
+*.[Hh]5
+*.[Hh][Dd][Ff]5
+*.[Ss][Qq][Ll][Ii][Tt][Ee]
+*.[Ss][Qq][Ll][Ii][Tt][Ee]3
+*.[Dd][Bb]
+*.[Ll][Mm][Dd][Bb]
+*.[Tt][Ff][Rr][Ee][Cc][Oo][Rr][Dd]
+*.[Tt][Ff][Rr][Ee][Cc][Oo][Rr][Dd][Ss]
+features/
+feature_cache/
+feature_caches/
+extracted_features/
+grid16/
+
+# ============================================================
+# 5. Model weights, checkpoints and generated training outputs
+# ============================================================
+*.[Pp][Tt]
+*.[Pp][Tt][Hh]
+*.[Cc][Kk][Pp][Tt]
+*.[Ww][Ee][Ii][Gg][Hh][Tt][Ss]
+*.[Cc][Aa][Ff][Ff][Ee][Mm][Oo][Dd][Ee][Ll]
+*.[Ee][Nn][Gg][Ii][Nn][Ee]
+*.[Tt][Oo][Rr][Cc][Hh][Ss][Cc][Rr][Ii][Pp][Tt]
+*.[Tt][Ff][Ll][Ii][Tt][Ee]
+*.[Pp][Bb]
+*.[Oo][Nn][Nn][Xx]
+*.[Mm][Ll][Mm][Oo][Dd][Ee][Ll]
+*.[Ss][Aa][Ff][Ee][Tt][Ee][Nn][Ss][Oo][Rr][Ss]
+*.[Bb][Ii][Nn]
+*.[Mm][Oo][Dd][Ee][Ll]
+*.[Gg][Gg][Uu][Ff]
 models/
-**/models/
-weapon_detection/models/
+MODELS/
+model_weights/
 weights/
-**/weights/
+WEIGHTS/
+checkpoints/
+CHECKPOINTS/
+checkpoint/
+pretrained/
 yolo11s_full/
 yolo11s_resume/
 smoke_test/
 full/
-finetune_cctv/
-
-# YOLO auto-downloaded weights
-yolo*.pt
-yolov*.pt
-
-# Training output directories
+FULL/
 runs/
-**/runs/
-weapon_detection/runs/
-
-
-# ============================================================
-# 6. ARTIFACTS (mixed: keep JSON, drop binary/PNG)
-# ============================================================
-# Drop binary artifacts (regenerable)
-artifacts/*.pkl
-artifacts/*.joblib
-artifacts/*.npy
-artifacts/*.npz
-artifacts/*.pt
-artifacts/*.pth
-
-# Drop large PNG plots (regenerate from notebooks)
-artifacts/*.png
-artifacts/*.jpg
-artifacts/*.pdf
-
-# KEEP these small JSONs/CSVs (thesis evidence):
-#   artifacts/training_record.json
-#   artifacts/eval_metrics.json
-#   artifacts/cal_report.json
-#   artifacts/finetune_spec.json
-#   artifacts/frame_manifest.csv
-#   artifacts/cctv_split.json
-
-
-# ============================================================
-# 7. RESULTS / OUTPUTS
-# ============================================================
+RUNS/
 results/
-**/results/
+RESULTS/
+output/
 outputs/
-**/outputs/
+OUTPUTS/
 wandb/
 lightning_logs/
-
-# Large CSVs (keep only manually-curated summary)
-*.csv
-!weapon_detection/artifacts/*.csv
-!weapon_detection/artifacts/*.CSV
-
-# Video output
-*.mp4
-*.avi
-*.mov
-*.mkv
-*.webm
-
+mlruns/
 
 # ============================================================
-# 8. COLAB SPECIFIC
+# 6. Media and archives
+# Images are blocked by default, including plots: a useful plot
+# can be considered separately after privacy/content review.
 # ============================================================
-/content/
-drive/
-sample_data/
-*.colab
+*.[Pp][Nn][Gg]
+*.[Jj][Pp][Gg]
+*.[Jj][Pp][Ee][Gg]
+*.[Bb][Mm][Pp]
+*.[Gg][Ii][Ff]
+*.[Tt][Ii][Ff]
+*.[Tt][Ii][Ff][Ff]
+*.[Ww][Ee][Bb][Pp]
+*.[Aa][Vv][Ii][Ff]
+*.[Dd][Cc][Mm]
+*.[Dd][Ii][Cc][Oo][Mm]
+*.[Mm][Pp]4
+*.[Aa][Vv][Ii]
+*.[Mm][Oo][Vv]
+*.[Mm][Kk][Vv]
+*.[Ww][Ee][Bb][Mm]
+*.[Mm]4[Vv]
+*.[Mm][Pp][Ee][Gg]
+*.[Mm][Pp][Gg]
+*.[Ww][Mm][Vv]
+*.[Ww][Aa][Vv]
+*.[Mm][Pp]3
+*.[Mm]4[Aa]
+*.[Ff][Ll][Aa][Cc]
+*.[Oo][Gg][Gg]
+*.[Zz][Ii][Pp]
+*.[Tt][Aa][Rr]
+*.[Gg][Zz]
+*.[Tt][Gg][Zz]
+*.[Rr][Aa][Rr]
+*.7[Zz]
+*.[Bb][Zz]2
+*.[Xx][Zz]
+*.[Zz][Ss][Tt]
+*.[Ll][Zz]4
 
+# Generated PDF artifacts; other documents still need review.
+**/artifacts/**/*.[Pp][Dd][Ff]
 
 # ============================================================
-# 9. SECRETS & CREDENTIALS (CRITICAL)
+# 7. Secrets and credentials
+# Generic token/secret patterns can also match legitimate code names.
+# Filenames alone cannot detect credentials embedded in other files.
 # ============================================================
 .env
 .env.*
-*.key
-*.pem
-*.crt
-secrets.json
-credentials.json
-configs/secrets.yaml
-configs/secrets.yml
-api_keys.txt
-*_api_key*
-*token*
-*tokens*
-secrets/
-.roboflow/
+*.env
+*.env.*
+.netrc
+.pypirc
+.npmrc
+.ssh/
+.aws/
+.azure/
+.gcloud/
 .kaggle/
+.roboflow/
 .huggingface/
+*.[Kk][Ee][Yy]
+*.[Pp][Ee][Mm]
+*.[Cc][Rr][Tt]
+*.[Pp]12
+*.[Pp][Ff][Xx]
+*.[Pp][Pp][Kk]
+*.[Jj][Kk][Ss]
+*.[Kk][Ee][Yy][Ss][Tt][Oo][Rr][Ee]
+id_rsa*
+id_ed25519*
+*[Tt][Oo][Kk][Ee][Nn]*
+*[Ss][Ee][Cc][Rr][Ee][Tt]*
+*[Pp][Aa][Ss][Ss][Ww][Oo][Rr][Dd]*
+*[Cc][Rr][Ee][Dd][Ee][Nn][Tt][Ii][Aa][Ll]*
+*[Aa][Pp][Ii]_[Kk][Ee][Yy]*
+*[Aa][Pp][Ii][Kk][Ee][Yy]*
+service-account*.json
 
+# Working handoffs can contain local paths or restricted identifiers.
+*HANDOFF*.md
+*handoff*.md
+*MASTER_CONTEXT*.md
+*master_context*.md
+docs/internal/
 
 # ============================================================
-# 10. IDE & EDITOR
+# 8. Editor, OS, logs and temporary files
 # ============================================================
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
-*.code-workspace
 .spyderproject
 .spyproject
 .project
 .pydevproject
-
-
-# ============================================================
-# 11. OS GENERATED
-# ============================================================
+*.code-workspace
+*.swp
+*.swo
+*~
 .DS_Store
 .DS_Store?
 ._*
@@ -292,55 +348,38 @@ secrets/
 .Trashes
 Thumbs.db
 ehthumbs.db
+ehthumbs_vista.db
 Desktop.ini
 desktop.ini
-
-
-# ============================================================
-# 12. LOGS & TEMPORARY
-# ============================================================
+*.lnk
+~$*.docx
+~$*.xlsx
+~$*.pptx
 *.log
 logs/
-**/logs/
+LOGS/
 *.out
 *.tmp
 *.temp
 tmp/
 temp/
 *.bak
+*.bak_*
 *.backup
 *.old
 *_backup/
 *_backup_*/
 *_fixed_backup/
 backup*/
-
-
-# ============================================================
-# 13. WINDOWS SPECIFIC
-# ============================================================
-*.lnk
-~$*.docx
-~$*.xlsx
-~$*.pptx
-ehthumbs_vista.db
-
-
-# ============================================================
-# 14. CUDA / GPU CACHE
-# ============================================================
+*.cache
 .cuda_cache/
 *.cubin
 *.fatbin
 
-# Backups
-*.bak_*
+# Colab-generated directories
+/content/
+drive/
+sample_data/
+*.colab
 
-# Sealed test data (CRITICAL - never upload)
-*test_001*
-*official_test*
-
-# ============================================================
 # End of .gitignore
-# ============================================================
-
