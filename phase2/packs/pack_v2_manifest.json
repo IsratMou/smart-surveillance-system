@@ -1,0 +1,41 @@
+{
+  "cell_build": "PC-ASSEMBLE-PACK-12-v3",
+  "n_videos": 4463,
+  "n_clips": 16,
+  "swin_dim": 768,
+  "clip_dim": 512,
+  "swin_shape": [
+    4463,
+    16,
+    768
+  ],
+  "clip_shape": [
+    4463,
+    16,
+    512
+  ],
+  "class_counts": {
+    "Normal": 2348,
+    "Abuse": 38,
+    "CarAccident": 468,
+    "Explosion": 358,
+    "Fighting": 484,
+    "Riot": 473,
+    "Shooting": 294
+  },
+  "split_counts": {
+    "train": 3710,
+    "test": 753
+  },
+  "keyframes_per_video": {
+    "8": 4289,
+    "16": 174
+  },
+  "source_keyframe_tar": "xd_yolo_keyframes_v1.tar",
+  "source_keyframe_tar_bytes": 683816960,
+  "source_feature_tar": "xd_feats_v2.tar",
+  "source_feature_tar_bytes": 228505600,
+  "npz_bytes": 169120533,
+  "integrated_scene_key": "film_key from the filename",
+  "read_with": "np.load('xd_pack_v2.npz'): swin (N,16,768), clip (N,16,512), labels, splits, video_ids"
+}

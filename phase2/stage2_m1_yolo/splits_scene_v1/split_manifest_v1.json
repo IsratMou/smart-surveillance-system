@@ -1,0 +1,80 @@
+{
+  "assignment_rule": "sha256(group_key)[:16] / 16**16 -> <0.70 train, <0.85 val, else test",
+  "cell_build": "PC-M1-SPLIT-EVAL-08-v1",
+  "class_boxes": {
+    "test": {
+      "0": 1964,
+      "1": 674,
+      "2": 424,
+      "3": 1528,
+      "4": 325,
+      "5": 282,
+      "6": 356
+    },
+    "train": {
+      "0": 3760,
+      "1": 3939,
+      "2": 4547,
+      "3": 2610,
+      "4": 3523,
+      "5": 5012,
+      "6": 5304
+    },
+    "val": {
+      "0": 444,
+      "1": 982,
+      "2": 268,
+      "3": 1279,
+      "4": 1623,
+      "5": 260,
+      "6": 393
+    }
+  },
+  "class_names": [
+    "Gun",
+    "Pistol",
+    "Knife",
+    "Sword",
+    "Axe",
+    "Sickle",
+    "Traditional Cleaver"
+  ],
+  "created": "2026-11-25T12:28:01",
+  "data_yaml": "D:\\mou-129\\thesis_project\\phase2\\stage2_m1_yolo\\splits_scene_v1\\data.yaml",
+  "file_lists": {
+    "test": {
+      "n_images": 4988,
+      "path": "D:\\mou-129\\thesis_project\\phase2\\stage2_m1_yolo\\splits_scene_v1\\test.txt",
+      "sha256": "c6ef3415befeedfd12915a7f8eceec5793fed7866d41d09948107212b28cb128"
+    },
+    "train": {
+      "n_images": 25731,
+      "path": "D:\\mou-129\\thesis_project\\phase2\\stage2_m1_yolo\\splits_scene_v1\\train.txt",
+      "sha256": "ec007ea7da567630811c949ecb7476521200448c07a607cc682cb62f92e0d59b"
+    },
+    "val": {
+      "n_images": 4824,
+      "path": "D:\\mou-129\\thesis_project\\phase2\\stage2_m1_yolo\\splits_scene_v1\\val.txt",
+      "sha256": "91b98f4e0f0b85ccfea8b9b63c0921383ecf7cd5b11fb591177088b986bc6f1f"
+    }
+  },
+  "group_key": "rf_source",
+  "group_key_definition": "filename with the .rf.<hash> suffix, the trailing _jpg tag and the trailing frame index removed",
+  "n_groups": 5103,
+  "n_images_total": 35543,
+  "not_copied": "images and labels stay in weapon_detection/splits/; only absolute-path file lists are written here",
+  "per_split": {
+    "test": {
+      "n_groups": 768,
+      "n_images": 4988
+    },
+    "train": {
+      "n_groups": 3593,
+      "n_images": 25731
+    },
+    "val": {
+      "n_groups": 742,
+      "n_images": 4824
+    }
+  }
+}

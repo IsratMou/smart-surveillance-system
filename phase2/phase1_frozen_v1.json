@@ -1,0 +1,74 @@
+{
+  "cell_build": "PC-THESIS-REPORT-42-v1",
+  "note": "The only values typed by hand. Each carries the document that records it; everything else in the report is read from artifacts.",
+  "values": {
+    "m1_static_map50": {
+      "v": 0.9085,
+      "src": "master_v2 PART 4.1"
+    },
+    "m1_static_map5095": {
+      "v": 0.5955,
+      "src": "master_v2 PART 4.1"
+    },
+    "m1_ece_before": {
+      "v": 0.1211,
+      "src": "master_v2 PART 4.1"
+    },
+    "m1_ece_after": {
+      "v": 0.019,
+      "src": "master_v2 PART 4.1, isotonic"
+    },
+    "m1_exposure_share": {
+      "v": 0.879,
+      "src": "master_v2 5.2 exposure audit"
+    },
+    "m1_scene_map50_test": {
+      "v": 0.6334,
+      "src": "master_v2 5.4, 4,988 images"
+    },
+    "m1_scene_map50_clean": {
+      "v": 0.834,
+      "src": "master_v2 5.4, 605 images"
+    },
+    "m2_ucf_macro_f1": {
+      "v": 0.282549,
+      "src": "master_v2 PART 4.1, 14 classes"
+    },
+    "m2_ucf_auc": {
+      "v": 0.5622,
+      "src": "master_v2 PART 4.1"
+    },
+    "m3_rule1": {
+      "v": 0.495637,
+      "src": "master_v2 PART 4.1, 3-tier"
+    },
+    "ucf_test_accuracy": {
+      "v": 0.202381,
+      "src": "CONF-F1-TEST-v1, 34/168, sealed"
+    },
+    "ucf_test_macro_f1": {
+      "v": 0.193714,
+      "src": "CONF-F1-TEST-v1, sealed"
+    },
+    "sht_arm_a": {
+      "v": 0.246609,
+      "src": "CAMP-SHT-MT-v1 fold-1 validation"
+    },
+    "sht_arm_b": {
+      "v": 0.295293,
+      "src": "CAMP-SHT-MT-v1, UCF-only dual head"
+    },
+    "sht_arm_c": {
+      "v": 0.22691,
+      "src": "CAMP-SHT-MT-v1, + ShanghaiTech"
+    },
+    "sht_gate": {
+      "v": 0.256609,
+      "src": "pre-declared Arm A + 0.010"
+    },
+    "cctv_recall_ub": {
+      "v": 0.037,
+      "src": "Wilson 95% upper bound, 0/100"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# Scene-disjoint split built by PC-M1-SPLIT-EVAL-08-v1
+# Group key: rf_source (Roboflow hash + _jpg + frame index stripped)
+# Assignment: sha256(group) -> uniform[0,1): <0.70 train, <0.85 val, else test
+path: D:/mou-129/thesis_project/phase2/stage2_m1_yolo/splits_scene_v1
+train: train.txt
+val: val.txt
+test: test.txt
+nc: 7
+names: ['Gun', 'Pistol', 'Knife', 'Sword', 'Axe', 'Sickle', 'Traditional Cleaver']

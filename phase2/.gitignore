@@ -1,0 +1,30 @@
+# Phase 2 -- large artifacts are NOT committed
+*.pt
+*.pth
+*.onnx
+*.engine
+*.npz
+*.npy
+*.tar
+*.tar.gz
+*.zip
+*.mp4
+*.avi
+*.mkv
+*.webp
+*.jpg
+*.jpeg
+*.png
+_tmp/
+logs/*.json
+runs/
+runs_*/
+__pycache__/
+.ipynb_checkpoints/
+
+# keep these tracked
+!README.md
+!manifests/*.json
+!reports/*.csv
+!reports/*.md
+!src/*.py

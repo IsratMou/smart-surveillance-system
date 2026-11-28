@@ -1,0 +1,6 @@
+path: D:/mou-129/thesis_project/phase2/stage2_m1_yolo/clean_subset_v1
+train: D:/mou-129/thesis_project/phase2/stage2_m1_yolo/clean_subset_v1/clean_val.txt
+val: D:/mou-129/thesis_project/phase2/stage2_m1_yolo/clean_subset_v1/clean_val.txt
+test: D:/mou-129/thesis_project/phase2/stage2_m1_yolo/clean_subset_v1/clean_test.txt
+nc: 7
+names: ['Gun', 'Pistol', 'Knife', 'Sword', 'Axe', 'Sickle', 'Traditional Cleaver']
