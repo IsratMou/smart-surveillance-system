@@ -54,6 +54,12 @@ The system separates frame-level object detection from clip-level behaviour reco
 | **M2 — Behaviour recognition** | Sampled video clips / clip features | Video Swin Transformer and CLIP representations | Behaviour-class scores |
 | **M3 — Risk-oriented fusion** | Behaviour features and weapon-derived features | Rule-based baselines and supervised fusion experiments | Comparative risk-oriented scores or tiers |
 
+### Original architecture diagram
+
+![Original system architecture diagram](smart-surveillance-architecture.png)
+
+*Original architecture figure extracted from the project report.*
+
 ### Conceptual workflow
 
 ```text
